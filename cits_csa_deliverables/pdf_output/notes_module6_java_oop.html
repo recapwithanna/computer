@@ -1,0 +1,313 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@page {
+  size: A4;
+  margin: 16mm 14mm 18mm 14mm;
+  @bottom-center { content: counter(page) " / " counter(pages); font-size: 9px; color:#888; font-family:'Noto Sans Devanagari'; }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: 'Noto Sans Devanagari', 'FreeSans', sans-serif;
+  color: #2b2b3a; line-height: 1.65; font-size: 10.5pt; margin: 0;
+}
+h1,h2,h3,h4 { font-family:'Noto Sans Devanagari', sans-serif; line-height:1.35; }
+
+/* Cover banner */
+.banner {
+  background: linear-gradient(135deg,#4f6ef7 0%,#7b5cf0 50%,#9b4de8 100%);
+  color:#fff; border-radius:14px; padding:26px 30px; margin-bottom:22px;
+  box-shadow:0 6px 18px rgba(79,110,247,.28); page-break-inside:avoid;
+}
+.banner .kicker { font-size:10px; letter-spacing:2px; text-transform:uppercase; opacity:.9; }
+.banner h1 { margin:8px 0 6px 0; font-size:21pt; color:#fff; }
+.banner .sub { font-size:11pt; opacity:.95; }
+.banner .meta { margin-top:10px; font-size:9.5pt; opacity:.92; }
+
+h2 {
+  font-size:14.5pt; color:#fff; background:linear-gradient(90deg,#4f6ef7,#7b5cf0);
+  border-radius:8px; padding:8px 14px; margin:22px 0 10px 0; page-break-after:avoid;
+}
+h2 .no { background:rgba(255,255,255,.22); border-radius:6px; padding:1px 9px; margin-right:8px; }
+h3 { font-size:12pt; color:#4f46e5; margin:16px 0 6px 0; page-break-after:avoid;
+     border-left:5px solid #7b5cf0; padding-left:10px; }
+h4 { font-size:10.5pt; color:#6d28d9; margin:12px 0 4px 0; page-break-after:avoid; }
+p { margin:6px 0; }
+ul, ol { margin:6px 0 8px 0; padding-left:22px; }
+li { margin:3px 0; }
+strong { color:#4f46e5; }
+b { color:#4f46e5; }
+code {
+  font-family:'DejaVu Sans Mono','FreeMono',monospace; font-size:9pt;
+  background:#f1f0fe; color:#4338ca; padding:1px 5px; border-radius:4px;
+}
+pre {
+  background:#1e1b33; color:#d7d4ff; border-radius:10px; padding:12px 16px;
+  font-family:'DejaVu Sans Mono','FreeMono',monospace; font-size:8.8pt; line-height:1.55;
+  overflow-wrap:break-word; white-space:pre-wrap; page-break-inside:avoid;
+  border-left:5px solid #7b5cf0; margin:10px 0;
+}
+pre code { background:none; color:inherit; padding:0; }
+
+/* Tables */
+table { border-collapse:collapse; width:100%; margin:10px 0; font-size:9.6pt; page-break-inside:auto; }
+th { background:linear-gradient(180deg,#5b7cfa,#7b5cf0); color:#fff; padding:7px 9px; text-align:left;
+     border-radius:6px 6px 0 0; }
+td { border:1px solid #d9d7f5; padding:6px 9px; vertical-align:top; }
+tr:nth-child(even) td { background:#f5f4fe; }
+tr { page-break-inside:avoid; }
+
+/* Callouts */
+.box { border-radius:10px; padding:11px 15px; margin:10px 0; page-break-inside:avoid; }
+.tip   { background:#e7f7ee; border:1.5px solid #2fbf71; }
+.tip   .t { color:#16794a; font-weight:700; }
+.key   { background:#fff4e0; border:1.5px solid #f0a83c; }
+.key   .t { color:#b96a00; font-weight:700; }
+.warn  { background:#fdeaea; border:1.5px solid #e05a5a; }
+.warn  .t { color:#c0392b; font-weight:700; }
+.note  { background:#eef0fe; border:1.5px solid #6b7bf5; }
+.note  .t { color:#4f46e5; font-weight:700; }
+hr { border:none; border-top:2px dashed #d9d7f5; margin:18px 0; }
+.small { font-size:9pt; color:#6b6b7d; }
+.pagebreak { page-break-before: always; }
+</style></head>
+<body>
+<div class="banner" style="background:linear-gradient(135deg,#0891b2 0%,#7b5cf0 55%,#9b4de8 100%)">
+  <div class="kicker">CITS · Computer Software Applications</div>
+  <h1>学习笔记 · MODUL6 java oop</h1>
+  <div class="sub">官方教材内容的详细印地语讲解 — 概念、例子、代码、必背要点</div>
+  <div class="meta">BharatSkills · हिंदी medium · NSQF Level-5</div>
+</div>
+<h1>MODUL 6 — Object Oriented Programming &amp; Java Language (OOP और Java) — विस्तृत notes (हिंदी)</h1>
+<p>&gt; आधिकारिक पाठ्यपुस्तक (Trade Theory) के lessons 78-119 का हिंदी में विस्तार से व्याख्यान।</p>
+<p>&gt; यह module 6 lessons में है: OOP और Java मूल, flow control, class/overloading/inheritance, multithreading और exception, abstract class और interface, AWT।</p>
+<p>&gt; सीखने के उद्देश्य: Java के माध्यम से OOP concepts implement करना, Java components को पहचानना, Java (AWT, Applet) से dynamic web pages designing करना।</p>
+<hr>
+<h2>6.1 object-oriented programming (OOP) मूल (lessons 78-84)</h2>
+<h3>OOP क्या है?</h3>
+<p><strong>Object-Oriented Programming (OOP)</strong> एक programming paradigm है, जिसमें programmed में हर चीज को <strong>object (ऑब्जेक्ट)</strong> के रूप में दर्शाया जाता है। यह <strong>inheritance, data binding, polymorphism</strong> जैसे concepts प्रदान करता है।</p>
+<h3>OOP vs procedural programming:</h3>
+<li><strong>procedural programming</strong>: <strong>function/procedure</strong> के केंद्र में, steps के अनुसार execution</li>
+<li><strong>object-oriented programming</strong>: <strong>object</strong> के केंद्र में, object data और behavior contain करते हैं</li>
+<h3>OOP के लाभ:</h3>
+<li>तेज़ और आसान execution</li>
+<li>programmed की संरचना स्पष्ट</li>
+<li>code <strong>reusable</strong> (inheritance)</li>
+<li>आसानी से maintain और extend</li>
+<li>वास्तविक समस्याओं के प्रति अधिक अनुकूल</li>
+<h3>OOP की चार मूल विशेषताएँ (अनिवार्य):</h3>
+<li>1. <strong>Encapsulation (एकीकृत)</strong>: data और data operations methods को एक साथ bind करना, आंतरिक details को hide करना, आवश्यक interface ही expose करना (private/protected access control)</li>
+<li>2. <strong>Inheritance (उत्तराधिकार)</strong>: एक class (subclass/derived) दूसरा class (superclass/base) से properties और methods प्राप्त कर सकता है, code reuse ( <code>extends</code> )</li>
+<li>3. <strong>Polymorphism (बहु-रूपता)</strong>: एक ही operation को अलग-अलग objects पर लागू करने पर अलग-अलग परिणाम (method overriding, method overloading)</li>
+<li>4. <strong>Abstraction (अमूर्तता)</strong>: आवश्यक विशेषताओं पर ध्यान देना, details को ignor करना (abstract class और interface द्वारा)</li>
+<h3>class और object:</h3>
+<li><strong>class (क्लास)</strong>: object का <strong>blueprint/template</strong>, properties और methods को परिभाषित करता है</li>
+<li><strong>object (ऑब्जेक्ट)</strong>: class का <strong>instance</strong>, वास्तव में मौजूद unit</li>
+<pre>
+class Student {          // class: template
+    int roll;            // property
+    String name;
+    void display() {     // method
+        System.out.println(name + &quot; - &quot; + roll);
+    }
+}
+
+// object creation
+Student s = new Student();   // new keyword object create करता है
+s.name = &quot;Ram&quot;;
+s.roll = 101;
+s.display();
+</pre>
+<h3>Java language components:</h3>
+<li><strong>JDK (Java Development Kit)</strong>: development toolkit, compiler, JRE, development tools contain</li>
+<li><strong>JRE (Java Runtime Environment)</strong>: runtime environment, JVM और core libraries contain</li>
+<li><strong>JVM (Java Virtual Machine)</strong>: Java virtual machine, bytecode को machine code में परिवर्तित करके execution करता है</li>
+<p>&gt; <strong>JDK = JRE + development tools (compilerआदि)</strong>; <strong>JRE = JVM + core libraries</strong></p>
+<hr>
+<h2>6.2 Java program flow control (lessons 85-93)</h2>
+<h3>conditional statements:</h3>
+<pre>
+int marks = 85;
+if (marks &gt;= 90) {
+    System.out.println(&quot;उत्कृष्ट&quot;);
+} else if (marks &gt;= 80) {
+    System.out.println(&quot;उत्तम&quot;);
+} else {
+    System.out.println(&quot;प्रयास करें&quot;);
+}
+</pre>
+<h3>loop statements:</h3>
+<pre>
+// for
+for (int i = 1; i &lt;= 5; i++) {
+    System.out.println(i);
+}
+
+// while
+int i = 1;
+while (i &lt;= 5) {
+    System.out.println(i);
+    i++;
+}
+
+// do-while (एक बार कम से कम execute होता है)
+do {
+    System.out.println(i);
+} while (i &lt;= 5);
+</pre>
+<h3>break और continue:</h3>
+<li><strong>break</strong>: लूप से बाहर निकलना</li>
+<li><strong>continue</strong>: इस बार को छोड़कर अगली बार continued</li>
+<hr>
+<h2>6.3 class, overloading और inheritance (lessons 94-100)</h2>
+<h3>constructor (कंस्रक्टर)</h3>
+<li>class के समान नाम वाला, <strong>कोई return type नहीं</strong> वाला method</li>
+<li>object creation पर <strong>स्वचालित रूप से call</strong> होता है</li>
+<li>parameter भी contain कर सकता है</li>
+<pre>
+class Student {
+    String name;
+    Student(String n) {   // constructor
+        name = n;
+    }
+}
+Student s = new Student(&quot;Ram&quot;);
+</pre>
+<h3>method overloading (ओवरलोडिंग)</h3>
+<p><strong>method overloading</strong>: <strong>एक ही class</strong> में, method name <strong>समान</strong>, परंतु <strong>parameter list अलग</strong> (parameter की संख्या, प्रकार, क्रम अलग)। return type समान या अलग दोनों हो सकता है।</p>
+<pre>
+class Calc {
+    int add(int a, int b) { return a + b; }
+    double add(double a, double b) { return a + b; }   // overloading
+    int add(int a, int b, int c) { return a + b + c; } // overloading
+}
+</pre>
+<p>&gt; overloading में call का decision <strong>compile time</strong> पर होता है (compile-time polymorphism)।</p>
+<h3>inheritance (उत्तराधिकार)</h3>
+<p><strong>inheritance</strong>: एक class (subclass/derived) दूसरे class (superclass/base) से properties और methods प्राप्त करता है, code reuse होता है। <strong><code>extends</code></strong> keyword का उपयोग होता है।</p>
+<pre>
+class Animal {
+    void eat() { System.out.println(&quot;खाना खाता है&quot;); }
+}
+class Dog extends Animal {   // Dog Animal से inherited करता है
+    void bark() { System.out.println(&quot;भौंकता है&quot;); }
+}
+// Dog objectदोनों bark और eat (inherited) कर सकता है
+</pre>
+<h3>super keyword:</h3>
+<li>parent class के constructor और methods तक access करने के लिए</li>
+<li><code>super()</code> parent constructor call करता है</li>
+<h3>method overriding (ओवरराइटिंग)</h3>
+<p>subclass parent class में <strong>equal signature</strong> method को redefine करता है। <strong><code>@Override</code></strong> annotation द्वारा दर्शाया जाता है।</p>
+<p>&gt; <strong>overloading vs overriding</strong>:</p>
+<li>overloading: समान class में, method name समान, parameter अलग; compile-time polymorphism</li>
+<li>overriding: subclass में, method name और parameter दोनों समान, parent method को override; run-time polymorphism</li>
+<hr>
+<h2>6.4 multithreading और exception handling (lessons 101-108)</h2>
+<h3>multithreading (बहु-थ्रेडिंग)</h3>
+<p><strong>multithreading</strong>: एक programmed एक साथ कई threads का execution, programmed efficiency और response speed को बढ़ाता है।</p>
+<li><strong>thread (थ्रेड)</strong>: programmed execution का न्यूनतम unit</li>
+<li>Java <strong>Thread class</strong> या <strong>Runnable interface</strong> द्वारा thread creation करता है</li>
+<pre>
+class MyThread extends Thread {
+    public void run() {
+        System.out.println(&quot;थ्रेड चल रहा है&quot;);
+    }
+}
+MyThread t = new MyThread();
+t.start();   // thread start
+</pre>
+<h3>exception handling (अवरोध प्रबंधन) — महत्वपूर्ण</h3>
+<p><strong>exception (अवरोध)</strong> programmed execution time error condition है (जैसे division zero, फ़ाइल नहीं है)।</p>
+<p><strong>try-catch-finally structure:</strong></p>
+<pre>
+try {
+    int x = 10 / 0;     // exception throw करेगा
+} catch (ArithmeticException e) {
+    System.out.println(&quot;अवरोध कैच हुआ: &quot; + e);
+} finally {
+    System.out.println(&quot;अवरोध की परवाह नहीं यह ज़रूर चलता&quot;);
+}
+</pre>
+<li><strong>try</strong>: error हो सकने वाला code</li>
+<li><strong>catch</strong>: exception को catch और processing</li>
+<li><strong>finally</strong>: अवरोध की परवाह नहीं ज़रूर execute होता है (resources release के लिए प्रचलित)</li>
+<li><strong>throw</strong>: सक्रिय रूप से exception throw करना</li>
+<h3>exception types:</h3>
+<li><strong>checked exception</strong>: compile time checked, processing अनिवार्य (जैसे IOException)</li>
+<li><strong>unchecked exception</strong>: runtime exception, जैसे ArithmeticException, NullPointerException</li>
+<hr>
+<h2>6.5 abstract class और interface (lessons 109-115)</h2>
+<h3>abstract class (अमूर्त class)</h3>
+<li><strong><code>abstract</code></strong> keyword द्वारा declared</li>
+<li><strong>instantiate नहीं किया जा सकता</strong> (सीधा object creation नहीं), केवल parent class मेंकर inherited किया जाता है</li>
+<li>abstract methods (केवल declaration, implementation नहीं) और सामान्य methods दोनो contain कर सकता है</li>
+<pre>
+abstract class Shape {
+    abstract double area();   // abstract method, केवल declaration
+}
+class Circle extends Shape {
+    double r;
+    Circle(double r) { this.r = r; }
+    double area() { return 3.14 * r * r; }   // abstract method implement
+}
+</pre>
+<h3>interface (इंटरफ़ेस)</h3>
+<li><strong><code>interface</code></strong> keyword द्वारा declared</li>
+<li><strong>पूरी तरह अमूर्त</strong> class, methods के group का specification परिभाषित करता है</li>
+<li>interface को implement करने के लिए <strong><code>implements</code></strong> keyword</li>
+<li>interface में methods default abstract होते हैं (Java 8 के बाद default methods भी हो सकते हैं)</li>
+<pre>
+interface Drawable {
+    void draw();   // interface में method
+}
+class Rectangle implements Drawable {
+    public void draw() { System.out.println(&quot;चौक बनाना&quot;); }
+}
+</pre>
+<h3>abstract class vs interface (अनिवार्य):</h3>
+<table><thead><tr><th>तुलना</th><th>abstract class</th><th>interface</th></tr></thead><tbody><tr><td>keyword</td><td>abstract</td><td>interface</td></tr><tr><td>inheritance keyword</td><td>extends (एक उत्तराधिकार)</td><td>implements (कई implementation)</td></tr><tr><td>member variables</td><td>विभिन्न प्रकार के हो सकते हैं</td><td>default public static final (constant)</td></tr><tr><td>methods</td><td>abstract और concrete methods दोनो</td><td>मुख्य रूप से abstract methods (default methods भी)</td></tr><tr><td>instantiate</td><td>नहीं</td><td>नहीं</td></tr><tr><td>multiple inheritance</td><td>support नहीं (single inheritance)</td><td>support (multiple implementation)</td></tr></tbody></table>
+<hr>
+<h2>6.6 Abstract Windowing Toolkit (AWT) (lessons 116-119)</h2>
+<p><strong>AWT (Abstract Windowing Toolkit)</strong> Java का GUI (graphic user interface) toolkit है, window, button, textbox जैसे interface components बनाने के लिए, <strong>dynamic web pages/graphic interfaces</strong> designing के लिए।</p>
+<h3>प्रचलित components:</h3>
+<li><strong>Frame (विंडो)</strong>: top-level window</li>
+<li><strong>Button (बटन)</strong></li>
+<li><strong>Label (लेबल)</strong></li>
+<li><strong>TextField (टेक्स्ट बॉक्स)</strong></li>
+<li><strong>TextArea (टेक्स्ट एरिया)</strong></li>
+<li><strong>Checkbox, Choice</strong> आदि</li>
+<h3>layout managers (लेआउट प्रबंधक):</h3>
+<p>components को container में arrangement controls करते हैं:</p>
+<li><strong>FlowLayout</strong>: flow के अनुसार arrangement (default)</li>
+<li><strong>GridLayout</strong>: grid arrangement</li>
+<li><strong>BorderLayout</strong>: border arrangement</li>
+<h3>Applet:</h3>
+<li>web page में embedded Javaछोटा प्रोग्राम (अब कम उपयोग होता है, परंतु पाठ्यक्रम में अपेक्षित)</li>
+<li>web page में <code>&lt;applet&gt;</code> या <code>&lt;object&gt;</code> tag द्वारा embedded</li>
+<pre>
+import java.awt.*;
+public class MyFrame extends Frame {
+    public MyFrame() {
+        setTitle(&quot;मेरे पहला विंडो&quot;);
+        setSize(300, 200);
+        add(new Button(&quot;क्लिक करें&quot;));
+        setVisible(true);
+    }
+    public static void main(String[] args) {
+        new MyFrame();
+    }
+}
+</pre>
+<hr>
+<h2>📌 इस module के अनिवार्य बिंदु</h2>
+<li>1. OOP की चार विशेषताएँ: <strong>encapsulation, inheritance, polymorphism, abstraction</strong>।</li>
+<li>2. <strong>class</strong> template है, <strong>object</strong> instance है; <code>new</code> द्वारा object creation।</li>
+<li>3. <strong>JDK</strong> = JRE + development tools; <strong>JRE</strong> = JVM + libraries।</li>
+<li>4. <strong>constructor</strong> class के समान नाम वाला, return type नहीं, object creation पर स्वचालित call।</li>
+<li>5. <strong>overloading</strong>: समान class में method name समान, parameter अलग; <strong>overriding</strong>: subclass parent method को override।</li>
+<li>6. उत्तराधिकार के लिए <code>extends</code>, interface implementation के लिए <code>implements</code>।</li>
+<li>7. <strong>try-catch-finally</strong>: catch exception processing, finallyज़रूर execute।</li>
+<li>8. <strong>abstract class</strong> <code>abstract</code>, <strong>interface</strong> <code>interface</code>; interface multiple implementation support करता है।</li>
+<li>9. <strong>AWT</strong> Java का GUI toolkit, components: Frame, Button, Label आदि।</li>
+<hr>
+<h2>🎯 इस module का अभ्यास (03_question_practice/module6_questions.md में देखें)</h2>
+</body></html>

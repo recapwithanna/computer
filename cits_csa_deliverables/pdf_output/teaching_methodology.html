@@ -1,0 +1,268 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@page {
+  size: A4;
+  margin: 16mm 14mm 18mm 14mm;
+  @bottom-center { content: counter(page) " / " counter(pages); font-size: 9px; color:#888; font-family:'Noto Sans Devanagari'; }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: 'Noto Sans Devanagari', 'FreeSans', sans-serif;
+  color: #2b2b3a; line-height: 1.65; font-size: 10.5pt; margin: 0;
+}
+h1,h2,h3,h4 { font-family:'Noto Sans Devanagari', sans-serif; line-height:1.35; }
+
+/* Cover banner */
+.banner {
+  background: linear-gradient(135deg,#4f6ef7 0%,#7b5cf0 50%,#9b4de8 100%);
+  color:#fff; border-radius:14px; padding:26px 30px; margin-bottom:22px;
+  box-shadow:0 6px 18px rgba(79,110,247,.28); page-break-inside:avoid;
+}
+.banner .kicker { font-size:10px; letter-spacing:2px; text-transform:uppercase; opacity:.9; }
+.banner h1 { margin:8px 0 6px 0; font-size:21pt; color:#fff; }
+.banner .sub { font-size:11pt; opacity:.95; }
+.banner .meta { margin-top:10px; font-size:9.5pt; opacity:.92; }
+
+h2 {
+  font-size:14.5pt; color:#fff; background:linear-gradient(90deg,#4f6ef7,#7b5cf0);
+  border-radius:8px; padding:8px 14px; margin:22px 0 10px 0; page-break-after:avoid;
+}
+h2 .no { background:rgba(255,255,255,.22); border-radius:6px; padding:1px 9px; margin-right:8px; }
+h3 { font-size:12pt; color:#4f46e5; margin:16px 0 6px 0; page-break-after:avoid;
+     border-left:5px solid #7b5cf0; padding-left:10px; }
+h4 { font-size:10.5pt; color:#6d28d9; margin:12px 0 4px 0; page-break-after:avoid; }
+p { margin:6px 0; }
+ul, ol { margin:6px 0 8px 0; padding-left:22px; }
+li { margin:3px 0; }
+strong { color:#4f46e5; }
+b { color:#4f46e5; }
+code {
+  font-family:'DejaVu Sans Mono','FreeMono',monospace; font-size:9pt;
+  background:#f1f0fe; color:#4338ca; padding:1px 5px; border-radius:4px;
+}
+pre {
+  background:#1e1b33; color:#d7d4ff; border-radius:10px; padding:12px 16px;
+  font-family:'DejaVu Sans Mono','FreeMono',monospace; font-size:8.8pt; line-height:1.55;
+  overflow-wrap:break-word; white-space:pre-wrap; page-break-inside:avoid;
+  border-left:5px solid #7b5cf0; margin:10px 0;
+}
+pre code { background:none; color:inherit; padding:0; }
+
+/* Tables */
+table { border-collapse:collapse; width:100%; margin:10px 0; font-size:9.6pt; page-break-inside:auto; }
+th { background:linear-gradient(180deg,#5b7cfa,#7b5cf0); color:#fff; padding:7px 9px; text-align:left;
+     border-radius:6px 6px 0 0; }
+td { border:1px solid #d9d7f5; padding:6px 9px; vertical-align:top; }
+tr:nth-child(even) td { background:#f5f4fe; }
+tr { page-break-inside:avoid; }
+
+/* Callouts */
+.box { border-radius:10px; padding:11px 15px; margin:10px 0; page-break-inside:avoid; }
+.tip   { background:#e7f7ee; border:1.5px solid #2fbf71; }
+.tip   .t { color:#16794a; font-weight:700; }
+.key   { background:#fff4e0; border:1.5px solid #f0a83c; }
+.key   .t { color:#b96a00; font-weight:700; }
+.warn  { background:#fdeaea; border:1.5px solid #e05a5a; }
+.warn  .t { color:#c0392b; font-weight:700; }
+.note  { background:#eef0fe; border:1.5px solid #6b7bf5; }
+.note  .t { color:#4f46e5; font-weight:700; }
+hr { border:none; border-top:2px dashed #d9d7f5; margin:18px 0; }
+.small { font-size:9pt; color:#6b6b7d; }
+.pagebreak { page-break-before: always; }
+</style></head>
+<body>
+<div class="banner" style="background:linear-gradient(135deg,#7c3aed 0%,#7b5cf0 55%,#9b4de8 100%)">
+  <div class="kicker">CITS · Computer Software Applications</div>
+  <h1>教学法 + 教案模板</h1>
+  <div class="sub">讲师培训：教学方法、课堂管理、评估 + 可填写的教案模板</div>
+  <div class="meta">BharatSkills · हिंदी medium · NSQF Level-5</div>
+</div>
+<h1>प्रशिक्षण पद्धति (Training Methodology) — विस्तृत notes — CITS प्रशिक्षक प्रशिक्षण (हिंदी)</h1>
+<p>&gt; CITS का उद्देश्य <strong>प्रशिक्षक (Instructor)</strong> बनाना है, Training Methodology (प्रशिक्षण पद्धति) इसका मुख्य भाग है.</p>
+<p>&gt; आधिकारिक TM पाठ्यपुस्तक (हिंदी संस्करण, 286 pages) केसंरचना के अनुसारcompile, सर्वत्र हिंदी में व्याख्यान।</p>
+<hr>
+<h2>1. प्रशिक्षण पद्धति (Training Methodology) क्या है?</h2>
+<p><strong>Training Methodology (प्रशिक्षण पद्धति)</strong> &quot;कैसे सिखाना चाहिए&quot; के सिद्धांतों की विज्ञान है — जिसमें शिक्षा-methodology, शिक्षण-तकनीकें, पाठ्यक्रम-निर्माती, कक्षा-प्रबंधन और उद्योग-संबंधी प्रौद्योगिकियों शामिल हैं. study participants को courses का प्रचार है, जिसमें पाठ्यक्रम-निर्माती, मूल्यांकन-विधियाँ, कक्षा-प्रबंधन और industry-relevant प्रौद्योगिकियों का संयोजन शामिल है. practical अनुभव और hands-on प्रशिक्षण पर जोर दिया जाता है, जिससे theoretical concepts को वास्तविक शिक्षण-माध्यमों में लागू किया जा सकता है. सहयोगात्मक learning अनुभव और mentorship अवसरों के माध्यम से, उदय vocational प्रशिक्षक engaging और प्रभावशाली learning अनुभव को सुविस्तृत करने की शक्ति विकसित करते हैं. यह प्रशिक्षण- कार्यक्रम एक नए युग के शिक्षकों को विकसित करने का लक्ष्य रखता है, जो अपने respective vocational fields में केवल कुशल नहीं हैं, बल्कि आज की प्रतिस्पर्धात्मक workforce में study के सफलता और employability को बढ़ाने में भी कुशल हैं.</p>
+<h3>प्रशिक्षक के बहु-भूमिकाएँ:</h3>
+<li><strong>ज्ञान-प्रदायक (ज्ञान-प्रदायक)</strong>: विषय-ज्ञान को स्पष्ट करना</li>
+<li><strong>प्रदर्शक (प्रदर्शक)</strong>: कार्य-चरणों का प्रदर्शन</li>
+<li><strong>प्रेरक (प्रेरक)</strong>: study करने के लिए प्रेरित करना</li>
+<li><strong>मूल्यार्क (मूल्यार्क)</strong>: study के परिणाम का मूल्यांकन</li>
+<li><strong>प्रबंधक (प्रबंधक)</strong>: कक्षा और study का प्रबंधन</li>
+<hr>
+<h2>2. शिक्षण-प्रतिमान (Teaching Methods)</h2>
+<h3>प्रचलित शिक्षण-प्रतिमान:</h3>
+<p><strong>1. व्याख्यान-प्रतिमान (Lecture Method)</strong></p>
+<li>प्रशिक्षक द्वारा ज्ञान का systematic व्याख्यान</li>
+<li>theoretische सामग्री के लिए उपयुक्त</li>
+<li>लाभ: कम समय में भारी ज्ञान-प्रचार</li>
+<li>अभाव: study की भागीदारी कम, अन्य पद्धतियों के साथ उपयोग आवश्यक</li>
+<p><strong>2. प्रदर्शन-प्रतिमान (Demonstration Method) — महत्वपूर्ण</strong></p>
+<li>प्रशिक्षक <strong>वास्तविक कार्य का प्रदर्शन</strong> करता है, study observation करके सीखता है</li>
+<li>skill-based शिक्षण का सबसे मुख्य प्रतिमान</li>
+<li>चरण: ① तैयारी → ② उद्देश्य बताना → ③ मानक प्रदर्शन → ④ प्रमुख बिंदुओं पर जोर → ⑤ study की पुनः करना</li>
+<li>प्रायः <strong>प्रदर्शन-योजना (Demo Plan)</strong> के साथ उपयोग</li>
+<p><strong>3. व्यायाम-प्रतिमान (Practical / Hands-on Practice)</strong></p>
+<li>study प्रशिक्षक के मार्गदर्शन में <strong>व्यक्तिगत रूप से कार्य-कार्य</strong> करते हैं</li>
+<li>skill-learning का मूल: <strong>प्रैक्टिस (प्रैक्टिका)</strong></li>
+<li>प्रशिक्षक surroundings में guided करके errors को सुधारते हैं</li>
+<p><strong>4. चर्चा-प्रतिमान (Discussion Method)</strong></p>
+<li>study को समस्या पर चर्चा का आयोजन</li>
+<li>सोच को प्रेरित करना, समझ को पायड़ाना</li>
+<li>इसके में <strong>समूह-चर्चा (Group Discussion)</strong> शामिल है</li>
+<p><strong>5. प्रश्न-उत्तर-प्रतिमान (Question &amp; Answer)</strong></p>
+<li>प्रश्नों द्वारा समझ की जाँच, सोच को प्रेरणा</li>
+<li>समय-समय पर study की समझ को जानना</li>
+<p><strong>6. केस-स्टडी-प्रतिमान (Case Study)</strong></p>
+<li>वास्तविक केस के विश्लेषण द्वारा शिक्षण</li>
+<li>वास्तविक कार्य-समाध्यम के करीब</li>
+<h3>शिक्षण- सिद्धान्त:</h3>
+<li><strong>साधारण से जटिल, क्रमिक रूप से</strong></li>
+<li><strong>theory और practical का संबंध</strong></li>
+<li><strong>संक्षेप में व्याख्यान, banyak practice</strong></li>
+<li><strong>प्रत्येक study अनुसार शिक्षण</strong></li>
+<hr>
+<h2>3. पाठ-योजना (Lesson Plan)</h2>
+<p><strong>पाठ-योजना (Lesson Plan / पाठ योजना)</strong> प्रत्येक कक्षा का <strong>शिक्षण-कार्य-योजना</strong> है, प्रशिक्षक के कक्षा-शिक्षण का आधार है, और प्रशिक्षक का मूल्यांकन का एक मुख्य पदार्थ है.</p>
+<h3>पाठ-योजना की संरचना ( <code>02_lesson_plan_template.md</code> मेंLihat ):</h3>
+<li>1. पाठ की जानकारी (विषय, कक्षा, समय, प्रशिक्षक)</li>
+<li>2. शिक्षण-उद्देश्य (ज्ञान-उद्देश्य, कौशल-उद्देश्य)</li>
+<li>3. शिक्षण का प्रमुख बिंदु और कठिनाइयाँ</li>
+<li>4. शिक्षण-सामग्री (शिक्षण-सामग्री)</li>
+<li>5. शिक्षण-प्रक्रिया (प्रवर्तन → व्याख्या → प्रदर्शन → व्यायाम → सारांश)</li>
+<li>6. समय-विभाजन</li>
+<li>7. कार्य और मूल्यांकन</li>
+<li>8. बोर्ड-डिज़ाइन/नोट</li>
+<h3>पाठ-योजना लेखन points:</h3>
+<li>उद्देश्य <strong>विशिष्ट, measurable</strong> हों (&quot;कर सके……&quot; द्वारा व्यक्त)</li>
+<li>समय-विभाजन उचित हो</li>
+<li>प्रत्येक चरण का स्पष्ट गतिविधि-निर्धारण हो</li>
+<li>&quot;व्याख्यान और व्यायाम का संतुलन&quot; दिखे</li>
+<hr>
+<h2>4. प्रदर्शन-योजना (Demo Plan)</h2>
+<p><strong>प्रदर्शन-योजना (Demonstration Plan / प्रदर्शन योजना)</strong> प्रशिक्षक द्वारा <strong>शिक्षण-कौशल का प्रदर्शन</strong> करने के लिए बनाई गई योजना है, प्रायः मूल्यांकन, interview के समय उपयोग होती है.</p>
+<h3>पाठ-योजना से अंतर:</h3>
+<li><strong>पाठ-योजना</strong> पूरी कक्षा का implementation scheme</li>
+<li><strong>प्रदर्शन-योजना</strong> <strong>एक शिक्षण-प्रदर्शन</strong> पर केंद्रित (जैसे 15-30 मिनट), शिक्षण-कौशल का प्रदर्शन prominently display</li>
+<h3>प्रदर्शन-योजना सामग्री:</h3>
+<li>प्रदर्शन विषय</li>
+<li>प्रदर्शन उद्देश्य</li>
+<li>प्रदर्शन चरण (व्याख्या + कार्य)</li>
+<li>समय-विभाजन</li>
+<p>-प्रत्याशित प्रभाव/ध्यान-दिखने वाले बिंदु</p>
+<hr>
+<h2>5. कक्षा-प्रबंधन (Classroom Management)</h2>
+<h3>कक्षा-प्रबंधन का केंद्र-बिंदु:</h3>
+<li><strong>उत्तम कक्षा-व्यवस्था</strong>: स्पष्ट rules, समय-क्रम पर कटिवता</li>
+<li><strong>study की भागीदारी</strong>: प्रश्न, चर्चा, व्यायाम द्वारा उत्साह</li>
+<li><strong>समय-प्रबंधन</strong>: योजना के अनुसार अग्रसर, कक्षा अधिक समय नहीं चलाती</li>
+<li><strong>अनुशासन-प्रबंधन</strong>: विनियम-व्यवस्थावर को नरम लेकिन firmly संबोधित</li>
+<li><strong>महक का संतुलन</strong>: परस्पर-विश्वास, spontaneous study का वातावरण</li>
+<h3>कक्षा-समस्याओं का समाधान:</h3>
+<li>व्यक्तिगत समस्या <strong>व्यक्तिगत रूप से</strong> संबोधित करें, सम्पूर्ण कक्षा को प्रभाव नहीं</li>
+<li>प्रोत्साहन को primary रखा जाए, study के उत्साह को सुरक्षा</li>
+<hr>
+<h2>6. शिक्षण-मूल्यांकन (Assessment)</h2>
+<p><strong>मूल्यांकन</strong> शिक्षण-परिणाम और study के सीख-परिणाम की जाँच का चरण है.</p>
+<h3>मूल्यांकन विधियाँ:</h3>
+<li><strong>सम्formात्मक मूल्यांकन (Continuous)</strong>: कक्षा-प्रश्न, कार्य, छोट tests, practical जाँच</li>
+<li><strong>सम्पूरक मूल्यांकन (Final)</strong>: अंतिम परीक्षा (theory + practical)</li>
+<li><strong>मूल्यांकन-सामग्री</strong>: पाठ-योजना, प्रदर्शन-प्रदर्शन, कार्य-पुस्तक, रिकॉर्ड-पुस्तक, video recording, viva</li>
+<h3>मूल्यांकन सिद्धान्त:</h3>
+<li><strong>न्यायपूर्ण, निष्पक्ष</strong>: मानक स्पष्ट, सबके लिए एक-स्पष्ट</li>
+<li><strong>समग्र</strong>: theory + practical + attitude</li>
+<li><strong>समय पर प्रतिक्रिया</strong>: समस्या बताना, सुधार के सुझाव देना</li>
+<hr>
+<h2>7. संचार-कौशल और व्यक्तित्व-विकास (Soft Skills)</h2>
+<h3>संचार-कौशल (Communication Skills)</h3>
+<li><strong>व संचार</strong>: स्पष्ट अभिव्यक्ति, उचित गति, तर्क-संगत</li>
+<li><strong>अवक्त संचार</strong>: आँख-संपर्क, आकृति-भाषा, अभिविन्यास</li>
+<li><strong>श्रवण</strong>: study के प्रश्नों और अभिव्यक्ति को patiently सुनना</li>
+<h3>स्व-प्रबंधन और व्यक्तित्व-विकास (Self Management &amp; Personality Development)</h3>
+<li><strong>समय-प्रबंधन</strong>: कार्य और study का उचित व्यवहार</li>
+<li><strong>भावना-प्रबंधन</strong>: patience, सकारात्मक mind-set का संरक्षण</li>
+<li><strong>करyoqतpflicht और professionalism</strong></li>
+<li><strong>आत्म-विश्वास</strong>: platform पर आत्म-विश्वास से present होना</li>
+<p>###इन्टरव्यू-तकनीक (Interview Techniques)</p>
+<li>स्वयं-प्रत्यावेदन और विषय-ज्ञान का पूर्व-प्रबंध</li>
+<li>प्रश्नों के उत्तर तर्क-संगत हों</li>
+<li>practical-कौशल और शिक्षण-कौशल का प्रदर्शन</li>
+<h3>तार्किक-तर्क (Logical Reasoning)</h3>
+<li>समस्या-विश्लेषण और समाधान की सोच-कौशल का विकास</li>
+<h3>उद्यम-कौशल (Entrepreneurship)</h3>
+<li>लागत, budget, बाजार की जानकारी, स्व-उद्यम चेतना का विकास</li>
+<h3>ऊर्जा और पर्यावरण (Energy &amp; Environment)</h3>
+<li>ऊर्जा-संवर्धन और पर्यावरण-संरक्षण की चेतना, green skills का विकास</li>
+<hr>
+<h2>📌 इस भाग के अनिवार्य बिंदु</h2>
+<li>1. <strong>व्याख्यान-प्रतिमान, प्रदर्शन-प्रतिमान, व्यायाम-प्रतिमान</strong> तीन मुख्य शिक्षण-प्रतिमान हैं.</li>
+<li>2. <strong>प्रदर्शन-प्रतिमान</strong> skill-based शिक्षण का केंद्र है, <strong>प्रदर्शन-योजना</strong> के साथ उपयोग।</li>
+<li>3. <strong>पाठ-योजना</strong> प्रत्येक कक्षा का implementation scheme, <strong>प्रदर्शन-योजना</strong> शिक्षण-कौशल का प्रदर्शन पर केंद्रित।</li>
+<li>4. पाठ-योजना संरचना: जानकारी → उद्देश्य → कठिनाइयाँ → सामग्री → शिक्षण-प्रक्रिया → समय → कार्य → बोर्ड.</li>
+<li>5. मूल्यांकन <strong>सम्formात्मक</strong> (प्रक्रिया) और <strong>सम्पूरक</strong> (अंतिम) दो प्रकार।</li>
+<li>6. soft skills में शामिल: संचार, स्व-प्रबंधन,इन्टरव्यू-तकनीक, तार्किक-तर्क, उद्यम, ऊर्जा-पर्यावरण.</li>
+<hr>
+<h2>🎯 अभ्यास सुझाव</h2>
+<p><code>02_lesson_plan_template.md</code> के template के अनुसार, MODUL 1-7 में से किसी एक विषय के लिए एक पूर्ण पाठ-योजना बनाएँ, मैं की जाँच करके सुधार-सुझाव दूंगा।</p>
+<p>&lt;hr&gt;</p>
+<h1>पाठ-योजना (Lesson Plan)टेप्लेट —तत्काल भरने के लिए (हिंदी)</h1>
+<p>&gt; आधिकारिक NIMI पाठ-योजना format के अनुसार तैयार किया गया <strong>खाली टेप्लेट</strong>. इस फ़ाइल को copy करें और <code>[...]</code> में अपनी पाठ की जानकारी भरें.</p>
+<p>&gt; CITS मूल्यांकन में, पाठ-योजना और प्रदर्शन-प्रदर्शन महत्वपूर्ण मूल्यांकन-सामग्री हैं, इसलिए इसे ध्यानपूर्वक पूरा करें.</p>
+<hr>
+<h1>पाठ योजना (Lesson Plan)</h1>
+<h2>1. पाठ की जानकारी (पाठ की जानकारी)</h2>
+<table><thead><tr><th>वह</th><th>सामग्री</th></tr></thead><tbody><tr><td><strong>विषय (Subject)</strong></td><td>Computer Software Applications — CITS</td></tr><tr><td><strong>पाठ/module</strong></td><td>[module का नाम, जैसे: MODUL 3 — Introduction to JavaScript]</td></tr><tr><td><strong>पाठ का शीर्षक</strong></td><td>[जैसे: JavaScript में conditional statements]</td></tr><tr><td><strong>कक्षा/तिथि</strong></td><td>[कक्षा] / [तिथि]</td></tr><tr><td><strong>समय</strong></td><td>[जैसे: 90 मिनट]</td></tr><tr><td><strong>प्रशिक्षक</strong></td><td>[आपका नाम]</td></tr></tbody></table>
+<h2>2. शिक्षण-उद्देश्य (शिक्षण-उद्देश्य)</h2>
+<p><strong>ज्ञान-उद्देश्य:</strong></p>
+<li>[study able हो - …… की परिभाषा बता सके]</li>
+<li>[study able हो - …… की विशेषताएँ सूचीबद्ध कर सके]</li>
+<p><strong>कौशल-उद्देश्य:</strong></p>
+<li>[study able हो - …… का program लिख सके]</li>
+<li>[study able हो - …… operation कर सके]</li>
+<h2>3. शिक्षण के प्रमुख बिंदु और कठिनाइयाँ (प्रमुख बिंदु और कठिनाइयाँ)</h2>
+<li><strong>प्रमुख बिंदु</strong>: [इस पाठ का सबसे मुख्य भाग]</li>
+<li><strong>कठिनाइयाँ</strong>: [study के लिए कठिन, गलत होने की सम्भावना वाले भाग]</li>
+<h2>4. शिक्षण-सामग्री (शिक्षण-सामग्री)</h2>
+<li>[projector/computer/white board]</li>
+<li>[संबंधित software environment]</li>
+<li>[उदाहरण code/handouts]</li>
+<h2>5. शिक्षण-प्रक्रिया (शिक्षण-प्रक्रिया)</h2>
+<h3>चरण 1: प्रवर्तन (प्रवर्तन) — [X मिनट]</h3>
+<li>[प्रश्न, उदाहरण या पुनरावृत्ति से इस पाठ में प्रवेश, रुचि जागना]</li>
+<li>उदाहरण: [रुचि jaगाने वाला प्रश्न या प्रदर्शन design करें]</li>
+<h3>चरण 2: अवलोकन/व्याख्या (व्याख्या) — [X मिनट]</h3>
+<li>[concepts, सिद्धांत, चरणों का systematic व्याख्यान]</li>
+<li>[board या PPT के साथ]</li>
+<li>मुख्य बिंदु: [व्याख्या के मुख्य बिंदु सूची करें]</li>
+<h3>चरण 3: प्रदर्शन (प्रदर्शन) — [X मिनट]</h3>
+<li>[प्रशिक्षक द्वारा मानक कार्य-चरणों का प्रदर्शन]</li>
+<li>[प्रदर्शन के साथ व्याख्या, प्रमुख बिंदुओं और ध्यान की बातों पर जोर]</li>
+<li>उदाहरण: [प्रदर्शन की विशिष्ट कार्य-कार्य]</li>
+<h3>चरण 4: व्यायाम (व्यायाम) — [X मिनट]</h3>
+<li>[study व्यक्तिगत रूप से कार्य-कार्य करें, प्रशिक्षक surroundings में guided करें]</li>
+<li>[कठिनाइयों के लिए व्यक्तिगत help]</li>
+<li>व्यायाम कार्य: [विशिष्ट व्यायाम सामग्री assignment करें]</li>
+<h3>चरण 5: सारांश (सारांश) — [X मिनट]</h3>
+<li>[इस पाठ के मुख्य बिंदुओं का पुनरावृत्ति]</li>
+<li>[study के प्रश्नों का समाधान]</li>
+<li>[कार्य assignment करें]</li>
+<h2>6. समय-विभाजन (समय-विभाजन)</h2>
+<table><thead><tr><th>चरण</th><th>कार्य</th><th>समय</th></tr></thead><tbody><tr><td>1</td><td>प्रवर्तन</td><td>X मिनट</td></tr><tr><td>2</td><td>व्याख्या</td><td>X मिनट</td></tr><tr><td>3</td><td>प्रदर्शन</td><td>X मिनट</td></tr><tr><td>4</td><td>व्यायाम</td><td>X मिनट</td></tr><tr><td>5</td><td>सारांश</td><td>X मिनट</td></tr><tr><td>कुल</td><td></td><td>90 मिनट</td></tr></tbody></table>
+<h2>7. assignment और मूल्यांकन (assignment और मूल्यांकन)</h2>
+<li><strong>assignment</strong>: [कक्षा के बाद दिया गया कार्य]</li>
+<li><strong>मूल्यांकन</strong>: [कक्षा-प्रश्न/छोट tests/practical जाँच की विधियाँ]</li>
+<h2>8. बोर्ड-डिज़ाइन/नोट (बोर्ड-डिज़ाइन/नोट)</h2>
+<pre>
+[बोर्ड-content का layout, या शिक्षण में ध्यान की बातें]
+</pre>
+<h2>9. विषय-विचार (कक्षा-समापन विचार)</h2>
+<li><strong>क्या अच्छा रहा</strong>: [कक्षा के बाद भरें]</li>
+<li><strong>क्या सुधारना है</strong>: [कक्षा के बाद भरें]</li>
+<li><strong>शिक्षण-सुधार उपाय</strong>: [कक्षा के बाद भरें]</li>
+<hr>
+<h2>💡 भरने के सुझाव</h2>
+<li>1. <strong>उद्देश्य विशिष्ट और measurable हों</strong>: &quot;कर सके……&quot; से शुरू करें, generalized न करें.</li>
+<li>2. <strong>समय-विभाजन उचित हो</strong>: व्याख्या और व्यायाम प्रमुख समय लें, &quot;संक्षेप में व्याख्यान,बहुत practice&quot; दिखे.</li>
+<li>3. <strong>प्रदर्शन चरण के चरण स्पष्ट हों</strong>: यह skill-based पाठ का केंद्र है.</li>
+<li>4. <strong>कठिनाइयों को पूर्व-अनुमान लगाएँ</strong>: कठिनाइयों के लिए विशिष्ट व्याख्या और व्यायाम design करें.</li>
+<li>5. पूरा करने के बाद मुझे भेजें, मैं जाँच करके सुधार-सुझाव दूंगा.</li>
+</body></html>

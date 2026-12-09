@@ -1,0 +1,172 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@page {
+  size: A4;
+  margin: 16mm 14mm 18mm 14mm;
+  @bottom-center { content: counter(page) " / " counter(pages); font-size: 9px; color:#888; font-family:'Noto Sans Devanagari'; }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: 'Noto Sans Devanagari', 'FreeSans', sans-serif;
+  color: #2b2b3a; line-height: 1.65; font-size: 10.5pt; margin: 0;
+}
+h1,h2,h3,h4 { font-family:'Noto Sans Devanagari', sans-serif; line-height:1.35; }
+
+/* Cover banner */
+.banner {
+  background: linear-gradient(135deg,#4f6ef7 0%,#7b5cf0 50%,#9b4de8 100%);
+  color:#fff; border-radius:14px; padding:26px 30px; margin-bottom:22px;
+  box-shadow:0 6px 18px rgba(79,110,247,.28); page-break-inside:avoid;
+}
+.banner .kicker { font-size:10px; letter-spacing:2px; text-transform:uppercase; opacity:.9; }
+.banner h1 { margin:8px 0 6px 0; font-size:21pt; color:#fff; }
+.banner .sub { font-size:11pt; opacity:.95; }
+.banner .meta { margin-top:10px; font-size:9.5pt; opacity:.92; }
+
+h2 {
+  font-size:14.5pt; color:#fff; background:linear-gradient(90deg,#4f6ef7,#7b5cf0);
+  border-radius:8px; padding:8px 14px; margin:22px 0 10px 0; page-break-after:avoid;
+}
+h2 .no { background:rgba(255,255,255,.22); border-radius:6px; padding:1px 9px; margin-right:8px; }
+h3 { font-size:12pt; color:#4f46e5; margin:16px 0 6px 0; page-break-after:avoid;
+     border-left:5px solid #7b5cf0; padding-left:10px; }
+h4 { font-size:10.5pt; color:#6d28d9; margin:12px 0 4px 0; page-break-after:avoid; }
+p { margin:6px 0; }
+ul, ol { margin:6px 0 8px 0; padding-left:22px; }
+li { margin:3px 0; }
+strong { color:#4f46e5; }
+b { color:#4f46e5; }
+code {
+  font-family:'DejaVu Sans Mono','FreeMono',monospace; font-size:9pt;
+  background:#f1f0fe; color:#4338ca; padding:1px 5px; border-radius:4px;
+}
+pre {
+  background:#1e1b33; color:#d7d4ff; border-radius:10px; padding:12px 16px;
+  font-family:'DejaVu Sans Mono','FreeMono',monospace; font-size:8.8pt; line-height:1.55;
+  overflow-wrap:break-word; white-space:pre-wrap; page-break-inside:avoid;
+  border-left:5px solid #7b5cf0; margin:10px 0;
+}
+pre code { background:none; color:inherit; padding:0; }
+
+/* Tables */
+table { border-collapse:collapse; width:100%; margin:10px 0; font-size:9.6pt; page-break-inside:auto; }
+th { background:linear-gradient(180deg,#5b7cfa,#7b5cf0); color:#fff; padding:7px 9px; text-align:left;
+     border-radius:6px 6px 0 0; }
+td { border:1px solid #d9d7f5; padding:6px 9px; vertical-align:top; }
+tr:nth-child(even) td { background:#f5f4fe; }
+tr { page-break-inside:avoid; }
+
+/* Callouts */
+.box { border-radius:10px; padding:11px 15px; margin:10px 0; page-break-inside:avoid; }
+.tip   { background:#e7f7ee; border:1.5px solid #2fbf71; }
+.tip   .t { color:#16794a; font-weight:700; }
+.key   { background:#fff4e0; border:1.5px solid #f0a83c; }
+.key   .t { color:#b96a00; font-weight:700; }
+.warn  { background:#fdeaea; border:1.5px solid #e05a5a; }
+.warn  .t { color:#c0392b; font-weight:700; }
+.note  { background:#eef0fe; border:1.5px solid #6b7bf5; }
+.note  .t { color:#4f46e5; font-weight:700; }
+hr { border:none; border-top:2px dashed #d9d7f5; margin:18px 0; }
+.small { font-size:9pt; color:#6b6b7d; }
+.pagebreak { page-break-before: always; }
+</style></head>
+<body>
+<div class="banner" style="background:linear-gradient(135deg,#e11d48 0%,#7b5cf0 55%,#9b4de8 100%)">
+  <div class="kicker">CITS · Computer Software Applications</div>
+  <h1>模拟试卷 · TEST 2</h1>
+  <div class="sub">对标官方题库题型的完整模拟卷（附答案与评分参考）</div>
+  <div class="meta">BharatSkills · हिंदी medium · NSQF Level-5</div>
+</div>
+<h1>प्रतियोगिता परीक्षा 2 — CITS Computer Software Applications (हिंदी)</h1>
+<p>&gt; आधिकारिक question bank (1 वर्षीय, हिंदी और अंग्रेज़ी) के question pattern के अनुरूप. पूर्ण marks 100, 90 मिनट की समय-सीमा.</p>
+<p>&gt; प्रथम भाग: MCQ (प्रत्येक प्रश्न 2 marks, कुल 50 marks); द्वितीय भाग: theory/short answer questions (कुल 50 marks)</p>
+<hr>
+<h2>प्रथम भाग: multiple choice questions (प्रत्येक 2 marks, 25 प्रश्न, 50 marks)</h2>
+<p><strong>1. Switch OSI के किस परत पर कार्य करता है?</strong></p>
+<p>A. परत 1   B. परत 2   C. परत 3   D. परत 4</p>
+<p><strong>2. domain name को IP address में परिवर्तित करने वाला प्रोटोकॉल कौनसा है?</strong></p>
+<p>A. DHCP   B. DNS   C. FTP   D. SMTP</p>
+<p><strong>3. स्वचालित रूप से IP address allocation करने वाला प्रोटोकॉल कौनसा है?</strong></p>
+<p>A. DNS   B. DHCP   C. IP   D. TCP</p>
+<p><strong>4. DBMS का पूर्ण shakl क्या है?</strong></p>
+<p>A. डेटाबेस   B. डेटाबेस प्रबंधन सिस्टम   C. डेटा query भाषा   D. डेटा टेबल</p>
+<p><strong>5. SQL में DDL classified कौनसा command है?</strong></p>
+<p>A. SELECT   B. INSERT   C. CREATE   D. DELETE</p>
+<p><strong>6. दूसरे टेबल के primary key को refere करने वाला, टेबलों के बीच संबंध बनाने वाला फ़ील्ड क्या है?</strong></p>
+<p>A. primary key   B. foreign key   C. index   D. alias</p>
+<p><strong>7. टेबलों के बीच तीन मूल प्रकार के संबंध कौन-से हैं?</strong></p>
+<p>A. insrt, delete, update, search   B. एक-से-एक, एक-से-कई, कई-से-कई   C. parent, sibling, neighbor   D. upper, lower, side</p>
+<p><strong>8. JavaScript built-in objects मेंनीचे दिए में से कौनसा शामिल नहीं है?</strong></p>
+<p>A. Array   B. Date   C. Math   D. Stringx</p>
+<p><strong>9. पेज पर id &quot;msg&quot; वाला element प्राप्त करने के लिए क्या उपयोग होता है?</strong></p>
+<p>A. document.getElementById(&quot;msg&quot;)   B. document.getElementByIds(&quot;msg&quot;)</p>
+<p>C. document.getElement(&quot;msg&quot;)   D. document.find(&quot;msg&quot;)</p>
+<p><strong>10. mouse hover पर trigger होने वाला event कौनसा है?</strong></p>
+<p>A. onclick   B. onload   C. onmouseover   D. onchange</p>
+<p><strong>11. PHP का पूर्ण नाम क्या है?</strong></p>
+<p>A. Personal Hyper Text   B. Hyper Text Pre Processor   C. Pre Text Processor   D. Hyper Text Program</p>
+<p><strong>12. PHP में फ़ाइल में append कर के लिखने के लिए कौन सा mode है?</strong></p>
+<p>A. &quot;r&quot;   B. &quot;w&quot;   C. &quot;a&quot;   D. &quot;x&quot;</p>
+<p><strong>13. PHP से MySQL डेटाबेस connect करने के लिए कौन सा function है?</strong></p>
+<p>A. mysql_connect   B. mysqli_connect   C. db_connect   D. sql_connect</p>
+<p><strong>14. Cookie और Session के बारे में सही कथन कौनसा है?</strong></p>
+<p>A. Cookie server पर storage होता है   B. Session client पर storage होता है</p>
+<p>C. Cookie client पर storage होता है   D. दोनों डेटाबेस में storage होते हैं</p>
+<p><strong>15. Excel में A1 से A5 का औसत निकालने की formula क्या है?</strong></p>
+<p>A. =SUM(A1:A5)   B. =AVERAGE(A1:A5)   C. =MAX(A1:A5)   D. =COUNT(A1:A5)</p>
+<p><strong>16. conditional formatting किस Excel सुविधा का भाग है?</strong></p>
+<p>A. data management   B. chart creation   C. formula calculation   D. sheet protection</p>
+<p><strong>17. Excel VBA editor खोलने का शॉर्टकट क्या है?</strong></p>
+<p>A. Alt+F11   B. Ctrl+F11   C. Alt+F12   D. Ctrl+F12</p>
+<p><strong>18. Java में parent class constructor तक access करने का keyword कौनसा है?</strong></p>
+<p>A. this   B. super   C. new   D. final</p>
+<p><strong>19. class के समान नाम वाला, return type नहीं वाला, object creation पर स्वचालित call होने वाला क्या है?</strong></p>
+<p>A. सामान्य method   B. constructor   C. static method   D. abstract method</p>
+<p><strong>20. interface implement करने के लिए कौनसा keyword है?</strong></p>
+<p>A. extends   B. implements   C. imports   D. includes</p>
+<p><strong>21. निम्नलिखित में checked exception का उदाहरण कौनसा है?</strong></p>
+<p>A. ArithmeticException   B. NullPointerException   C. IOException   D. ArrayIndexOutOfBounds</p>
+<p><strong>22. AWT का पूर्ण नाम क्या है?</strong></p>
+<p>A. Abstract Windowing Toolkit   B. Advanced Window Toolkit</p>
+<p>C. Application Widget Toolkit   D. Abstract Widget Kit</p>
+<p><strong>23. Python में <code>lambda x: x+1</code> क्या है?</strong></p>
+<p>A. सामान्य function   B. anonymous function   C. class   D. module</p>
+<p><strong>24. Python में <code>range(0, 5)</code> द्वारा generate की गई series क्या है?</strong></p>
+<p>A. 1 से 5   B. 0 से 4   C. 0 से 5   D. 1 से 4</p>
+<p><strong>25. Python में फ़ाइल reading के लिए अनुशंसित विधि क्या है?</strong></p>
+<p>A. मैन्युअल fclose   B. with open statement   C. read all command   D. open only</p>
+<hr>
+<h2>द्वितीय भाग: theory/short answer questions (कुल 50 marks)</h2>
+<p><strong>1. TCP/IP मॉडल की चार-परत संरचना समझाएँ, और TCP और UDP के बीच अंतर बताएँ.</strong></p>
+<p><strong>2. DBMS की कार्य-प्रणाली (अल्पात्क 4) बताएँ, और primary key तथा foreign key की भूमिका समझाएँ.</strong></p>
+<p><strong>3. JavaScript में for loop और while loop का code उदाहरण लिखें, और break तथा continue में अंतर बताएँ.</strong></p>
+<p><strong>4. PHP से एक programme लिखें: form द्वारा submit किए गए username को प्राप्त करके &quot;नमस्ते, username&quot; display करे. उपयोग की गई विधि बताएँ.</strong></p>
+<p><strong>5. Excel में data pivot table के उपयोग और creation की प्रक्रिया संक्षेप में लिखें.</strong></p>
+<p><strong>6. Java में encapsulation, inheritance, polymorphism की अवधारणाएँ समझाएँ, प्रत्येक का एक संक्षिप्त उदाहरण दें.</strong></p>
+<p><strong>7. Python द्वारा support किए जाने वाले चार मूल data structures और उनकी विशेषताएँ बताएँ, और module import की तीन विधियाँ लिखें.</strong></p>
+<p><strong>8. LAN (लोकल एरिया नेटवर्क) construction की प्रक्रिया बताएँ, और network सुरक्षा में firewall का महत्व समझाएँ.</strong></p>
+<hr>
+<h2>✅ उत्तर और अंकन संदर्भ</h2>
+<h3>प्रथम भाग के उत्तर (प्रत्येक 2 marks)</h3>
+<table><thead><tr><th>प्रश्न</th><th>उत्तर</th><th>प्रश्न</th><th>उत्तर</th><th>प्रश्न</th><th>उत्तर</th></tr></thead><tbody><tr><td>1</td><td>B</td><td>10</td><td>C</td><td>19</td><td>B</td></tr><tr><td>2</td><td>B</td><td>11</td><td>B</td><td>20</td><td>B</td></tr><tr><td>3</td><td>B</td><td>12</td><td>C</td><td>21</td><td>C</td></tr><tr><td>4</td><td>B</td><td>13</td><td>B</td><td>22</td><td>A</td></tr><tr><td>5</td><td>C</td><td>14</td><td>C</td><td>23</td><td>B</td></tr><tr><td>6</td><td>B</td><td>15</td><td>B</td><td>24</td><td>B</td></tr><tr><td>7</td><td>B</td><td>16</td><td>A</td><td>25</td><td>B</td></tr><tr><td>8</td><td>D</td><td>17</td><td>A</td><td></td><td></td></tr><tr><td>9</td><td>A</td><td>18</td><td>B</td><td></td><td></td></tr></tbody></table>
+<h3>द्वितीय भाग के उत्तर सार</h3>
+<p><strong>1.</strong> TCP/IP चार परत: network access परत, internet परत, transport परत, application परत. <strong>TCP</strong> connection-oriented, विश्वसनीय ट्रांसफर है; <strong>UDP</strong> connectionless, अविश्वसनीय लेकिन तेज़ ट्रांसफर है, real-time applications (वीडियो, voice) के लिए उपयुक्त.</p>
+<p><strong>2.</strong> DBMS कार्य-प्रणाली: data definition (DDL), data manipulation (DML), data control (DCL, अधिकार प्रबंधन), data management (backup/recovery/transaction), data security. <strong>primary key</strong> रिकॉर्ड को समान रूप से पहचानता है, दोहर नहीं सकता, खाली नहीं; <strong>foreign key</strong> दूसरे टेबल के primary key को refere करता है, टेबलों के बीच संबंध बनाता है.</p>
+<p><strong>3.</strong></p>
+<pre>
+for (let i = 1; i &lt;= 3; i++) { console.log(i); }
+let j = 1; while (j &lt;= 3) { console.log(j); j++; }
+</pre>
+<p><strong>break</strong> लूप से बाहर निकलता है; <strong>continue</strong> इस बार को छोड़कर अगली बार continued जाता है.</p>
+<p><strong>4.</strong></p>
+<pre>
+&lt;?php
+$name = $_POST[&quot;username&quot;];
+echo &quot;नमस्ते, &quot; . $name;
+?&gt;
+</pre>
+<p><strong>POST method</strong> का उपयोग ( <code>$_POST</code> द्वारा प्राप्त), form data submit के लिए उपयुक्त.</p>
+<p><strong>5.</strong> data pivot table बड़ी मात्रा में डेटा का <strong>त्वरित total, grouping, analysis</strong> करता है, formula की आवश्यकता नहीं. प्रक्रिया: data area select (heading सहित) → Insert → Pivot Table → स्थान select → fields को rows/columns/values/filters में drag.</p>
+<p><strong>6.</strong> <strong>Encapsulation</strong>: data और methods को bind, details hide (जैसे private variable + getter method); <strong>Inheritance</strong>: subclass parent class code reuse ( <code>class B extends A</code> ); <strong>Polymorphism</strong>: एक ही operation अलग-अलग objects पर अलग-अलग परिणाम (overloading/overriding).</p>
+<p><strong>7.</strong> चार संरचनाएँ: <strong>list (<code>[]</code>, mutable)</strong>, <strong>tuple (<code>()</code>, immutable)</strong>, <strong>dictionary (<code>{}</code>, key-value)</strong>, <strong>set (<code>{}</code>, duplicates remove)</strong>. import विधियाँ: <code>import module</code>, <code>from module import content</code>, <code>import module as alias</code>.</p>
+<p><strong>8.</strong> LAN construction: कार्य योजना → उपकरण चयन (switch/वायर) → physical connection → IP configuration (मैन्युअल या DHCP) → ping test → resource sharing. <strong>Firewall</strong> नेटवर्क traffic की निगरानी और नियंत्रण करता है, rules के अनुसार data packets को allow या block करता है, unauthorized access और attack से बचाता है, network सुरक्षा सुनिश्चित करता है.</p>
+</body></html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@page {
+  size: A4;
+  margin: 16mm 14mm 18mm 14mm;
+  @bottom-center { content: counter(page) " / " counter(pages); font-size: 9px; color:#888; font-family:'Noto Sans Devanagari'; }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: 'Noto Sans Devanagari', 'FreeSans', sans-serif;
+  color: #2b2b3a; line-height: 1.65; font-size: 10.5pt; margin: 0;
+}
+h1,h2,h3,h4 { font-family:'Noto Sans Devanagari', sans-serif; line-height:1.35; }
+
+/* Cover banner */
+.banner {
+  background: linear-gradient(135deg,#4f6ef7 0%,#7b5cf0 50%,#9b4de8 100%);
+  color:#fff; border-radius:14px; padding:26px 30px; margin-bottom:22px;
+  box-shadow:0 6px 18px rgba(79,110,247,.28); page-break-inside:avoid;
+}
+.banner .kicker { font-size:10px; letter-spacing:2px; text-transform:uppercase; opacity:.9; }
+.banner h1 { margin:8px 0 6px 0; font-size:21pt; color:#fff; }
+.banner .sub { font-size:11pt; opacity:.95; }
+.banner .meta { margin-top:10px; font-size:9.5pt; opacity:.92; }
+
+h2 {
+  font-size:14.5pt; color:#fff; background:linear-gradient(90deg,#4f6ef7,#7b5cf0);
+  border-radius:8px; padding:8px 14px; margin:22px 0 10px 0; page-break-after:avoid;
+}
+h2 .no { background:rgba(255,255,255,.22); border-radius:6px; padding:1px 9px; margin-right:8px; }
+h3 { font-size:12pt; color:#4f46e5; margin:16px 0 6px 0; page-break-after:avoid;
+     border-left:5px solid #7b5cf0; padding-left:10px; }
+h4 { font-size:10.5pt; color:#6d28d9; margin:12px 0 4px 0; page-break-after:avoid; }
+p { margin:6px 0; }
+ul, ol { margin:6px 0 8px 0; padding-left:22px; }
+li { margin:3px 0; }
+strong { color:#4f46e5; }
+b { color:#4f46e5; }
+code {
+  font-family:'DejaVu Sans Mono','FreeMono',monospace; font-size:9pt;
+  background:#f1f0fe; color:#4338ca; padding:1px 5px; border-radius:4px;
+}
+pre {
+  background:#1e1b33; color:#d7d4ff; border-radius:10px; padding:12px 16px;
+  font-family:'DejaVu Sans Mono','FreeMono',monospace; font-size:8.8pt; line-height:1.55;
+  overflow-wrap:break-word; white-space:pre-wrap; page-break-inside:avoid;
+  border-left:5px solid #7b5cf0; margin:10px 0;
+}
+pre code { background:none; color:inherit; padding:0; }
+
+/* Tables */
+table { border-collapse:collapse; width:100%; margin:10px 0; font-size:9.6pt; page-break-inside:auto; }
+th { background:linear-gradient(180deg,#5b7cfa,#7b5cf0); color:#fff; padding:7px 9px; text-align:left;
+     border-radius:6px 6px 0 0; }
+td { border:1px solid #d9d7f5; padding:6px 9px; vertical-align:top; }
+tr:nth-child(even) td { background:#f5f4fe; }
+tr { page-break-inside:avoid; }
+
+/* Callouts */
+.box { border-radius:10px; padding:11px 15px; margin:10px 0; page-break-inside:avoid; }
+.tip   { background:#e7f7ee; border:1.5px solid #2fbf71; }
+.tip   .t { color:#16794a; font-weight:700; }
+.key   { background:#fff4e0; border:1.5px solid #f0a83c; }
+.key   .t { color:#b96a00; font-weight:700; }
+.warn  { background:#fdeaea; border:1.5px solid #e05a5a; }
+.warn  .t { color:#c0392b; font-weight:700; }
+.note  { background:#eef0fe; border:1.5px solid #6b7bf5; }
+.note  .t { color:#4f46e5; font-weight:700; }
+hr { border:none; border-top:2px dashed #d9d7f5; margin:18px 0; }
+.small { font-size:9pt; color:#6b6b7d; }
+.pagebreak { page-break-before: always; }
+</style></head>
+<body>
+<div class="banner" style="background:linear-gradient(135deg,#2f6bff 0%,#7b5cf0 55%,#9b4de8 100%)">
+  <div class="kicker">CITS · Computer Software Applications</div>
+  <h1>पूर्ण syllabus ·教学大纲</h1>
+  <div class="sub">CITS Computer Software Applications —课程的全部内容、模块、学习目标与考试结构</div>
+  <div class="meta">BharatSkills · हिंदी medium · NSQF Level-5</div>
+</div>
+<h1>CITS — Computer Software Applications — विस्तृत syllabus (हिंदी)</h1>
+<p>&gt; यह syllabus BharatSkills के आधिकारिक पाठ्यक्रम (NIMI द्वारा प्रकाशित, NSQF Level 5, 2024 संस्करण) पर आधारित है।</p>
+<p>&gt; Trade Theory में कुल 137 lessons हैं, जो 7 modules में बांटी गई हैं।</p>
+<hr>
+<h2>📌 पाठ्यक्रम की मुख्य जानकारी</h2>
+<table><thead><tr><th>विषय</th><th>विवरण</th></tr></thead><tbody><tr><td>course का नाम</td><td>Computer Software Applications (कंप्यूटर सॉफ्टवेयर अनुप्रयोग)</td></tr><tr><td>scheme</td><td>CITS — Craft Instructor Training Scheme (शिल्प प्रशिक्षक प्रशिक्षण योजना)</td></tr><tr><td>course का उद्देश्य</td><td>ITI/व्यावसायिक प्रशिक्षण संस्थानों के लिए <strong>सॉफ्टवेयर प्रशिक्षक (Instructor)</strong> बनाना</td></tr><tr><td>अवधि</td><td>1 वर्ष, 2 semesters में (हर semester 6 महीने)</td></tr><tr><td>NSQF स्तर</td><td>Level 5</td></tr><tr><td>क्षेत्र</td><td>IT &amp; ITES</td></tr><tr><td>प्रवेश योग्यता</td><td>कंप्यूटर से संबंधित डिग्री/डिप्लोमा, PGDCA, NIELIT B level, या 10th+1 वर्ष COPA/DBSA NTC</td></tr><tr><td>परीक्षा</td><td>NCVT द्वारा आयोजित अंतिम theory + practical परीक्षा</td></tr><tr><td>उपयुक्त पेशे</td><td>ITI प्रशिक्षक, कंप्यूटर ऑपरेटर, प्रोग्रामिंग असिस्टेंट, डेटाबेस administrator, वेब पेज डिजाइनर</td></tr></tbody></table>
+<hr>
+<h2>📘 MODUL 1 — Network Architecture (नेटवर्क आर्कीटेक्चर) (lessons 1-17)</h2>
+<h3>सीखने के उद्देश्य:</h3>
+<li>LAN (लोकल एरिया नेटवर्क) स्थापित करके विभिन्न नेटवर्क उपकरणों को कॉन्फ़िगर करना</li>
+<li>विभिन्न नेटवर्क एप्लिकेशनों को managed करना</li>
+<li>नेटवर्क को सुरक्षित करना और cyber सुरक्षा समस्याओं से निपटना</li>
+<h3>मुख्य विषय:</h3>
+<li>1. <strong>Layering (परतीकरण)</strong> — OSI सात-परत मॉडल, TCP/IP मॉडल, हरपरत की कार्यवाहियाँ</li>
+<li>2. <strong>Protocols (प्रोटोकॉल)</strong> — प्रोटोकॉल की परिभाषा,परत-दर-परत काम करना</li>
+<li>3. <strong>Internet Protocols</strong> — HTTP, HTTPS, TCP/IP</li>
+<li>4. <strong>Network Protocols</strong> — Ethernet (एथernet), IPv4, IPv6</li>
+<li>5. <strong>Communication Protocols</strong> — संचार प्रोटोकॉलों का परिचय</li>
+<li>6. <strong>नेटवर्क उपकरण</strong> — Router, Switch, Hub, Bridge, Gateway, Modem की कार्यवाहियाँ और कॉन्फ़िगरेशनगुरेशन</li>
+<li>7. <strong>LAN setup &amp; configuration</strong> — लोकल एरिया नेटवर्क का निर्माण</li>
+<li>8. <strong>नेटवर्क अनुप्रयोग प्रबंधन</strong> — नेटवर्क सेवाओं का स्पष्टना और प्रबंधन</li>
+<li>9. <strong>नेटवर्क सुरक्षा</strong> — firewall, डेटा सुरक्षा, malware सुरक्षा, नेटवर्क मॉनिटरिंग</li>
+<h3>महत्वपूर्ण Kontsept (परीक्षा में अनिवार्य):</h3>
+<li>OSI मॉडल के 7परतों के नाम और क्रम ( नीचे से ऊपर तक )</li>
+<li>TCP/IP चार-परत मॉडल</li>
+<li>HTTP और HTTPS के बीच अंतर</li>
+<li>IPv4 और IPv6 के बीच अंतर</li>
+<li>Router और Switch के बीच अंतर</li>
+<hr>
+<h2>📗 MODUL 2 — Database Concepts (डेटाबेस अवधारणाएँ) (lessons 18-36)</h2>
+<h3>सीखने के उद्देश्य:</h3>
+<li>डेटाबेस सिस्टम की मूल अवधारणाओं और अनुप्रयोगों को समझना</li>
+<li>MySQL का उपयोग करके डेटाबेस फ़ाइलें बनाना और प्रबंधित करना</li>
+<li>जानकारी को संभालना, संग्रहीत करना और organised करना, जिससे access और विश्लेषण आसान हो</li>
+<h3>मुख्य विषय:</h3>
+<li>1. <strong>डेटाबेस की मूल अवधारणाएँ</strong> — डेटाबेस क्या है, data, table, record, field</li>
+<li>2. <strong>DBMS (Data Base Management System)</strong> — परिभाषा, कार्य, लाभ</li>
+<li>3. <strong>RDBMS (Relational DBMS)</strong> — रिलेशनल मॉडल, टेबलों के बीच संबंध</li>
+<li>4. <strong>डेटाबेस objects</strong> — Table, View, Query, Report</li>
+<li>5. <strong>SQL (Structured Query Language)</strong> — SQL के वर्ग (DDL, DML, DCL, TCL)</li>
+<li>6. <strong>MySQL practical</strong> — installation, डेटाबेस बनाना, टेबल बनाना, data inserted, search, update, delete</li>
+<li>7. <strong>डेटा organisation और विश्लेषण</strong> — डेटा को कैसे संग्रहीत, retrieve,विश्लेषण और report किया जाता है</li>
+<h3>महत्वपूर्ण Kontsept:</h3>
+<li>DBMS और RDBMS के बीच अंतर</li>
+<li>SQL statement के वर्गानुसार वर्गीकरण और प्रचलित commands</li>
+<li>Primary Key, Foreign Key</li>
+<li>प्रचलित SQL commands: CREATE, ALTER, DROP, INSERT, SELECT, UPDATE, DELETE</li>
+<hr>
+<h2>📙 MODUL 3 — Introduction to JavaScript (lessons 37-46)</h2>
+<h3>सीखने के उद्देश्य:</h3>
+<li>JavaScript के methods का उपयोग करके साफ़, maintainable code लिखना</li>
+<li>JavaScript का उपयोग करके वेब पेज बनाना और विकसित करना</li>
+<li>वेब पेज को slow होते हुए बिना interactivity features बनाना</li>
+<h3>मुख्य विषय:</h3>
+<li>1. <strong>JavaScript का परिचय</strong> — JS क्या है, विशेषताएँ, उपयोग (client-side और server-side)</li>
+<li>2. <strong>JS को HTML में include करने के तीन तरीके</strong></li>
+<li>3. <strong>variables और data types</strong> — var/let/const, मूल data types</li>
+<li>4. <strong>operators और expressions</strong> — arithmetic, comparison, logical, assignment operators</li>
+<li>5. <strong>conditional statements</strong> — if, else if, else, switch</li>
+<li>6. <strong>loop statements</strong> — for, while, do-while, break, continue</li>
+<li>7. <strong>functions</strong> — function definition, parameters, return value</li>
+<li>8. <strong>arrays और objects</strong> — array operations, objects, built-in objects (Array, Date, Math)</li>
+<li>9. <strong>DOM operations</strong> — elements प्राप्त करना, content संशोधित करना, event handling (interactive features)</li>
+<h3>महत्वपूर्ण Kontsept:</h3>
+<li>JS include करने के तीन तरीके</li>
+<li>let और var के बीच अंतर</li>
+<li>प्रचलित events (onclick, onload)</li>
+<li>DOM की मूल operations</li>
+<hr>
+<h2>📕 MODUL 4 — PHP (Hyper Text Pre Processor) (lessons 47-62)</h2>
+<h3>सीखने के उद्देश्य:</h3>
+<li>server पर फ़ाइलें बनाना, खोलना, पढ़ना, लिखना, हटाना और बंद करना</li>
+<li>server-side scripting विकसित करना</li>
+<li>interactive website और web applications बनाना और विकसित करना</li>
+<h3>मुख्य विषय:</h3>
+<li>1. <strong>PHP का परिचय</strong> — PHP क्या है, इतिहास (Rasmus Lerdorf, 1994), विशेषताएँ, लाभ</li>
+<li>2. <strong>PHP environment setup</strong> — XAMPP/WAMP installation, Apache configuration</li>
+<li>3. <strong>PHP syntax basics</strong> — tags, variables, data types, operators</li>
+<li>4. <strong>conditions और loops</strong> — if, switch, for, while</li>
+<li>5. <strong>functions</strong> — built-in functions और custom functions</li>
+<li>6. <strong>arrays</strong> — indexed arrays, associative arrays</li>
+<li>7. <strong>form processing</strong> — GET और POST methods, form data receiving</li>
+<li>8. <strong>file operations</strong> — फ़ाइलों को खोलना, पढ़ना, लिखना, हटाना, बंद करना</li>
+<li>9. <strong>database connection</strong> — PHP से MySQL connection (mysqli)</li>
+<li>10. <strong>Cookie और Session</strong> — session management</li>
+<h3>महत्वपूर्ण Kontsept:</h3>
+<li>PHP code को include करने का तरीका <code>&lt;?php ... ?&gt;</code></li>
+<li>GET और POST के बीच अंतर</li>
+<li>Cookie और Session के बीच अंतर</li>
+<li>server-side script और client-side script के बीच अंतर</li>
+<hr>
+<h2>📓 MODUL 5 — Advanced Excel (lessons 63-77)</h2>
+<h3>सीखने के उद्देश्य:</h3>
+<li>advanced Excel formulas का उपयोग करके spreadsheets विकसित करना</li>
+<li>advanced charts, tables और graphs को manage करना</li>
+<li>साधारण data visualization के लिए साधारण Power Query और Power BI विकसित करना</li>
+<h3>मुख्य विषय:</h3>
+<li>1. <strong>advanced formulas</strong> — प्रचलित functions, nested functions, array formulas</li>
+<li>2. <strong>conditional &amp; logical functions</strong> — IF, IFS, AND, OR, NOT, IFERROR</li>
+<li>3. <strong>lookup &amp; reference functions</strong> — VLOOKUP, HLOOKUP, MATCH, INDEX</li>
+<li>4. <strong>Pivot Table</strong> — creation, layout, analysis</li>
+<li>5. <strong>advanced charts</strong> — विभिन्न chart types का creation और customization</li>
+<li>6. <strong>data management</strong> — sorting, filtering, subtotal, data validation</li>
+<li>7. <strong>sheet protection</strong> — password से worksheet protection</li>
+<li>8. <strong>VBA basics</strong> — macro recording, Visual Basic Editor, modules</li>
+<li>9. <strong>Power Query &amp; Power BI</strong> — साधारण data visualization का परिचय</li>
+<h3>महत्वपूर्ण Kontsept:</h3>
+<li>VLOOKUP syntax और उपयोग</li>
+<li>Pivot Table का महत्व</li>
+<li>sheet protection का स्पष्टना</li>
+<li>macro और VBA की मूल अवधारणाएँ</li>
+<hr>
+<h2>📔 MODUL 6 — Object Oriented Programming &amp; Java Language (lessons 78-119)</h2>
+<h3>सीखने के उद्देश्य:</h3>
+<li>Java के माध्यम से object-oriented concepts के अनुसार program designs implement करना</li>
+<li>Java language components को identify करना और applications में उनकी cooperation को समझना</li>
+<li>Java (AWT, Applet) का उपयोग करके dynamic web pages designing करना</li>
+<h3>यह module 6 lessons में है:</h3>
+<li>1. <strong>lessons 78-84: OOP और Java language basics</strong></li>
+<li>Object-Oriented Programming की अवधारणा</li>
+<li>OOP और procedural programming का तुलनात्मक अध्ययन, OOP के लाभ</li>
+<li>Java language का परिचय, विशेषताएँ, JDK/JRE/JVM</li>
+<li>class और object, member variables और methods</li>
+<li>2. <strong>lessons 85-93: Java program flow control</strong></li>
+<li>control statements: if-else, switch</li>
+<li>loops: for, while, do-while, break, continue</li>
+<li>3. <strong>lessons 94-100: Java classes, overloading और inheritance</strong></li>
+<li>constructors, method overloading</li>
+<li>inheritance, super keyword</li>
+<li>4. <strong>lessons 101-108: multithreading और exception handling</strong></li>
+<li>multithreading concept, thread creation</li>
+<li>exception handling: try, catch, finally, throw, exception types</li>
+<li>5. <strong>lessons 109-115: abstract classes और interfaces</strong></li>
+<li>abstract class</li>
+<li>interface</li>
+<li>abstract class और interface के बीच अंतर</li>
+<li>6. <strong>lessons 116-119: Abstract Windowing Toolkit (AWT)</strong></li>
+<li>AWT components, layout managers</li>
+<li>Applet, GUI design basics</li>
+<h3>महत्वपूर्ण Kontsept:</h3>
+<li>OOP के चार P: encapsulation, inheritance, polymorphism, abstraction</li>
+<li>JDK, JRE, JVM के बीच अंतर</li>
+<li>method overloading vs method overriding</li>
+<li>abstract class और interface के बीच अंतर</li>
+<li>try-catch-finally structure</li>
+<hr>
+<h2>📒 MODUL 7 — Programming Language (Python) (lessons 120-137)</h2>
+<h3>सीखने के उद्देश्य:</h3>
+<li>Python का उपयोग करके basic programs बनाना</li>
+<li>Python programming की मूल अवधारणाओं को समझना और basic applications विकसित करना</li>
+<li>built-in modules का उपयोग करके जटिल computing problems समाधान करेंना</li>
+<h3>मुख्य विषय:</h3>
+<li>1. <strong>Python का परिचय और इतिहास</strong> — Guido van Rossum, 1991, विशेषताएँ, अनुप्रयोग क्षेत्र</li>
+<li>2. <strong>Python environment setup</strong> — installation, IDLE, Jupyter</li>
+<li>3. <strong>basic syntax</strong> — indentation rules, variables, data types</li>
+<li>4. <strong>operators</strong> — arithmetic, comparison, logical, assignment</li>
+<li>5. <strong>control flow</strong> — if, for, while, break, continue</li>
+<li>6. <strong>functions</strong> — definition, parameters, return value, lambda</li>
+<li>7. <strong>lists, tuples, dicts, sets</strong> — चार मुख्य data structures</li>
+<li>8. <strong>file operations</strong> — फ़ाइलों का पठन-लेखन</li>
+<li>9. <strong>modules और packages</strong> — built-in modules का उपयोग</li>
+<li>10. <strong>exception handling</strong> — try, except, finally</li>
+<h3>महत्वपूर्ण Kontsept:</h3>
+<li>Python indentation rules</li>
+<li>list vs tuple vs dict</li>
+<li>lambda function</li>
+<li>module import methods</li>
+<hr>
+<h2>🧩 Soft Skills (सॉफ्ट कौशल) भाग</h2>
+<p>CITS पाठ्यक्रम में soft skills का भाग भी शामिल है:</p>
+<li><strong>communication skills (संचार कौशल)</strong>: verbal और non-verbal communication</li>
+<li><strong>self management &amp; personality development (स्व-प्रबंधन और व्यक्तित्व विकास)</strong></li>
+<li><strong>interview techniques, group discussion (मुलाकात तकनीक, समूह चर्चा)</strong></li>
+<li><strong>time management (समय प्रबंधन)</strong></li>
+<li><strong>entrepreneurship skills (उद्यम कौशल)</strong></li>
+<li><strong>logical reasoning (तार्किक तर्क)</strong></li>
+<li><strong>energy &amp; environment (ऊर्जा और पर्यावरण)</strong></li>
+<li><strong>ICT skills, green skills</strong></li>
+<hr>
+<h2>📝 परीक्षा संरचना (question bank और पाठ्यक्रम के अनुसार संदर्भ)</h2>
+<li><strong>question types</strong>: multiple choice questions (MCQ) + short answer/theory questions</li>
+<li>आधिकारिक question bank में शामिल हैं: <strong>Trade Theory Set 1/2/3</strong> (1 वर्षीय, हिंदी और अंग्रेज़ी द्वाभाषीभाषी), <strong>Trade Practical sample paper</strong>, <strong>entrance exam paper (AICET)</strong></li>
+<li><strong>practical assessment</strong>: lesson plan, demonstration plan, assignment sheets, video recording, record books, viva</li>
+<p>&gt; 💡 आधिकारिक mock test वेबसाइट पर &quot;Coming soon&quot; के रूप में दर्शाया गया है, इसलिए इस पैकेज में मैंने <strong>2 set पूरे हिंदी mock papers</strong> बनाए हैं ( <code>04_mock_tests/</code> में देखें), question types और difficulty आधिकारिक question bank के अनुरूप है।</p>
+</body></html>

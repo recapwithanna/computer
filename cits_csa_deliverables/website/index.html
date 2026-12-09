@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home · CITS Computer Software Applications</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --primary:#4f6ef7;--primary2:#7b5cf0;--accent:#9b4de8;
+  --ink:#23212f;--muted:#6b6b80;--bg:#f6f6fe;--card:#ffffff;
+  --green:#0e9f6e;--orange:#d97706;--red:#e11d48;--teal:#0891b2;--pink:#db2777;
+}
+body{font-family:'Noto Sans Devanagari','FreeSans',system-ui,sans-serif;color:var(--ink);
+  background:var(--bg);line-height:1.7;font-size:16px}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* Nav */
+nav{position:sticky;top:0;z-index:50;background:linear-gradient(90deg,#4f6ef7,#7b5cf0,#9b4de8);
+  box-shadow:0 4px 14px rgba(79,110,247,.3)}
+nav .wrap{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:10px 18px;flex-wrap:wrap}
+nav .brand{color:#fff;font-weight:800;font-size:17px;white-space:nowrap;margin-right:12px}
+nav a.link{color:#fff;padding:7px 13px;border-radius:999px;font-size:14.5px;font-weight:600;transition:.2s}
+nav a.link:hover{background:rgba(255,255,255,.22);text-decoration:none}
+nav a.link.active{background:rgba(255,255,255,.95);color:var(--primary)}
+
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#4f6ef7 0%,#7b5cf0 55%,#9b4de8 100%);color:#fff;
+  padding:64px 24px 72px;text-align:center;border-radius:0 0 26px 26px}
+.hero h1{font-size:34px;margin-bottom:14px;line-height:1.3}
+.hero p{font-size:18px;opacity:.95;max-width:760px;margin:0 auto 22px}
+.hero .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+.hero .badge{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);
+  padding:7px 16px;border-radius:999px;font-size:14px;font-weight:600}
+
+/* Sections & headings */
+.section{padding:42px 0}
+h2.page-title{font-size:27px;color:var(--primary);margin-bottom:6px}
+.page-sub{color:var(--muted);margin-bottom:26px;font-size:15.5px}
+h2{font-size:21px;color:#fff;background:linear-gradient(90deg,var(--primary),var(--primary2));
+  border-radius:10px;padding:11px 18px;margin:34px 0 14px;page-break-after:avoid}
+h3{font-size:18px;color:var(--primary2);margin:24px 0 8px;border-left:5px solid var(--primary2);padding-left:12px}
+h4{font-size:16px;color:var(--accent);margin:18px 0 6px}
+p{margin:10px 0}
+ul,ol{margin:10px 0 14px 24px}
+li{margin:5px 0}
+strong,b{color:var(--primary)}
+
+code{font-family:'DejaVu Sans Mono',monospace;font-size:14px;background:#eef0fe;color:#4338ca;
+  padding:2px 7px;border-radius:5px}
+pre{background:#1e1b33;color:#d7d4ff;border-radius:12px;padding:16px 20px;
+  font-family:'DejaVu Sans Mono',monospace;font-size:13.5px;line-height:1.6;
+  overflow-x:auto;border-left:5px solid var(--primary2);margin:14px 0}
+pre code{background:none;color:inherit;padding:0}
+
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14.5px;background:#fff;border-radius:10px;overflow:hidden}
+th{background:linear-gradient(180deg,#5b7cfa,#7b5cf0);color:#fff;padding:10px 13px;text-align:left}
+td{border:1px solid #e3e1f7;padding:9px 13px;vertical-align:top}
+tr:nth-child(even) td{background:#f7f6fe}
+
+.box{border-radius:12px;padding:14px 18px;margin:14px 0}
+.tip{background:#e7f7ee;border:1.5px solid #2fbf71}.tip .t{color:#16794a;font-weight:700}
+.key{background:#fff4e0;border:1.5px solid #f0a83c}.key .t{color:#b96a00;font-weight:700}
+.warn{background:#fdeaea;border:1.5px solid #e05a5a}.warn .t{color:#c0392b;font-weight:700}
+.note{background:#eef0fe;border:1.5px solid #6b7bf5}.note .t{color:#4f46e5;font-weight:700}
+hr{border:none;border-top:2px dashed #d9d7f5;margin:26px 0}
+
+/* Cards grid (home) */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;margin-top:28px}
+.card{background:var(--card);border-radius:16px;padding:24px;box-shadow:0 6px 18px rgba(79,110,247,.1);
+  border-top:5px solid var(--primary);transition:.2s}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(79,110,247,.2)}
+.card .ic{font-size:30px;margin-bottom:10px}
+.card h3{border:none;padding:0;margin:0 0 8px;color:var(--ink)}
+.card p{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+.card .go{display:inline-block;font-weight:700;color:var(--primary)}
+.c-blue{border-top-color:#2f6bff}.c-green{border-top-color:#0e9f6e}.c-purple{border-top-color:#7c3aed}
+.c-orange{border-top-color:#d97706}.c-red{border-top-color:#e11d48}.c-teal{border-top-color:#0891b2}.c-pink{border-top-color:#db2777}
+
+/* Module list (home) */
+.mod-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:24px}
+.mod{background:#fff;border-radius:14px;padding:18px 20px;border-left:6px solid var(--primary);box-shadow:0 4px 12px rgba(0,0,0,.05)}
+.mod .n{font-size:13px;font-weight:700;color:#fff;background:var(--primary);border-radius:6px;padding:2px 10px;display:inline-block;margin-bottom:8px}
+.mod h4{margin:0 0 4px;color:var(--ink);font-size:16px}
+.mod p{margin:0;color:var(--muted);font-size:14px}
+
+/* Footer */
+footer{background:#1e1b33;color:#c9c6e8;padding:34px 24px;margin-top:50px;text-align:center;font-size:14.5px}
+footer b{color:#fff}
+
+@media(max-width:640px){.hero h1{font-size:26px}.hero p{font-size:15px}nav .brand{display:none}}
+</style></head><body>
+<nav><div class="wrap"><span class="brand">🎓 CITS · Computer Software</span><a class="link active" href="index.html">Home</a><a class="link " href="syllabus.html">syllabus</a><a class="link " href="notes.html">notes</a><a class="link " href="questions.html">questions</a><a class="link " href="mock-tests.html">mock test</a><a class="link " href="teaching.html">teaching</a><a class="link " href="revision.html">revision</a><a class="link " href="glossary.html">glossary</a></div></nav>
+<div class="wrap">
+<div class="section">
+<h2 class="page-title">Home</h2>
+
+
+<div class="hero">
+  <h1>CITS Computer Software Applications</h1>
+  <p>भारत सरकार BharatSkills के आधिकारिक पाठ्यक्रम पर आधारित, <b>हिंदी medium</b> का पूर्ण study वेबसाइट — syllabus, notes, practice, mock tests, teaching method और revision सब एक जगह।</p>
+  <div class="badges">
+    <span class="badge">1 वर्ष course</span>
+    <span class="badge">NSQF Level-5</span>
+    <span class="badge">7 modules</span>
+    <span class="badge">हिंदी medium</span>
+  </div>
+</div>
+<div class="section" style="padding-top:30px">
+  <h2>Website का संरचना</h2>
+  <p class="page-sub">आइए, निम्नलिखित sections में study करें:</p>
+  <div class="grid"><div class="card c-blue"><div class="ic">📘</div><h3>Syllabus</h3><p>पूरा course का syllabus, 7 modules, objectives, परीक्षा संरचना</p><a class="go" href="syllabus.html">जानें →</a></div><div class="card c-green"><div class="ic">📝</div><h3>notes</h3><p>7 modules का विस्तृत हिंदी नोट्स — concept, उदाहरण, code</p><a class="go" href="notes.html">जानें →</a></div><div class="card c-purple"><div class="ic">✏️</div><h3>question practice</h3><p>question bank pattern के अनुसार अभ्यास, उत्तर और व्याख्या</p><a class="go" href="questions.html">जानें →</a></div><div class="card c-red"><div class="ic">🏁</div><h3>mock tests</h3><p>2 sets पूर्ण mock papers, उत्तर और अंकन संदर्भ</p><a class="go" href="mock-tests.html">जानें →</a></div><div class="card c-orange"><div class="ic">🧑‍🏫</div><h3>teaching methodology</h3><p>प्रशिक्षक training: शिक्षण-पद्धति, पाठ-योजना टेम्पलेट</p><a class="go" href="teaching.html">जानें →</a></div><div class="card c-teal"><div class="ic">🔁</div><h3>revision</h3><p>परीक्षा-पूर्व त्वरित पुनरावृत्ति, अनिवार्य बिंदु</p><a class="go" href="revision.html">जानें →</a></div><div class="card c-pink"><div class="ic">📚</div><h3>glossary</h3><p>हिंदी-अंग्रेज़ी शब्द-कोश, सभी modules के terms</p><a class="go" href="glossary.html">जानें →</a></div></div>
+</div>
+<div class="section">
+  <h2>7 Modules का अवलोकन</h2>
+  <p class="page-sub">course के सात modules:</p>
+  <div class="mod-list"><div class="mod"><span class="n">MODUL 1</span><h4>Network Architecture</h4><p>layering, protocols, LAN, नेटवर्क सुरक्षा</p></div><div class="mod"><span class="n">MODUL 2</span><h4>Database Concepts</h4><p>DBMS, RDBMS, SQL, MySQL</p></div><div class="mod"><span class="n">MODUL 3</span><h4>Introduction to JavaScript</h4><p>variables, loops, functions, DOM</p></div><div class="mod"><span class="n">MODUL 4</span><h4>PHP</h4><p>server-side script, file ops, MySQL, Cookie/Session</p></div><div class="mod"><span class="n">MODUL 5</span><h4>Advanced Excel</h4><p>functions, VLOOKUP, pivot table, VBA, Power BI</p></div><div class="mod"><span class="n">MODUL 6</span><h4>OOP & Java</h4><p>OOP concepts, Java basics, AWT</p></div><div class="mod"><span class="n">MODUL 7</span><h4>Python</h4><p>data structures, functions, modules, exceptions</p></div></div>
+</div>
+<div class="section">
+  <h2>कैसे study करें</h2>
+  <div class="box note"><span class="t">💡 अध्ययन का क्रम</span>
+  <ol>
+    <li>पहले <a href="syllabus.html">syllabus</a> पढ़ें — परीक्षा में क्या आता है समझ लें</li>
+    <li>modules के क्रम में <a href="notes.html">notes</a> पढ़ें</li>
+    <li>प्रत्येक module के बाद <a href="questions.html">question practice</a> करें</li>
+    <li>सभी सीख लेने के बाद <a href="mock-tests.html">mock tests</a> से self-test लें</li>
+    <li>परीक्षा-पूर्व <a href="revision.html">revision</a> और <a href="glossary.html">glossary</a> देखें</li>
+  </ol>
+  </div>
+</div>
+
+</div>
+</div>
+<footer><b>CITS — Computer Software Applications</b> · BharatSkills · हिंदी medium · NSQF Level-5<br>
+सामग्री bazaar skills के आधिकारिक पाठ्यक्रम पर आधारित · 2026</footer>
+</body></html>
