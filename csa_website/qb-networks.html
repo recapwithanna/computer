@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computer Networks · Paper-I · 76 Questions — CITS CSA 2027</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo">🎓</span>CITS CSA 2027</a>
+    <button class="menu-toggle" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="syllabus.html">Syllabus</a></li>
+      <li><a class="active" href="bank.html">Question Bank</a></li>
+      <li><a href="reports.html">PYQ Reports</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><button class="theme-btn" onclick="toggleTheme()" title="Theme toggle">🌙</button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-header">
+  <h1>🌐 Computer Networks · Paper-I · 76 Questions</h1>
+  <p>Topologies, OSI, TCP/IP, Error Detection, IP Addressing, MAC Protocols, Routing, Security & Cryptography — solved with Hindi/Bilingual explanations.</p>
+</header>
+
+<section class="container">
+  <div class="chip-row">
+      <a class="chip" href="#q1">Q1</a>
+      <a class="chip" href="#q2">Q2</a>
+      <a class="chip" href="#q3">Q3</a>
+      <a class="chip" href="#q4">Q4</a>
+      <a class="chip" href="#q5">Q5</a>
+      <a class="chip" href="#q6">Q6</a>
+      <a class="chip" href="#q7">Q7</a>
+      <a class="chip" href="#q8">Q8</a>
+      <a class="chip" href="#q9">Q9</a>
+      <a class="chip" href="#q10">Q10</a>
+      <a class="chip" href="#q11">Q11</a>
+      <a class="chip" href="#q12">Q12</a>
+      <a class="chip" href="#q13">Q13</a>
+      <a class="chip" href="#q14">Q14</a>
+      <a class="chip" href="#q15">Q15</a>
+      <a class="chip" href="#q16">Q16</a>
+      <a class="chip" href="#q17">Q17</a>
+      <a class="chip" href="#q18">Q18</a>
+      <a class="chip" href="#q19">Q19</a>
+      <a class="chip" href="#q20">Q20</a>
+      <a class="chip" href="#q21">Q21</a>
+      <a class="chip" href="#q22">Q22</a>
+      <a class="chip" href="#q23">Q23</a>
+      <a class="chip" href="#q24">Q24</a>
+      <a class="chip" href="#q25">Q25</a>
+      <a class="chip" href="#q26">Q26</a>
+      <a class="chip" href="#q27">Q27</a>
+      <a class="chip" href="#q28">Q28</a>
+      <a class="chip" href="#q29">Q29</a>
+      <a class="chip" href="#q30">Q30</a>
+      <a class="chip" href="#q31">Q31</a>
+      <a class="chip" href="#q32">Q32</a>
+      <a class="chip" href="#q33">Q33</a>
+      <a class="chip" href="#q34">Q34</a>
+      <a class="chip" href="#q35">Q35</a>
+      <a class="chip" href="#q36">Q36</a>
+      <a class="chip" href="#q37">Q37</a>
+      <a class="chip" href="#q38">Q38</a>
+      <a class="chip" href="#q39">Q39</a>
+      <a class="chip" href="#q40">Q40</a>
+      <a class="chip" href="#q41">Q41</a>
+      <a class="chip" href="#q42">Q42</a>
+      <a class="chip" href="#q43">Q43</a>
+      <a class="chip" href="#q44">Q44</a>
+      <a class="chip" href="#q45">Q45</a>
+      <a class="chip" href="#q46">Q46</a>
+      <a class="chip" href="#q47">Q47</a>
+      <a class="chip" href="#q48">Q48</a>
+      <a class="chip" href="#q49">Q49</a>
+      <a class="chip" href="#q50">Q50</a>
+      <a class="chip" href="#q51">Q51</a>
+      <a class="chip" href="#q52">Q52</a>
+      <a class="chip" href="#q53">Q53</a>
+      <a class="chip" href="#q54">Q54</a>
+      <a class="chip" href="#q55">Q55</a>
+      <a class="chip" href="#q56">Q56</a>
+      <a class="chip" href="#q57">Q57</a>
+      <a class="chip" href="#q58">Q58</a>
+      <a class="chip" href="#q59">Q59</a>
+      <a class="chip" href="#q60">Q60</a>
+      <a class="chip" href="#q61">Q61</a>
+      <a class="chip" href="#q62">Q62</a>
+      <a class="chip" href="#q63">Q63</a>
+      <a class="chip" href="#q64">Q64</a>
+      <a class="chip" href="#q65">Q65</a>
+      <a class="chip" href="#q66">Q66</a>
+      <a class="chip" href="#q67">Q67</a>
+      <a class="chip" href="#q68">Q68</a>
+      <a class="chip" href="#q69">Q69</a>
+      <a class="chip" href="#q70">Q70</a>
+      <a class="chip" href="#q71">Q71</a>
+      <a class="chip" href="#q72">Q72</a>
+      <a class="chip" href="#q73">Q73</a>
+      <a class="chip" href="#q74">Q74</a>
+      <a class="chip" href="#q75">Q75</a>
+      <a class="chip" href="#q76">Q76</a>
+  </div>
+  <div class="q-card" id="q1">
+    <div class="q-head"><span class="q-num">Q1</span><div class="q-text">Kaunsa network topology nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Singleton Network</li>
+        <li><span class="opt-mark">B.</span>Star Network</li>
+        <li><span class="opt-mark">C.</span>Ring Network</li>
+        <li><span class="opt-mark">D.</span>Hybrid Network</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Standard topologies: Star, Ring, Bus, Mesh, Tree, Hybrid.</div></div>
+  </div>
+<div class="q-card" id="q2">
+    <div class="q-head"><span class="q-num">Q2</span><div class="q-text">4 nodes ke mesh topology mein maximum links?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>N</li>
+        <li><span class="opt-mark">B.</span>N-1</li>
+        <li><span class="opt-mark">C.</span>N(N-1)</li>
+        <li><span class="opt-mark">D.</span>(N(N-1))/2</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Full mesh mein n nodes ke liye links = n(n-1)/2. 4 nodes = 6.</div></div>
+  </div>
+<div class="q-card" id="q3">
+    <div class="q-head"><span class="q-num">Q3</span><div class="q-text">Mesh topology mein n devices hain to har device ke paas kitne ports chahiye?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Mesh</li>
+        <li><span class="opt-mark">B.</span>Star</li>
+        <li><span class="opt-mark">C.</span>Bus</li>
+        <li><span class="opt-mark">D.</span>Ring</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A (Mesh)</strong> — Mesh mein har device (n-1) doosre devices se connect hota hai.</div></div>
+  </div>
+<div class="q-card" id="q4">
+    <div class="q-head"><span class="q-num">Q4</span><div class="q-text">Kaunsa LAN technology nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>FDDI</li>
+        <li><span class="opt-mark">B.</span>Token Ring</li>
+        <li><span class="opt-mark">C.</span>Ethernet</li>
+        <li><span class="opt-mark">D.</span>Frame Relay</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Frame Relay WAN technology hai.</div></div>
+  </div>
+<div class="q-card" id="q5">
+    <div class="q-head"><span class="q-num">Q5</span><div class="q-text">Protocol, host computer, port aur path define karne ka standard?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>IP address</li>
+        <li><span class="opt-mark">B.</span>Uniform Resource Locator (URL)</li>
+        <li><span class="opt-mark">C.</span>MAC address</li>
+        <li><span class="opt-mark">D.</span>POP address</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — URL mein protocol, host, port, path sab shamil hote hain.</div></div>
+  </div>
+<div class="q-card" id="q6">
+    <div class="q-head"><span class="q-num">Q6</span><div class="q-text">Slotted LAN mein n stations, har station probability p se transmit karta hai. Sirf ek station transmit karne ki probability?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>1 – (1 – p)^(n-1)</li>
+        <li><span class="opt-mark">B.</span>(1 – p)^(n-1)</li>
+        <li><span class="opt-mark">C.</span>n × p × (1 – p)^(n-1)</li>
+        <li><span class="opt-mark">D.</span>p × (1 – p)^(n-1)</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Ek transmit kare (p), baki (n-1) chup rahe (1-p)^(n-1), kisi bhi n se ho sakta hai — n × p × (1-p)^(n-1).</div></div>
+  </div>
+<div class="q-card" id="q7">
+    <div class="q-head"><span class="q-num">Q7</span><div class="q-text">MAN ke baare mein kaunsa statement sahi hai? I. LANs ka collection hai. II. Data aur voice transmission support karta hai.</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Only I</li>
+        <li><span class="opt-mark">B.</span>Only II</li>
+        <li><span class="opt-mark">C.</span>Both I and II</li>
+        <li><span class="opt-mark">D.</span>Neither</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — MAN city cover karta hai, multiple LANs connect karta hai, data + voice dono support karta hai.</div></div>
+  </div>
+<div class="q-card" id="q8">
+    <div class="q-head"><span class="q-num">Q8</span><div class="q-text">Twisted pair cable mein twists ke baare mein kauna sahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Zyada twists resistance badhate hain</li>
+        <li><span class="opt-mark">B.</span>Zyada twists distortion badhate hain</li>
+        <li><span class="opt-mark">C.</span>Higher twist rate better signal quality deta hai</li>
+        <li><span class="opt-mark">D.</span>Kam twists better noise immunity</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Zyada twists EMI aur crosstalk kam karte hain.</div></div>
+  </div>
+<div class="q-card" id="q9">
+    <div class="q-head"><span class="q-num">Q9</span><div class="q-text">Packet switching ke baare mein WRONG statement?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Store and forward use karta hai</li>
+        <li><span class="opt-mark">B.</span>Sab packets ek route follow karte hain</li>
+        <li><span class="opt-mark">C.</span>Circuit switching se bandwidth wasted nahi hota</li>
+        <li><span class="opt-mark">D.</span>Packets out of order aa sakte hain</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Packet switching mein har packet independently route hota hai.</div></div>
+  </div>
+<div class="q-card" id="q10">
+    <div class="q-head"><span class="q-num">Q10</span><div class="q-text">Circuit switching multiple simultaneous connections ke liye kya true hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Ek path sab data ke liye share hota hai</li>
+        <li><span class="opt-mark">B.</span>Tumh data ek channel mein encode hota hai</li>
+        <li><span class="opt-mark">C.</span>Har channel ke liye alag physical path allocate hota hai</li>
+        <li><span class="opt-mark">D.</span>Sabhi connections ek channel mein multiplex</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Circuit switching mein har connection ko dedicated physical path diya jata hai.</div></div>
+  </div>
+<div class="q-card" id="q11">
+    <div class="q-head"><span class="q-num">Q11</span><div class="q-text">Line coding mein scrambler ka primary use kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Data ko random banana</li>
+        <li><span class="opt-mark">B.</span>Data compress karna</li>
+        <li><span class="opt-mark">C.</span>Signal bandwidth kam karna</li>
+        <li><span class="opt-mark">D.</span>Signal bandwidth badhana</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Scrambler long 0/1 sequences hataakar data ko random banata hai.</div></div>
+  </div>
+<div class="q-card" id="q12">
+    <div class="q-head"><span class="q-num">Q12</span><div class="q-text">DMZ firewall se banane ka advantage?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Network performance badhana</li>
+        <li><span class="opt-mark">B.</span>Multiple zones of trust create karna</li>
+        <li><span class="opt-mark">C.</span>Server load balancing</li>
+        <li><span class="opt-mark">D.</span>Internet ghar mein laana</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — DMZ public internet aur internal network ke beech buffer zone banata hai.</div></div>
+  </div>
+<div class="q-card" id="q13">
+    <div class="q-head"><span class="q-num">Q13</span><div class="q-text">&quot;RPSC&quot; ka 16-bit checksum (hex)? (R=0x52, P=0x50, S=0x53, C=0x43)</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>5A6C</li>
+        <li><span class="opt-mark">B.</span>5B6D</li>
+        <li><span class="opt-mark">C.</span>A593</li>
+        <li><span class="opt-mark">D.</span>6A5C</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Words: RP=0x5250, SC=0x5343. Sum=0xA593. One&#x27;s complement=0x5A6C.</div></div>
+  </div>
+<div class="q-card" id="q14">
+    <div class="q-head"><span class="q-num">Q14</span><div class="q-text">ISM band mein kaunsa range nahi aata hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>902–928 MHz</li>
+        <li><span class="opt-mark">B.</span>2.4–4.835 GHz</li>
+        <li><span class="opt-mark">C.</span>5.725–5.850 GHz</li>
+        <li><span class="opt-mark">D.</span>1.5–1.6 GHz</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — 1.5–1.6 GHz ISM band nahi hai.</div></div>
+  </div>
+<div class="q-card" id="q15">
+    <div class="q-head"><span class="q-num">Q15</span><div class="q-text">OSI model mein network layer kis kaam ke liye responsible hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Dialog Control</li>
+        <li><span class="opt-mark">B.</span>Token Management</li>
+        <li><span class="opt-mark">C.</span>Routing</li>
+        <li><span class="opt-mark">D.</span>Physical Transmission</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Network layer routing (best path) karta hai — logical addressing (IP) aur routers.</div></div>
+  </div>
+<div class="q-card" id="q16">
+    <div class="q-head"><span class="q-num">Q16</span><div class="q-text">Default gateway setting galat hai — problem OSI ke kaunse layer se related hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Layer 2</li>
+        <li><span class="opt-mark">B.</span>Layer 5</li>
+        <li><span class="opt-mark">C.</span>Layer 3</li>
+        <li><span class="opt-mark">D.</span>Layer 4</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Default gateway routing ka kaam karta hai — Network Layer (Layer 3).</div></div>
+  </div>
+<div class="q-card" id="q17">
+    <div class="q-head"><span class="q-num">Q17</span><div class="q-text">Physical layer kya kaam karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Process to process delivery</li>
+        <li><span class="opt-mark">B.</span>Bit-by-bit delivery</li>
+        <li><span class="opt-mark">C.</span>Application to application delivery</li>
+        <li><span class="opt-mark">D.</span>Port to port delivery</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Physical layer raw bits ko physical medium par transmit karta hai.</div></div>
+  </div>
+<div class="q-card" id="q18">
+    <div class="q-head"><span class="q-num">Q18</span><div class="q-text">Data link layer ke 2 sub-layers kaunse hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>1, 4</li>
+        <li><span class="opt-mark">B.</span>1, 2</li>
+        <li><span class="opt-mark">C.</span>3, 2</li>
+        <li><span class="opt-mark">D.</span>3, 4</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — LLC (Logical Link Control) aur MAC (Media Access Control).</div></div>
+  </div>
+<div class="q-card" id="q19">
+    <div class="q-head"><span class="q-num">Q19</span><div class="q-text">Host system par process identify karne ke liye kaunsa address use hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Logical Address</li>
+        <li><span class="opt-mark">B.</span>Physical Address</li>
+        <li><span class="opt-mark">C.</span>MAC Address</li>
+        <li><span class="opt-mark">D.</span>Port Address</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Port address host par chal rahe process/program ko identify karta hai.</div></div>
+  </div>
+<div class="q-card" id="q20">
+    <div class="q-head"><span class="q-num">Q20</span><div class="q-text">Parity bit ka use kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Error Detection</li>
+        <li><span class="opt-mark">B.</span>Error Correction</li>
+        <li><span class="opt-mark">C.</span>Power Level Check-Up</li>
+        <li><span class="opt-mark">D.</span>Diagnostic Monitor</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Parity bit data transmission mein error detect karne ke liye use hoti hai.</div></div>
+  </div>
+<div class="q-card" id="q21">
+    <div class="q-head"><span class="q-num">Q21</span><div class="q-text">Binary code ka hamming distance 5 hai. Kya true hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>5 detect, correct nahi</li>
+        <li><span class="opt-mark">B.</span>4 detect aur correct</li>
+        <li><span class="opt-mark">C.</span>4 detect aur 2 correct</li>
+        <li><span class="opt-mark">D.</span>4 detect, 3 correct</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — d=5 → detect = d-1 = 4, correct = ⌊(d-1)/2⌋ = ⌊4/2⌋ = 2.</div></div>
+  </div>
+<div class="q-card" id="q22">
+    <div class="q-head"><span class="q-num">Q22</span><div class="q-text">Kaunsa multiple access protocol wired networks ke liye suitable nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>CSMA/CA</li>
+        <li><span class="opt-mark">B.</span>CSMA/CD</li>
+        <li><span class="opt-mark">C.</span>TGMA</li>
+        <li><span class="opt-mark">D.</span>TDMA</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — CSMA/CA wireless (Wi-Fi) ke liye hai. Wired mein CSMA/CD.</div></div>
+  </div>
+<div class="q-card" id="q23">
+    <div class="q-head"><span class="q-num">Q23</span><div class="q-text">ARQ mechanism se kaunsa network property achieve hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Reliability</li>
+        <li><span class="opt-mark">B.</span>Availability</li>
+        <li><span class="opt-mark">C.</span>Confidentiality</li>
+        <li><span class="opt-mark">D.</span>Scalability</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — ARQ data transmission ki reliability ensure karta hai.</div></div>
+  </div>
+<div class="q-card" id="q24">
+    <div class="q-head"><span class="q-num">Q24</span><div class="q-text">Stop-and-Wait ARQ mein 10 data packets bhejne par ____ acknowledgements chahiye?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>11</li>
+        <li><span class="opt-mark">B.</span>9</li>
+        <li><span class="opt-mark">C.</span>10</li>
+        <li><span class="opt-mark">D.</span>20</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Stop-and-Wait ARQ mein har packet ke liye ek ACK — 10 packets → 10 ACKs.</div></div>
+  </div>
+<div class="q-card" id="q25">
+    <div class="q-head"><span class="q-num">Q25</span><div class="q-text">205.16.37.39/28 block ka last address?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>205.16.37.32</li>
+        <li><span class="opt-mark">B.</span>205.16.37.47</li>
+        <li><span class="opt-mark">C.</span>205.16.37.39</li>
+        <li><span class="opt-mark">D.</span>205.16.37.0</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — /28 → 4 host bits → 16 addresses. Block 32–47. Last = broadcast = 205.16.37.47.</div></div>
+  </div>
+<div class="q-card" id="q26">
+    <div class="q-head"><span class="q-num">Q26</span><div class="q-text">IPv4 datagram mein Fragment Offset = 0, MF = 0 — kya matlab hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Packet fragmented tha aur ye last fragment hai</li>
+        <li><span class="opt-mark">B.</span>Ye first fragment hai</li>
+        <li><span class="opt-mark">C.</span>Packet fragmented hi nahi tha</li>
+        <li><span class="opt-mark">D.</span>Ye middle fragment hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Fragment Offset=0 aur MF=0 — packet unfragmented, single complete datagram tha.</div></div>
+  </div>
+<div class="q-card" id="q27">
+    <div class="q-head"><span class="q-num">Q27</span><div class="q-text">CIDR mein /24 kya denote karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>24 bits network portion ke liye</li>
+        <li><span class="opt-mark">B.</span>24 addresses available</li>
+        <li><span class="opt-mark">C.</span>24 subnets</li>
+        <li><span class="opt-mark">D.</span>24 bits host portion</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — /24 = 24 bits network, 8 bits host = 255.255.255.0.</div></div>
+  </div>
+<div class="q-card" id="q28">
+    <div class="q-head"><span class="q-num">Q28</span><div class="q-text">IPv6 address field ka length?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>32 bits</li>
+        <li><span class="opt-mark">B.</span>128 bits</li>
+        <li><span class="opt-mark">C.</span>64 bits</li>
+        <li><span class="opt-mark">D.</span>256 bits</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — IPv6 address 128 bits ka hai.</div></div>
+  </div>
+<div class="q-card" id="q29">
+    <div class="q-head"><span class="q-num">Q29</span><div class="q-text">Loopback address range?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>127.10.0.0, 127.255.255.255</li>
+        <li><span class="opt-mark">B.</span>127.0.0.0, 127.255.255.255</li>
+        <li><span class="opt-mark">C.</span>127.10.10.10, 127.255.255.255</li>
+        <li><span class="opt-mark">D.</span>127.0.0.0, 127.255.0.0</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — 127.0.0.0 se 127.255.255.255 loopback range hai.</div></div>
+  </div>
+<div class="q-card" id="q30">
+    <div class="q-head"><span class="q-num">Q30</span><div class="q-text">Kaunsa class C private IP address hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>172.16.0.0</li>
+        <li><span class="opt-mark">B.</span>192.168.24.43</li>
+        <li><span class="opt-mark">C.</span>192.155.24.43</li>
+        <li><span class="opt-mark">D.</span>168.172.19.39</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Class C private range: 192.168.0.0 se 192.168.255.255.</div></div>
+  </div>
+<div class="q-card" id="q31">
+    <div class="q-head"><span class="q-num">Q31</span><div class="q-text">Kaunse protocols TCP use karte hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>DHCP, SMTP, FTP</li>
+        <li><span class="opt-mark">B.</span>TFTP, DHCP, FTP</li>
+        <li><span class="opt-mark">C.</span>SMTP, FTP, HTTP</li>
+        <li><span class="opt-mark">D.</span>FTP, DHCP, TFTP</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — SMTP, FTP, HTTP TCP use karte hain (reliable). DHCP aur TFTP UDP.</div></div>
+  </div>
+<div class="q-card" id="q32">
+    <div class="q-head"><span class="q-num">Q32</span><div class="q-text">Bandwidth 8192000 bps, latency 32ms — ideal TCP window size?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>65536</li>
+        <li><span class="opt-mark">B.</span>8192</li>
+        <li><span class="opt-mark">C.</span>16384</li>
+        <li><span class="opt-mark">D.</span>32768 bytes</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — BDP = 8192000 × 0.032 = 262144 bits = 32768 bytes.</div></div>
+  </div>
+<div class="q-card" id="q33">
+    <div class="q-head"><span class="q-num">Q33</span><div class="q-text">IPv4 header mein Fragment Offset field ka bits?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>10 bits</li>
+        <li><span class="opt-mark">B.</span>32 bits</li>
+        <li><span class="opt-mark">C.</span>13 bits</li>
+        <li><span class="opt-mark">D.</span>16 bits</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Fragment Offset 13 bits ka hai.</div></div>
+  </div>
+<div class="q-card" id="q34">
+    <div class="q-head"><span class="q-num">Q34</span><div class="q-text">IPv6 mein source aur destination addresses ka size?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>64 bit</li>
+        <li><span class="opt-mark">B.</span>58 bit</li>
+        <li><span class="opt-mark">C.</span>128 bit</li>
+        <li><span class="opt-mark">D.</span>256 bit</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — IPv6 source aur destination dono 128 bits ke hain.</div></div>
+  </div>
+<div class="q-card" id="q35">
+    <div class="q-head"><span class="q-num">Q35</span><div class="q-text">TCP ka basic protocol kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>UDP</li>
+        <li><span class="opt-mark">B.</span>Distance Vector Protocol</li>
+        <li><span class="opt-mark">C.</span>Interdomain Protocol</li>
+        <li><span class="opt-mark">D.</span>Sliding Window Protocol</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — TCP reliability ke liye Sliding Window Protocol use karta hai.</div></div>
+  </div>
+<div class="q-card" id="q36">
+    <div class="q-head"><span class="q-num">Q36</span><div class="q-text">IPv4 datagram ke Total Length field ka size?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>16 bits</li>
+        <li><span class="opt-mark">B.</span>4 bits</li>
+        <li><span class="opt-mark">C.</span>8 bits</li>
+        <li><span class="opt-mark">D.</span>32 bits</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Total Length 16 bits ka hai — max 65535 bytes.</div></div>
+  </div>
+<div class="q-card" id="q37">
+    <div class="q-head"><span class="q-num">Q37</span><div class="q-text">IEEE 802.11ac kaunsa wireless standard hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>2.4GHz band par</li>
+        <li><span class="opt-mark">B.</span>8000 Mbits/s</li>
+        <li><span class="opt-mark">C.</span>Wi-Fi 6</li>
+        <li><span class="opt-mark">D.</span>5GHz band par</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — 802.11ac 5GHz band par operate karta hai — Wi-Fi 5.</div></div>
+  </div>
+<div class="q-card" id="q38">
+    <div class="q-head"><span class="q-num">Q38</span><div class="q-text">Slotted ALOHA mein G stations transmit attempt karte hain to throughput?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>e^-G</li>
+        <li><span class="opt-mark">B.</span>G × e^-2G</li>
+        <li><span class="opt-mark">C.</span>G × e^-G</li>
+        <li><span class="opt-mark">D.</span>2G × e^-G</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Slotted ALOHA throughput = G × e^-G — max 36.8%. (Pure ALOHA = G × e^-2G, max 18.4%).</div></div>
+  </div>
+<div class="q-card" id="q39">
+    <div class="q-head"><span class="q-num">Q39</span><div class="q-text">Multiple users ek common channel share karte hain, conflicts ho sakti hain — ye ____ system hai.</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Carrier</li>
+        <li><span class="opt-mark">B.</span>Communication Network</li>
+        <li><span class="opt-mark">C.</span>Contention</li>
+        <li><span class="opt-mark">D.</span>Bus</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Contention system — multiple users ek channel share karte hain, conflicts/collisions ho sakti hain (CSMA/CD, CSMA/CA iski examples hain).</div></div>
+  </div>
+<div class="q-card" id="q40">
+    <div class="q-head"><span class="q-num">Q40</span><div class="q-text">Bit-stuffing framing protocol, delimiter 01111110. Output 01111100101 — input bits?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>0111110100</li>
+        <li><span class="opt-mark">B.</span>0111110101</li>
+        <li><span class="opt-mark">C.</span>0111111010</li>
+        <li><span class="opt-mark">D.</span>0111111101</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Bit stuffing mein 5 consecutive 1s ke baad 0 insert hota hai. Output mein 5 1s ke baad stuffed 0 hai (01111100101) — usko remove karke original 0111110101 milta hai.</div></div>
+  </div>
+<div class="q-card" id="q41">
+    <div class="q-head"><span class="q-num">Q41</span><div class="q-text">Ethernet frame mein Start Frame Delimiter ka value?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>10101011</li>
+        <li><span class="opt-mark">B.</span>10101010</li>
+        <li><span class="opt-mark">C.</span>01101011</li>
+        <li><span class="opt-mark">D.</span>10101111</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — SFD (Start Frame Delimiter) = 10101011 — preamble (10101010) ke baad aata hai, frame ke start ki identification karta hai.</div></div>
+  </div>
+<div class="q-card" id="q42">
+    <div class="q-head"><span class="q-num">Q42</span><div class="q-text">Classful aur classless routing protocols ke baare mein kauna sahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>RIPv1 aur OSPF dono classless hain</li>
+        <li><span class="opt-mark">B.</span>Classful protocols har interface par alag subnet mask allow karte hain</li>
+        <li><span class="opt-mark">C.</span>RIPv1 aur IGRP classful hain aur classless addressing ya VLSM support nahi karte</li>
+        <li><span class="opt-mark">D.</span>Classless protocols subnet mask discard karte hain</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — RIPv1 aur IGRP classful hain — subnet mask update mein shamil nahi hote, VLSM support nahi karte. RIPv2, OSPF, EIGRP classless hain.</div></div>
+  </div>
+<div class="q-card" id="q43">
+    <div class="q-head"><span class="q-num">Q43</span><div class="q-text">ARPANET mein kaunsa switching technique use hua?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Message Switching</li>
+        <li><span class="opt-mark">B.</span>Circuit Switching</li>
+        <li><span class="opt-mark">C.</span>Packet Switching</li>
+        <li><span class="opt-mark">D.</span>Data Switching</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — ARPANET packet switching use karta tha — modern internet ka foundation.</div></div>
+  </div>
+<div class="q-card" id="q44">
+    <div class="q-head"><span class="q-num">Q44</span><div class="q-text">Zeroconf aur plug-and-play ke liye kaunsa protocol use ho sakta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>DHCP</li>
+        <li><span class="opt-mark">B.</span>ICMP</li>
+        <li><span class="opt-mark">C.</span>NAT</li>
+        <li><span class="opt-mark">D.</span>TCP</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — DHCP (Dynamic Host Configuration Protocol) device ko automatically IP address, subnet mask aur settings assign karta hai — zeroconf/plug-and-play.</div></div>
+  </div>
+<div class="q-card" id="q45">
+    <div class="q-head"><span class="q-num">Q45</span><div class="q-text">Routing algorithm jo current traffic ya topology measurements par base nahi karta — kaunsa category hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Adaptive Algorithm</li>
+        <li><span class="opt-mark">B.</span>Greedy Algorithm</li>
+        <li><span class="opt-mark">C.</span>Back Propagation Algorithm</li>
+        <li><span class="opt-mark">D.</span>Non-Adaptive Algorithm</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Non-adaptive routing algorithms fixed, predefined routes use karte hain — current traffic/topology changes pe base nahi.</div></div>
+  </div>
+<div class="q-card" id="q46">
+    <div class="q-head"><span class="q-num">Q46</span><div class="q-text">16 persons ke beech AES encryption (symmetric) mein unique key ke liye total keys?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>120 keys</li>
+        <li><span class="opt-mark">B.</span>256 keys</li>
+        <li><span class="opt-mark">C.</span>32 keys</li>
+        <li><span class="opt-mark">D.</span>16 keys</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — AES symmetric hai — n persons ke liye keys = n(n-1)/2 = 16×15/2 = 120. (Asymmetric RSA mein 2N = 32 hote hain.)</div></div>
+  </div>
+<div class="q-card" id="q47">
+    <div class="q-head"><span class="q-num">Q47</span><div class="q-text">SHA-2 algorithm generate karna wala hash value length?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>128 bits</li>
+        <li><span class="opt-mark">B.</span>512 bits</li>
+        <li><span class="opt-mark">C.</span>256 bits</li>
+        <li><span class="opt-mark">D.</span>1024 bits</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — SHA-2 family: SHA-224, SHA-256, SHA-384, SHA-512. SHA-256 = 256 bits (sabse common). Question SHA-2 ke overall length batata hai — 512 bits (SHA-512 variant).</div></div>
+  </div>
+<div class="q-card" id="q48">
+    <div class="q-head"><span class="q-num">Q48</span><div class="q-text">Kaunsa statement incorrect hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Time bomb malware pre-defined time par activate hota hai</li>
+        <li><span class="opt-mark">B.</span>Firewall network traffic monitor aur filter karta hai</li>
+        <li><span class="opt-mark">C.</span>RSA ek network data storage algorithm hai</li>
+        <li><span class="opt-mark">D.</span>Blowfish encryption algorithm widely use hota hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — RSA public-key cryptographic algorithm hai (encryption/decryption) — data storage algorithm nahi hai.</div></div>
+  </div>
+<div class="q-card" id="q49">
+    <div class="q-head"><span class="q-num">Q49</span><div class="q-text">DES (Data Encryption Standard) mein input block, key size aur output block size?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>128, 64, 128</li>
+        <li><span class="opt-mark">B.</span>64, 32, 64</li>
+        <li><span class="opt-mark">C.</span>64-bit, 56-bit, 64-bit</li>
+        <li><span class="opt-mark">D.</span>64, 64, 128</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — DES: input block = 64 bits, key = 56 bits (64 bits mein 8 parity), output = 64 bits.</div></div>
+  </div>
+<div class="q-card" id="q50">
+    <div class="q-head"><span class="q-num">Q50</span><div class="q-text">____ device multiple low-speed transmission lines ko ek high-speed line mein combine karta hai.</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Multiplexer</li>
+        <li><span class="opt-mark">B.</span>Demultiplexer</li>
+        <li><span class="opt-mark">C.</span>Repeater</li>
+        <li><span class="opt-mark">D.</span>Switch</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Multiplexer (MUX) multiple low-speed signals ko ek high-speed channel par combine karta hai — efficiency badhta hai. Demultiplexer reverse operation karta hai.</div></div>
+  </div>
+<div class="q-card" id="q51">
+    <div class="q-head"><span class="q-num">Q51</span><div class="q-text">Data Link Layer ke devices kaunse hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Router &amp; Hub</li>
+        <li><span class="opt-mark">B.</span>Switch &amp; Bridge</li>
+        <li><span class="opt-mark">C.</span>Repeater &amp; Transceiver</li>
+        <li><span class="opt-mark">D.</span>Modem &amp; Bridge</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Switch aur Bridge Data Link Layer par work karte hain — MAC addresses use karke frames forward/filter karte hain. Modem/repeater/hub physical layer, router network layer.</div></div>
+  </div>
+<div class="q-card" id="q52">
+    <div class="q-head"><span class="q-num">Q52</span><div class="q-text">Match: (i) Repeater, (ii) Bridge, (iii) Routers, (iv) Gateway → A. Network Layer, B. Transport Layer, C. Data Link Layer, D. Physical Layer</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>(i)—B, (ii)—A, (iii)—C, (iv)—D</li>
+        <li><span class="opt-mark">B.</span>(i)—C, (ii)—B, (iii)—A, (iv)—D</li>
+        <li><span class="opt-mark">C.</span>(i)—D, (ii)—C, (iii)—A, (iv)—B</li>
+        <li><span class="opt-mark">D.</span>(i)—A, (ii)—C, (iii)—D, (iv)—B</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Repeater=Physical, Bridge=Data Link, Router=Network, Gateway=Transport (protocol conversion higher layers).</div></div>
+  </div>
+<div class="q-card" id="q53">
+    <div class="q-head"><span class="q-num">Q53</span><div class="q-text">Computer ko network se connect karne ke liye kaunsa device use hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>IP Address</li>
+        <li><span class="opt-mark">B.</span>Gateway</li>
+        <li><span class="opt-mark">C.</span>Connector</li>
+        <li><span class="opt-mark">D.</span>Splitter</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Gateway do different networks ko connect karta hai aur data ko unke beech move karta hai — &quot;entry/exit point&quot;.</div></div>
+  </div>
+<div class="q-card" id="q54">
+    <div class="q-head"><span class="q-num">Q54</span><div class="q-text">MAC address ka size (bits)?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>24</li>
+        <li><span class="opt-mark">B.</span>48</li>
+        <li><span class="opt-mark">C.</span>36</li>
+        <li><span class="opt-mark">D.</span>42</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — MAC address 48 bits ka hai — first 24 bits OUI (manufacturer), last 24 bits device ID. Hex notation mein six groups of two: 00:1B:2C:3E:4B:BB.</div></div>
+  </div>
+<div class="q-card" id="q55">
+    <div class="q-head"><span class="q-num">Q55</span><div class="q-text">Connection jo traffic dono taraf allow karta hai, lekin ek waqt mein sirf ek taraf — ye kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Full Duplex</li>
+        <li><span class="opt-mark">B.</span>Half Duplex</li>
+        <li><span class="opt-mark">C.</span>Duplex</li>
+        <li><span class="opt-mark">D.</span>Simplex</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Half-duplex mein dono taraf communication hoti hai lekin ek saath sirf ek taraf — walkie-talkie udaah. Simplex ek taraf (TV broadcast), full duplex dono saath (telephone).</div></div>
+  </div>
+<div class="q-card" id="q56">
+    <div class="q-head"><span class="q-num">Q56</span><div class="q-text">Manchester encoding ke baare mein galat statement?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Physical layer mein use hota hai</li>
+        <li><span class="opt-mark">B.</span>Advantage = signal synchronization</li>
+        <li><span class="opt-mark">C.</span>Signal transitions hamesha bit boundary par hote hain</li>
+        <li><span class="opt-mark">D.</span>Biphase code kahlata hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Manchester encoding mein transition hamesha bit ke middle mein hota hai — self-clocking/synchronization provide karta hai. Biphase code hai.</div></div>
+  </div>
+<div class="q-card" id="q57">
+    <div class="q-head"><span class="q-num">Q57</span><div class="q-text">Line coding mein scrambler ka primary use?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Data ko random banana</li>
+        <li><span class="opt-mark">B.</span>Data compress karna</li>
+        <li><span class="opt-mark">C.</span>Signal bandwidth kam karna</li>
+        <li><span class="opt-mark">D.</span>Signal bandwidth badhana</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Scrambler long 0/1 sequences hataakar data ko random banata hai — synchronization problems bachate hain.</div></div>
+  </div>
+<div class="q-card" id="q58">
+    <div class="q-head"><span class="q-num">Q58</span><div class="q-text">Coaxial cable ki construction?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Inner conductor sirf</li>
+        <li><span class="opt-mark">B.</span>Solid inner conductor surrounded by insulator and overall conductive sheath</li>
+        <li><span class="opt-mark">C.</span>Inner conductor sirf + conductive sheath</li>
+        <li><span class="opt-mark">D.</span>Inner conductor twisted with insulation</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Coaxial cable: solid inner copper conductor → dielectric/insulator → outer conductive shield → protective jacket.</div></div>
+  </div>
+<div class="q-card" id="q59">
+    <div class="q-head"><span class="q-num">Q59</span><div class="q-text">Digital data transmission sabse secure kyun hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>High frequency transmission</li>
+        <li><span class="opt-mark">B.</span>Low frequency transmission</li>
+        <li><span class="opt-mark">C.</span>Less power consumption</li>
+        <li><span class="opt-mark">D.</span>It remain encrypted</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Digital data encrypt kiya ja sakta hai — encryption, encoding, authentication techniques se security badhti hai.</div></div>
+  </div>
+<div class="q-card" id="q60">
+    <div class="q-head"><span class="q-num">Q60</span><div class="q-text">Do stations ke beech dedicated communication channel kaunsa method provide karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Switch Based Network</li>
+        <li><span class="opt-mark">B.</span>Packet Switching</li>
+        <li><span class="opt-mark">C.</span>Circuit Switching</li>
+        <li><span class="opt-mark">D.</span>Hub Based Network</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Circuit switching mein dedicated path establish hota hai — dedicated communication channel.</div></div>
+  </div>
+<div class="q-card" id="q61">
+    <div class="q-head"><span class="q-num">Q61</span><div class="q-text">Non-ASCII data email through send karne ke liye supplementary protocol kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>SMTP</li>
+        <li><span class="opt-mark">B.</span>MIME (Multipurpose Internet Mail Extensions)</li>
+        <li><span class="opt-mark">C.</span>IMAP</li>
+        <li><span class="opt-mark">D.</span>POP</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — MIME emails mein images, audio, video, documents, non-ASCII text (attachments) bhejne ke liye use hota hai — SMTP/POP/IMAP ke saath work karta hai.</div></div>
+  </div>
+<div class="q-card" id="q62">
+    <div class="q-head"><span class="q-num">Q62</span><div class="q-text">IMAP4 protocol ke baare mein galat statement kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Email header download se pehle check kar sakte hain</li>
+        <li><span class="opt-mark">B.</span>Email contents specific string search download se pehle kar sakte hain</li>
+        <li><span class="opt-mark">C.</span>Mail server par mailboxes create/delete/rename kar sakte hain</li>
+        <li><span class="opt-mark">D.</span>Email storage ke liye folder mein mailbox hierarchy create nahi kar sakte</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — IMAP folder aur subfolder hierarchy create allow karta hai — mailboxes hierarchy create kar sakte hain. Pehle 3 statements sahi hain.</div></div>
+  </div>
+<div class="q-card" id="q63">
+    <div class="q-head"><span class="q-num">Q63</span><div class="q-text">IPX protocol jo network services ko dynamic register karna allow karta hai (server information table)?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Server Advertising Protocol</li>
+        <li><span class="opt-mark">B.</span>Service Advertising Protocol (SAP)</li>
+        <li><span class="opt-mark">C.</span>IPX Information Protocol</li>
+        <li><span class="opt-mark">D.</span>Sequenced Packet Exchange</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — SAP (Service Advertising Protocol) IPX suite ka protocol hai — network services dynamic advertise karte hain (SAP Table maintain karta hai).</div></div>
+  </div>
+<div class="q-card" id="q64">
+    <div class="q-head"><span class="q-num">Q64</span><div class="q-text">DNS Reverse Lookup kya karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Domain names → IP address, A records se</li>
+        <li><span class="opt-mark">B.</span>IP address → domain name, PTR records se</li>
+        <li><span class="opt-mark">C.</span>Authoritative name servers determine, CNAME se</li>
+        <li><span class="opt-mark">D.</span>Mail servers identify, SOA se</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Forward lookup: domain → IP (A/AAAA records). Reverse lookup: IP → domain name (PTR/Pointer records) — verification, logging, troubleshooting ke liye.</div></div>
+  </div>
+<div class="q-card" id="q65">
+    <div class="q-head"><span class="q-num">Q65</span><div class="q-text">HTTP status code — requested resource not found?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>400</li>
+        <li><span class="opt-mark">B.</span>405</li>
+        <li><span class="opt-mark">C.</span>404</li>
+        <li><span class="opt-mark">D.</span>500</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — HTTP codes: 1xx informational, 2xx success (200 OK), 3xx redirect, 4xx client errors (404 not found), 5xx server errors (500).</div></div>
+  </div>
+<div class="q-card" id="q66">
+    <div class="q-head"><span class="q-num">Q66</span><div class="q-text">OSI model — session layer ka main function?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Bit-by-bit transmission</li>
+        <li><span class="opt-mark">B.</span>Routing</li>
+        <li><span class="opt-mark">C.</span>Dialogue control aur token management</li>
+        <li><span class="opt-mark">D.</span>Data translation</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Session layer dialogue control aur token management karta hai — sessions establish, maintain, terminate karta hai. (Physical=bits, Data Link=framing/MAC, Network=routing, Transport=end-to-end, Presentation=translation/encryption, Application=network services.)</div></div>
+  </div>
+<div class="q-card" id="q67">
+    <div class="q-head"><span class="q-num">Q67</span><div class="q-text">OSI model — transport layer ka main function?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>End-to-end delivery aur reliability</li>
+        <li><span class="opt-mark">B.</span>Framing aur MAC addressing</li>
+        <li><span class="opt-mark">C.</span>Routing aur logical addressing</li>
+        <li><span class="opt-mark">D.</span>Bit-by-bit transmission</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Transport layer end-to-end delivery aur reliability provide karta hai — TCP example. Network layer routing karta hai, data link framing.</div></div>
+  </div>
+<div class="q-card" id="q68">
+    <div class="q-head"><span class="q-num">Q68</span><div class="q-text">Port number 21 ka protocol/service?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>FTP (Data)</li>
+        <li><span class="opt-mark">B.</span>FTP (Control)</li>
+        <li><span class="opt-mark">C.</span>SSH</li>
+        <li><span class="opt-mark">D.</span>SMTP</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Port 21 = FTP control (commands/control info), port 20 = FTP data transfer. SSH=22, Telnet=23, SMTP=25, DNS=53.</div></div>
+  </div>
+<div class="q-card" id="q69">
+    <div class="q-head"><span class="q-num">Q69</span><div class="q-text">OSI model ke presentation layer ka main kaam?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Data formatting, encryption aur translation</li>
+        <li><span class="opt-mark">B.</span>Dialogue control</li>
+        <li><span class="opt-mark">C.</span>End-to-end delivery</li>
+        <li><span class="opt-mark">D.</span>Routing</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Presentation layer data formatting, encryption, compression, translation karta hai — application layer tak data ko suitable format mein provide karta hai.</div></div>
+  </div>
+<div class="q-card" id="q70">
+    <div class="q-head"><span class="q-num">Q70</span><div class="q-text">OSI model — application layer ka function?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Network services end-user applications ke liye</li>
+        <li><span class="opt-mark">B.</span>Dialogue control</li>
+        <li><span class="opt-mark">C.</span>Data translation</li>
+        <li><span class="opt-mark">D.</span>Bit transmission</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Application layer network services provide karta hai end-user applications ke liye — HTTP, FTP, SMTP jaise protocols is par work karte hain.</div></div>
+  </div>
+<div class="q-card" id="q71">
+    <div class="q-head"><span class="q-num">Q71</span><div class="q-text">IEEE 802.11 ke according adhoc network kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Basic service set without an access point</li>
+        <li><span class="opt-mark">B.</span>Basic service set with access point</li>
+        <li><span class="opt-mark">C.</span>Doosre BSS ke saath access point</li>
+        <li><span class="opt-mark">D.</span>Sirf access points</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Ad hoc mode (IBSS — Independent Basic Service Set) — access point nahi, wireless devices directly communicate karte hain (peer-to-peer, temporary network).</div></div>
+  </div>
+<div class="q-card" id="q72">
+    <div class="q-head"><span class="q-num">Q72</span><div class="q-text">WLAN mein use hoti hui technique?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Time Division Multiplexing</li>
+        <li><span class="opt-mark">B.</span>Space Division Multiplexing</li>
+        <li><span class="opt-mark">C.</span>Orthogonal Frequency Division Multiplexing (OFDM)</li>
+        <li><span class="opt-mark">D.</span>Channel Division Multiplexing</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — WLAN mein OFDM (Orthogonal Frequency Division Multiplexing) use hota hai — high-speed data stream ko multiple low-speed sub-signals mein divide karke orthogonal subcarriers par transmit karta hai — interference kam, reliability zyada. (802.11a/g/n/ac)</div></div>
+  </div>
+<div class="q-card" id="q73">
+    <div class="q-head"><span class="q-num">Q73</span><div class="q-text">Open-Loop Congestion Control mein nahi shamil kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Window Policy</li>
+        <li><span class="opt-mark">B.</span>Discarding Policy</li>
+        <li><span class="opt-mark">C.</span>Admission Policy</li>
+        <li><span class="opt-mark">D.</span>Choke Packet</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Open-loop: Admission, Discarding, Window policies (congestion prevent before hota hai). Choke Packet closed-loop hai — router congestion detect karke source ko slow down kare ke signal bhejta hai.</div></div>
+  </div>
+<div class="q-card" id="q74">
+    <div class="q-head"><span class="q-num">Q74</span><div class="q-text">GSM system architecture parts?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Sirf I aur II</li>
+        <li><span class="opt-mark">B.</span>Sirf II aur III</li>
+        <li><span class="opt-mark">C.</span>Sirf I aur III</li>
+        <li><span class="opt-mark">D.</span>I, II aur III</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — GSM architecture 3 subsystems: Radio Subsystem (MS + BSS), Network and Switching Subsystem (NSS — call switching, mobility management), Operation Support Subsystem (OSS — operation/admin/maintenance).</div></div>
+  </div>
+<div class="q-card" id="q75">
+    <div class="q-head"><span class="q-num">Q75</span><div class="q-text">Text normalization mein lemmatization kya karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Sab letters lowercase convert karta hai</li>
+        <li><span class="opt-mark">B.</span>Paragraph ko words mein split karta hai</li>
+        <li><span class="opt-mark">C.</span>Different word forms ko base/root form mein map karta hai</li>
+        <li><span class="opt-mark">D.</span>Sab punctuation remove karta hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Lemmatization words ko base/dictionary form mein reduce karta hai — &quot;studying/studies/studied&quot; → &quot;study&quot;. NLP mein same word ke different forms ko ek entity treat karta hai.</div></div>
+  </div>
+<div class="q-card" id="q76">
+    <div class="q-head"><span class="q-num">Q76</span><div class="q-text">IEEE 802.11 infrastructure network kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Basic service set without access point</li>
+        <li><span class="opt-mark">B.</span>Basic service set with access point</li>
+        <li><span class="opt-mark">C.</span>Doosre BSS without access point</li>
+        <li><span class="opt-mark">D.</span>Sirf access points</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Infrastructure mode mein central Access Point (AP) coordinate karta hai — BSS with access point. Ad hoc (IBSS) mein access point nahi.</div></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="ft-links">
+    <a href="index.html">Home</a>
+    <a href="syllabus.html">Syllabus</a>
+    <a href="bank.html">Question Bank</a>
+    <a href="reports.html">PYQ Reports</a>
+    <a href="about.html">About</a>
+  </div>
+  <p>CITS — Computer Software Applications · 2027 Exam-Ready · Built for RPSC Programmer & Computer Instructor aspirants</p>
+</footer>
+
+<script>
+function toggleTheme(){
+  const html = document.documentElement;
+  const cur = html.getAttribute('data-theme');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-theme', next);
+  localStorage.setItem('theme', next);
+  document.querySelector('.theme-btn').textContent = next === 'dark' ? '☀️' : '🌙';
+}
+const saved = localStorage.getItem('theme');
+if (saved) { document.documentElement.setAttribute('data-theme', saved);
+  document.querySelector('.theme-btn').textContent = saved === 'dark' ? '☀️' : '🌙'; }
+</script>
+</body>
+</html>

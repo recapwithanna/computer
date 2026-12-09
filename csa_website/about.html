@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — CITS CSA 2027</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>ℹ️</text></svg>">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo">🎓</span>CITS CSA 2027</a>
+    <button class="menu-toggle" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="syllabus.html">Syllabus</a></li>
+      <li><a href="bank.html">Question Bank</a></li>
+      <li><a href="reports.html">PYQ Reports</a></li>
+      <li><a class="active" href="about.html">About</a></li>
+      <li><button class="theme-btn" onclick="toggleTheme()" title="Theme toggle">🌙</button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-header">
+  <h1>ℹ️ About This Site</h1>
+  <p>A complete 2027 exam-preparation package for BharatSkills CITS — Computer Software Applications.</p>
+</header>
+
+<section class="container">
+  <h2 class="section-title">What Is CITS CSA?</h2>
+  <p class="section-sub">Computer Software Applications — a skill-based computer course under BharatSkills</p>
+  <p style="max-width:820px;margin:0 auto;color:var(--muted);font-size:1.05rem;">
+    This website is built for aspirants of <strong>RPSC Programmer</strong> and <strong>RPSC Computer Instructor</strong> exams under the BharatSkills CITS (Computer Software Applications) framework. It combines a <strong>313+ solved PYQ bank</strong> with hindi/bilingual explanations, a <strong>2027-ready syllabus</strong>, and <strong>five official solved-paper matching reports</strong> — everything needed to identify gaps and cover them completely.
+  </p>
+</section>
+
+<section class="container">
+  <h2 class="section-title">What's Inside</h2>
+  <div class="grid">
+    <div class="card"><div class="card-icon">📘</div><h3>Question Bank</h3><p>313+ real solved questions across 9 subjects — DBMS (89), Networks (76), SAD (56), Java (56), Computer Fundamentals (6), MS-Office (10), OS (7), DSA (9), Python (4).</p></div>
+    <div class="card"><div class="card-icon">📋</div><h3>Syllabus</h3><p>2027 exam structure for both exams — papers, topics, marking scheme, qualifying criteria and a 4-step prepare plan.</p></div>
+    <div class="card"><div class="card-icon">📄</div><h3>PYQ Reports</h3><p>IA 2023, ICTSM V125, CI 2022 P-II, RPSC Programmer + ACP — question-by-question matching against the own bank.</p></div>
+    <div class="card"><div class="card-icon">🔗</div><h3>120+ Source Links</h3><p>Suraku Academy sub-topic banks, Toppersexam, Testbook, GitHub and official papers for the 30k+ PYQ expansion plan.</p></div>
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Sources & Credits</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Source</th><th>Use</th></tr></thead>
+      <tbody>
+        <tr><td>Suraku Academy</td><td>Real solved PYQs + explanations — primary question source (free)</td></tr>
+        <tr><td>RPSC official syllabus</td><td>2027 exam structure and marking scheme</td></tr>
+        <tr><td>IA 2023 / ICTSM V125 / CI 2022 / RPSC Programmer + ACP</td><td>Official solved papers for matching reports</td></tr>
+        <tr><td>Own question bank (modules 1–7)</td><td>Matching target for gap analysis</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="container">
+  <div class="callout">
+    <strong>🎯 Mission:</strong> Cover every gap with real solved PYQs and explanations — so no aspirant repeats a topic without practising it first. Built 2027-first, hindi/bilingual, printable, and fully offline.
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="ft-links">
+    <a href="index.html">Home</a>
+    <a href="syllabus.html">Syllabus</a>
+    <a href="bank.html">Question Bank</a>
+    <a href="reports.html">PYQ Reports</a>
+    <a href="about.html">About</a>
+  </div>
+  <p>CITS — Computer Software Applications · 2027 Exam-Ready · Built for RPSC Programmer & Computer Instructor aspirants</p>
+</footer>
+
+<script>
+function toggleTheme(){
+  const html = document.documentElement;
+  const cur = html.getAttribute('data-theme');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-theme', next);
+  localStorage.setItem('theme', next);
+  document.querySelector('.theme-btn').textContent = next === 'dark' ? '☀️' : '🌙';
+}
+const saved = localStorage.getItem('theme');
+if (saved) { document.documentElement.setAttribute('data-theme', saved);
+  document.querySelector('.theme-btn').textContent = saved === 'dark' ? '☀️' : '🌙'; }
+</script>
+</body>
+</html>

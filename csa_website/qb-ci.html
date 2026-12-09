@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computer Instructor — Breadth Subjects — CITS CSA 2027</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖥️</text></svg>">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo">🎓</span>CITS CSA 2027</a>
+    <button class="menu-toggle" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="syllabus.html">Syllabus</a></li>
+      <li><a class="active" href="bank.html">Question Bank</a></li>
+      <li><a href="reports.html">PYQ Reports</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><button class="theme-btn" onclick="toggleTheme()" title="Theme toggle">🌙</button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-header">
+  <h1>🖥️ Computer Instructor — Breadth Subjects</h1>
+  <p>Paper-II Computer Knowledge — Computer Fundamentals, MS-Office, OS, DSA, Python with Hindi/Bilingual explanations, plus solved-bank links for other subjects.</p>
+</header>
+
+<section class="container" id="fund">
+  <h2 class="section-title">💻 Computer Fundamentals <span class="count-badge">6</span></h2>
+  <p class="section-sub">History, generations, architecture, devices, memory — breadth topics</p>
+  <div class="chip-row">
+      <a class="chip" href="#fundq1">Q1</a>
+      <a class="chip" href="#fundq2">Q2</a>
+      <a class="chip" href="#fundq3">Q3</a>
+      <a class="chip" href="#fundq4">Q4</a>
+      <a class="chip" href="#fundq5">Q5</a>
+      <a class="chip" href="#fundq6">Q6</a>
+  </div>
+  <div class="q-card" id="fundq1">
+    <div class="q-head"><span class="q-num">Q1</span><div class="q-text">Kaunsa computer architecture hai aur uski subcategories?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Von Neumann aur micro architecture</li>
+        <li><span class="opt-mark">B.</span>Instruction set architecture</li>
+        <li><span class="opt-mark">C.</span>System design</li>
+        <li><span class="opt-mark">D.</span>Sabhi</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Von Neumann architecture shared memory for instructions aur data hai.</div></div>
+  </div>
+<div class="q-card" id="fundq2">
+    <div class="q-head"><span class="q-num">Q2</span><div class="q-text">Inventor match karo: i. Charles Babbage, ii. Herman Hollerith, iii. Blaise Pascal, iv. Baron Gottfried</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>i–b (Difference Engine), ii–a (Punched Cards), iii–d (Adding Machine), iv–c (Multiplication Calculator)</li>
+        <li><span class="opt-mark">B.</span>i–a, ii–d, iii–b, iv–c</li>
+        <li><span class="opt-mark">C.</span>i–b, ii–c, iii–d, iv–a</li>
+        <li><span class="opt-mark">D.</span>i–d, ii–c, iii–a, iv–b</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Babbage=Difference Engine, Hollerith=Punched Cards, Pascal=Pascaline, Leibniz=Stepped Reckoner.</div></div>
+  </div>
+<div class="q-card" id="fundq3">
+    <div class="q-head"><span class="q-num">Q3</span><div class="q-text">Character formatting mein characters ki size kya measurement mein hoti hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Pixels mein</li>
+        <li><span class="opt-mark">B.</span>Points mein</li>
+        <li><span class="opt-mark">C.</span>Centimeters mein</li>
+        <li><span class="opt-mark">D.</span>Millimeters mein</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Point (pt) font size ki standard unit hai — 1 point = 1/72 inch.</div></div>
+  </div>
+<div class="q-card" id="fundq4">
+    <div class="q-head"><span class="q-num">Q4</span><div class="q-text">Kaunsa audio file extension nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>.wav</li>
+        <li><span class="opt-mark">B.</span>.mp3</li>
+        <li><span class="opt-mark">C.</span>.mid</li>
+        <li><span class="opt-mark">D.</span>.rar</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — .rar Roshal Archive (compression) hai, audio format nahi.</div></div>
+  </div>
+<div class="q-card" id="fundq5">
+    <div class="q-head"><span class="q-num">Q5</span><div class="q-text">Kaunsa first-generation computer nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>ENIAC</li>
+        <li><span class="opt-mark">B.</span>PDP-11</li>
+        <li><span class="opt-mark">C.</span>UNIVAC-I</li>
+        <li><span class="opt-mark">D.</span>IBM-701</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — PDP-11 third generation (ICs) hai.</div></div>
+  </div>
+<div class="q-card" id="fundq6">
+    <div class="q-head"><span class="q-num">Q6</span><div class="q-text">SDRAM ka full form?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Synchronous Dynamic Random Access Memory</li>
+        <li><span class="opt-mark">B.</span>Synchronous Data Random Access Memory</li>
+        <li><span class="opt-mark">C.</span>Synchronous Dynamic Random Access Message</li>
+        <li><span class="opt-mark">D.</span>Synchronous Data Random Access Message</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — SDRAM = Synchronous Dynamic Random Access Memory.</div></div>
+  </div>
+</section><section class="container" id="office">
+  <h2 class="section-title">📊 MS-Office <span class="count-badge">10</span></h2>
+  <p class="section-sub">Word / Excel / PowerPoint / Access — shortcuts & functions</p>
+  <div class="chip-row">
+      <a class="chip" href="#officeq1">Q1</a>
+      <a class="chip" href="#officeq2">Q2</a>
+      <a class="chip" href="#officeq3">Q3</a>
+      <a class="chip" href="#officeq4">Q4</a>
+      <a class="chip" href="#officeq5">Q5</a>
+      <a class="chip" href="#officeq6">Q6</a>
+      <a class="chip" href="#officeq7">Q7</a>
+      <a class="chip" href="#officeq8">Q8</a>
+      <a class="chip" href="#officeq9">Q9</a>
+      <a class="chip" href="#officeq10">Q10</a>
+  </div>
+  <div class="q-card" id="officeq1">
+    <div class="q-head"><span class="q-num">Q1</span><div class="q-text">MS Office mein Open command ka shortcut?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Tab+O</li>
+        <li><span class="opt-mark">B.</span>Ctrl+O</li>
+        <li><span class="opt-mark">C.</span>Alt+O</li>
+        <li><span class="opt-mark">D.</span>Shift+O</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Ctrl+O &quot;Open&quot; dialog kholta hai.</div></div>
+  </div>
+<div class="q-card" id="officeq2">
+    <div class="q-head"><span class="q-num">Q2</span><div class="q-text">Kaunsa spreadsheet program nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Google Sheets</li>
+        <li><span class="opt-mark">B.</span>Rose Symphony</li>
+        <li><span class="opt-mark">C.</span>Zoho Sheet</li>
+        <li><span class="opt-mark">D.</span>Microsoft Excel</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Rose Symphony spreadsheet nahi hai.</div></div>
+  </div>
+<div class="q-card" id="officeq3">
+    <div class="q-head"><span class="q-num">Q3</span><div class="q-text">Spreadsheet mein current system date display karne wali function?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Today[]</li>
+        <li><span class="opt-mark">B.</span>Today()</li>
+        <li><span class="opt-mark">C.</span>Today{}</li>
+        <li><span class="opt-mark">D.</span>Today@</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — =TODAY() current date de deta hai.</div></div>
+  </div>
+<div class="q-card" id="officeq4">
+    <div class="q-head"><span class="q-num">Q4</span><div class="q-text">MS Office mein font preference window kholne ka shortcut?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Ctrl + K</li>
+        <li><span class="opt-mark">B.</span>Ctrl + L</li>
+        <li><span class="opt-mark">C.</span>Ctrl + D</li>
+        <li><span class="opt-mark">D.</span>Ctrl + C</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Ctrl+D font window kholta hai.</div></div>
+  </div>
+<div class="q-card" id="officeq5">
+    <div class="q-head"><span class="q-num">Q5</span><div class="q-text">Presentation design ka software?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>MS-Word</li>
+        <li><span class="opt-mark">B.</span>MS-Excel</li>
+        <li><span class="opt-mark">C.</span>MS-PowerPoint</li>
+        <li><span class="opt-mark">D.</span>MS-Access</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — MS-PowerPoint slideshows banane ke liye hai.</div></div>
+  </div>
+<div class="q-card" id="officeq6">
+    <div class="q-head"><span class="q-num">Q6</span><div class="q-text">MS Office mein spreadsheet program kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>MS Outlook</li>
+        <li><span class="opt-mark">B.</span>MS Powerpoint</li>
+        <li><span class="opt-mark">C.</span>MS Word</li>
+        <li><span class="opt-mark">D.</span>MS Excel</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — MS Excel spreadsheet program hai.</div></div>
+  </div>
+<div class="q-card" id="officeq7">
+    <div class="q-head"><span class="q-num">Q7</span><div class="q-text">MS Office mein text center alignment ka shortcut?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Ctrl + X</li>
+        <li><span class="opt-mark">B.</span>Ctrl + Alt + S</li>
+        <li><span class="opt-mark">C.</span>Ctrl + W</li>
+        <li><span class="opt-mark">D.</span>Ctrl + E</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Ctrl+E center align karta hai.</div></div>
+  </div>
+<div class="q-card" id="officeq8">
+    <div class="q-head"><span class="q-num">Q8</span><div class="q-text">Font size reduce karne ke liye?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Ctrl + ]</li>
+        <li><span class="opt-mark">B.</span>Ctrl + [</li>
+        <li><span class="opt-mark">C.</span>Ctrl + Shift + &lt;</li>
+        <li><span class="opt-mark">D.</span>Both (b) and (c)</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Ctrl+[ font size 1 point kam karta hai, Ctrl+Shift+&lt; next value par kam karta hai.</div></div>
+  </div>
+<div class="q-card" id="officeq9">
+    <div class="q-head"><span class="q-num">Q9</span><div class="q-text">Sabse purana spreadsheet package?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>VisiCalc</li>
+        <li><span class="opt-mark">B.</span>Lotus 1-2-3</li>
+        <li><span class="opt-mark">C.</span>MS Excel</li>
+        <li><span class="opt-mark">D.</span>StarCalc</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — VisiCalc (1979, Apple II) pehla spreadsheet software hai.</div></div>
+  </div>
+<div class="q-card" id="officeq10">
+    <div class="q-head"><span class="q-num">Q10</span><div class="q-text">Character par apply kiye ja sakte wala maximum font size?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>163</li>
+        <li><span class="opt-mark">B.</span>168</li>
+        <li><span class="opt-mark">C.</span>1638</li>
+        <li><span class="opt-mark">D.</span>16038</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — MS Office mein maximum font size 1638 point hai.</div></div>
+  </div>
+</section><section class="container" id="os">
+  <h2 class="section-title">🖥️ Operating System <span class="count-badge">7</span></h2>
+  <p class="section-sub">Processes, kernel, virtual memory, bootstrap, TLB</p>
+  <div class="chip-row">
+      <a class="chip" href="#osq1">Q1</a>
+      <a class="chip" href="#osq2">Q2</a>
+      <a class="chip" href="#osq3">Q3</a>
+      <a class="chip" href="#osq4">Q4</a>
+      <a class="chip" href="#osq5">Q5</a>
+      <a class="chip" href="#osq6">Q6</a>
+      <a class="chip" href="#osq7">Q7</a>
+  </div>
+  <div class="q-card" id="osq1">
+    <div class="q-head"><span class="q-num">Q1</span><div class="q-text">OS ke bootstrap loader ka pehla instruction kahan store hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>RAM</li>
+        <li><span class="opt-mark">B.</span>BIOS</li>
+        <li><span class="opt-mark">C.</span>Hard Disk</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Bootstrap loader ka pehla instruction BIOS (ROM) mein store hota hai.</div></div>
+  </div>
+<div class="q-card" id="osq2">
+    <div class="q-head"><span class="q-num">Q2</span><div class="q-text">Virtual memory terminologies match karo: a. Virtual address, b. Virtual address space, c. Address space, d. Real address</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>a–ii, b–i, c–iii, d–iv</li>
+        <li><span class="opt-mark">B.</span>a–iv, b–i, c–ii, d–iii</li>
+        <li><span class="opt-mark">C.</span>a–i, b–iii, c–ii, d–iv</li>
+        <li><span class="opt-mark">D.</span>a–iv, b–iii, c–i, d–ii</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Virtual address = virtual memory ka address; Virtual address space = process ka total virtual storage; Address space = available memory addresses; Real address = actual main memory location.</div></div>
+  </div>
+<div class="q-card" id="osq3">
+    <div class="q-head"><span class="q-num">Q3</span><div class="q-text">OS ki execution kaunse program se initiate hoti hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Window Manager</li>
+        <li><span class="opt-mark">B.</span>Scheduler</li>
+        <li><span class="opt-mark">C.</span>Bootstrap</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Bootstrap program OS ko main memory mein load karta hai.</div></div>
+  </div>
+<div class="q-card" id="osq4">
+    <div class="q-head"><span class="q-num">Q4</span><div class="q-text">OS ki functions — Memory Allocation aur Resource Utilization?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Only I</li>
+        <li><span class="opt-mark">B.</span>Only II</li>
+        <li><span class="opt-mark">C.</span>Both I and II</li>
+        <li><span class="opt-mark">D.</span>Neither</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — OS memory allocate karta hai aur resources efficiently utilize karta hai.</div></div>
+  </div>
+<div class="q-card" id="osq5">
+    <div class="q-head"><span class="q-num">Q5</span><div class="q-text">OS ka innermost layer jo hamesha main memory mein rehta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Hardware</li>
+        <li><span class="opt-mark">B.</span>User Interface</li>
+        <li><span class="opt-mark">C.</span>Application Program</li>
+        <li><span class="opt-mark">D.</span>Kernel</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Kernel OS ka innermost/core layer hai — hardware aur software ke beech bridge.</div></div>
+  </div>
+<div class="q-card" id="osq6">
+    <div class="q-head"><span class="q-num">Q6</span><div class="q-text">Ye C program &quot;Hello&quot; kais baar print karega?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Twice</li>
+        <li><span class="opt-mark">B.</span>Four Times</li>
+        <li><span class="opt-mark">C.</span>Six Times</li>
+        <li><span class="opt-mark">D.</span>Only Once</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Har fork() processes double karta hai. 2 forks = 2² = 4 processes → 4 baar print.</div></div>
+  </div>
+<div class="q-card" id="osq7">
+    <div class="q-head"><span class="q-num">Q7</span><div class="q-text">TLB hit ratio 80%, TLB search 20ns, memory 100ns. Effective access time?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>120ns</li>
+        <li><span class="opt-mark">B.</span>140ns</li>
+        <li><span class="opt-mark">C.</span>160ns</li>
+        <li><span class="opt-mark">D.</span>180ns</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — EAT = 0.8×(20+100) + 0.2×(20+100+100) = 96 + 44 = 140ns.</div></div>
+  </div>
+</section><section class="container" id="dsa">
+  <h2 class="section-title">🧩 DSA <span class="count-badge">9</span></h2>
+  <p class="section-sub">Data structures, Big-O, arrays, stacks, recursion</p>
+  <div class="chip-row">
+      <a class="chip" href="#dsaq1">Q1</a>
+      <a class="chip" href="#dsaq2">Q2</a>
+      <a class="chip" href="#dsaq3">Q3</a>
+      <a class="chip" href="#dsaq4">Q4</a>
+      <a class="chip" href="#dsaq5">Q5</a>
+      <a class="chip" href="#dsaq6">Q6</a>
+      <a class="chip" href="#dsaq7">Q7</a>
+      <a class="chip" href="#dsaq8">Q8</a>
+      <a class="chip" href="#dsaq9">Q9</a>
+  </div>
+  <div class="q-card" id="dsaq1">
+    <div class="q-head"><span class="q-num">Q1</span><div class="q-text">Data structure kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Algorithms ka collection</li>
+        <li><span class="opt-mark">B.</span>Programming language</li>
+        <li><span class="opt-mark">C.</span>Computer hardware ka ek prakar</li>
+        <li><span class="opt-mark">D.</span>Data ko store aur organize karne ka tariqa</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Data structure data ko store aur organize karne ka tarika hai.</div></div>
+  </div>
+<div class="q-card" id="dsaq2">
+    <div class="q-head"><span class="q-num">Q2</span><div class="q-text">Kaunsa linear data structure hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Array</li>
+        <li><span class="opt-mark">B.</span>Graph</li>
+        <li><span class="opt-mark">C.</span>Tree</li>
+        <li><span class="opt-mark">D.</span>Sabhi</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Array linear hai.</div></div>
+  </div>
+<div class="q-card" id="dsaq3">
+    <div class="q-head"><span class="q-num">Q3</span><div class="q-text">Data structure par basic operation nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Encryption</li>
+        <li><span class="opt-mark">B.</span>Deletion</li>
+        <li><span class="opt-mark">C.</span>Insertion</li>
+        <li><span class="opt-mark">D.</span>More than one</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Basic operations: insertion, deletion, traversal, searching, sorting, update.</div></div>
+  </div>
+<div class="q-card" id="dsaq4">
+    <div class="q-head"><span class="q-num">Q4</span><div class="q-text">Kaunsa sahi statement hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Graph primitive data structure hai</li>
+        <li><span class="opt-mark">B.</span>Graph non-linear data structure hai</li>
+        <li><span class="opt-mark">C.</span>Singly linked list node data sirf integer ho sakta hai</li>
+        <li><span class="opt-mark">D.</span>Stack non-linear hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Graph non-linear hai.</div></div>
+  </div>
+<div class="q-card" id="dsaq5">
+    <div class="q-head"><span class="q-num">Q5</span><div class="q-text">Random access ke liye sabse achha data structure?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Array</li>
+        <li><span class="opt-mark">B.</span>Linked-List</li>
+        <li><span class="opt-mark">C.</span>Queue</li>
+        <li><span class="opt-mark">D.</span>Stack</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Array contiguous memory mein store karta hai — index se direct access O(1).</div></div>
+  </div>
+<div class="q-card" id="dsaq6">
+    <div class="q-head"><span class="q-num">Q6</span><div class="q-text">Recursive algorithm ko implement karne ke liye kaunsa data structure use hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Queue</li>
+        <li><span class="opt-mark">B.</span>Stack</li>
+        <li><span class="opt-mark">C.</span>Binary tree</li>
+        <li><span class="opt-mark">D.</span>More than one</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Recursion mein pending function calls ko manage karne ke liye stack use hota hai.</div></div>
+  </div>
+<div class="q-card" id="dsaq7">
+    <div class="q-head"><span class="q-num">Q7</span><div class="q-text">Big-O notation kya represent karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Algorithm runtime ka lower bound</li>
+        <li><span class="opt-mark">B.</span>Algorithm runtime ka upper bound</li>
+        <li><span class="opt-mark">C.</span>Average runtime</li>
+        <li><span class="opt-mark">D.</span>More than one</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Big-O worst-case (upper bound) performance dikhata hai.</div></div>
+  </div>
+<div class="q-card" id="dsaq8">
+    <div class="q-head"><span class="q-num">Q8</span><div class="q-text">Kaunsa data structure elements non-linear relationship mein store karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Stack</li>
+        <li><span class="opt-mark">B.</span>Queue</li>
+        <li><span class="opt-mark">C.</span>Array</li>
+        <li><span class="opt-mark">D.</span>None of the above</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Stack, Queue, Array sab linear hain. Non-linear: Tree aur Graph.</div></div>
+  </div>
+<div class="q-card" id="dsaq9">
+    <div class="q-head"><span class="q-num">Q9</span><div class="q-text">Non-linear data structures: (i) Linked List (ii) Stack (iii) Tree</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>(i) and (ii) Only</li>
+        <li><span class="opt-mark">B.</span>(iii) Only</li>
+        <li><span class="opt-mark">C.</span>(i) and (iii) only</li>
+        <li><span class="opt-mark">D.</span>(i), (ii) and (iii)</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Sirf Tree non-linear hai.</div></div>
+  </div>
+</section><section class="container" id="python">
+  <h2 class="section-title">🐍 Python <span class="count-badge">4</span></h2>
+  <p class="section-sub">Features, syntax, variables, declarations</p>
+  <div class="chip-row">
+      <a class="chip" href="#pythonq1">Q1</a>
+      <a class="chip" href="#pythonq2">Q2</a>
+      <a class="chip" href="#pythonq3">Q3</a>
+      <a class="chip" href="#pythonq4">Q4</a>
+  </div>
+  <div class="q-card" id="pythonq1">
+    <div class="q-head"><span class="q-num">Q1</span><div class="q-text">Python language ki kaunsi feature nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>High Level Language</li>
+        <li><span class="opt-mark">B.</span>Interpreted Language</li>
+        <li><span class="opt-mark">C.</span>Case-Insensitive</li>
+        <li><span class="opt-mark">D.</span>Portable</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Python case-sensitive hai.</div></div>
+  </div>
+<div class="q-card" id="pythonq2">
+    <div class="q-head"><span class="q-num">Q2</span><div class="q-text">Python mein &gt;&gt;&gt; ka matlab?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Left Shift</li>
+        <li><span class="opt-mark">B.</span>Right Shift</li>
+        <li><span class="opt-mark">C.</span>Interpreter instruction lenay ko taiyaar hai</li>
+        <li><span class="opt-mark">D.</span>Compiler instruction lenay ko taiyaar hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — &gt;&gt;&gt; Python prompt hai.</div></div>
+  </div>
+<div class="q-card" id="pythonq3">
+    <div class="q-head"><span class="q-num">Q3</span><div class="q-text">Python mein kaunsa declaration incorrect hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>xyzp = 5,000,000</li>
+        <li><span class="opt-mark">B.</span>xyzp = 5000 6000 7000 8000</li>
+        <li><span class="opt-mark">C.</span>x, y, z, p = 5000, 6000, 7000, 8000</li>
+        <li><span class="opt-mark">D.</span>x_y_z_p = 5,000,000</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Numbers space se alag nahi liye ja sakte — syntax error aayega.</div></div>
+  </div>
+<div class="q-card" id="pythonq4">
+    <div class="q-head"><span class="q-num">Q4</span><div class="q-text">Python variables ke baare mein kaunsa statement nahi sahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Only I</li>
+        <li><span class="opt-mark">B.</span>Only II</li>
+        <li><span class="opt-mark">C.</span>Both</li>
+        <li><span class="opt-mark">D.</span>Neither</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Statement II sahi hai. Statement I galat hai — immutable (int, float, tuple, string) change nahi hote.</div></div>
+  </div>
+</section><section class="container" id="links">
+  <h2 class="section-title">🔗 Other Subjects — Solved Bank Links <span class="count-badge">120+</span></h2>
+  <p class="section-sub">C/C++, Web, Cloud, AI/ML, Big Data, Compiler, COA, Digital Electronics solved banks for extra practice</p>
+  <div class="card"><h3>Solved Bank Links</h3><ul class="link-list">
+<li><strong>C Language:</strong> <a href="https://www.surakuacademy.com/c-history-mcqs-pyqs-bank-solved">https://www.surakuacademy.com/c-history-mcqs-pyqs-bank-solved</a></li>
+<li><strong>OOP through C++:</strong> <a href="https://www.surakuacademy.com/top-oops-mcqs-pyqs-bank-solved">https://www.surakuacademy.com/top-oops-mcqs-pyqs-bank-solved</a></li>
+<li><strong>Web Development:</strong> <a href="https://www.surakuacademy.com/web-development-fundamentals-top-solved-mcqs-pyqs">https://www.surakuacademy.com/web-development-fundamentals-top-solved-mcqs-pyqs</a></li>
+<li><strong>Cloud Computing:</strong> <a href="https://www.surakuacademy.com/cloud-computing-top-mcqs-pyqs-bank">https://www.surakuacademy.com/cloud-computing-top-mcqs-pyqs-bank</a></li>
+<li><strong>AI &amp; ML:</strong> <a href="https://www.surakuacademy.com/ai-ml-top-mcqs-and-pyqs-bank">https://www.surakuacademy.com/ai-ml-top-mcqs-and-pyqs-bank</a></li>
+<li><strong>Big Data:</strong> <a href="https://www.surakuacademy.com/big-data-top-mcqs-with-answers-hadoop-pyqs">https://www.surakuacademy.com/big-data-top-mcqs-with-answers-hadoop-pyqs</a></li>
+<li><strong>Compiler Design:</strong> <a href="https://www.surakuacademy.com/compiler-design-fundamentals-and-lexical-analysis-mcqs">https://www.surakuacademy.com/compiler-design-fundamentals-and-lexical-analysis-mcqs</a></li>
+<li><strong>Digital Electronics:</strong> <a href="https://www.surakuacademy.com/number-systems-codes-mcqs-pyqs-bank-solved">https://www.surakuacademy.com/number-systems-codes-mcqs-pyqs-bank-solved</a></li>
+<li><strong>COA:</strong> <a href="https://www.surakuacademy.com/top-computer-organization-and-architecture-mcqs-and-pyqs">https://www.surakuacademy.com/top-computer-organization-and-architecture-mcqs-and-pyqs</a></li>
+  </ul></div>
+  
+</section>
+
+<footer class="footer">
+  <div class="ft-links">
+    <a href="index.html">Home</a>
+    <a href="syllabus.html">Syllabus</a>
+    <a href="bank.html">Question Bank</a>
+    <a href="reports.html">PYQ Reports</a>
+    <a href="about.html">About</a>
+  </div>
+  <p>CITS — Computer Software Applications · 2027 Exam-Ready · Built for RPSC Programmer & Computer Instructor aspirants</p>
+</footer>
+
+<script>
+function toggleTheme(){
+  const html = document.documentElement;
+  const cur = html.getAttribute('data-theme');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-theme', next);
+  localStorage.setItem('theme', next);
+  document.querySelector('.theme-btn').textContent = next === 'dark' ? '☀️' : '🌙';
+}
+const saved = localStorage.getItem('theme');
+if (saved) { document.documentElement.setAttribute('data-theme', saved);
+  document.querySelector('.theme-btn').textContent = saved === 'dark' ? '☀️' : '🌙'; }
+</script>
+</body>
+</html>

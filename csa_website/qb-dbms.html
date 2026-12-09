@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DBMS · Paper-I · 89 Questions — CITS CSA 2027</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗄️</text></svg>">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo">🎓</span>CITS CSA 2027</a>
+    <button class="menu-toggle" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="syllabus.html">Syllabus</a></li>
+      <li><a class="active" href="bank.html">Question Bank</a></li>
+      <li><a href="reports.html">PYQ Reports</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><button class="theme-btn" onclick="toggleTheme()" title="Theme toggle">🌙</button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-header">
+  <h1>🗄️ DBMS · Paper-I · 89 Questions</h1>
+  <p>Keys, ER Model, Normalization, SQL, Transactions, Concurrency, Recovery, Indexing, NoSQL, Distributed DBs, Data Warehousing — solved with Hindi/Bilingual explanations.</p>
+</header>
+
+<section class="container">
+  <div class="chip-row">
+      <a class="chip" href="#q1">Q1</a>
+      <a class="chip" href="#q2">Q2</a>
+      <a class="chip" href="#q3">Q3</a>
+      <a class="chip" href="#q4">Q4</a>
+      <a class="chip" href="#q5">Q5</a>
+      <a class="chip" href="#q6">Q6</a>
+      <a class="chip" href="#q7">Q7</a>
+      <a class="chip" href="#q8">Q8</a>
+      <a class="chip" href="#q9">Q9</a>
+      <a class="chip" href="#q10">Q10</a>
+      <a class="chip" href="#q11">Q11</a>
+      <a class="chip" href="#q12">Q12</a>
+      <a class="chip" href="#q13">Q13</a>
+      <a class="chip" href="#q14">Q14</a>
+      <a class="chip" href="#q15">Q15</a>
+      <a class="chip" href="#q16">Q16</a>
+      <a class="chip" href="#q17">Q17</a>
+      <a class="chip" href="#q18">Q18</a>
+      <a class="chip" href="#q19">Q19</a>
+      <a class="chip" href="#q20">Q20</a>
+      <a class="chip" href="#q21">Q21</a>
+      <a class="chip" href="#q22">Q22</a>
+      <a class="chip" href="#q23">Q23</a>
+      <a class="chip" href="#q24">Q24</a>
+      <a class="chip" href="#q25">Q25</a>
+      <a class="chip" href="#q26">Q26</a>
+      <a class="chip" href="#q27">Q27</a>
+      <a class="chip" href="#q28">Q28</a>
+      <a class="chip" href="#q29">Q29</a>
+      <a class="chip" href="#q30">Q30</a>
+      <a class="chip" href="#q31">Q31</a>
+      <a class="chip" href="#q32">Q32</a>
+      <a class="chip" href="#q33">Q33</a>
+      <a class="chip" href="#q34">Q34</a>
+      <a class="chip" href="#q35">Q35</a>
+      <a class="chip" href="#q36">Q36</a>
+      <a class="chip" href="#q37">Q37</a>
+      <a class="chip" href="#q38">Q38</a>
+      <a class="chip" href="#q39">Q39</a>
+      <a class="chip" href="#q40">Q40</a>
+      <a class="chip" href="#q41">Q41</a>
+      <a class="chip" href="#q42">Q42</a>
+      <a class="chip" href="#q43">Q43</a>
+      <a class="chip" href="#q44">Q44</a>
+      <a class="chip" href="#q45">Q45</a>
+      <a class="chip" href="#q46">Q46</a>
+      <a class="chip" href="#q47">Q47</a>
+      <a class="chip" href="#q48">Q48</a>
+      <a class="chip" href="#q49">Q49</a>
+      <a class="chip" href="#q50">Q50</a>
+      <a class="chip" href="#q51">Q51</a>
+      <a class="chip" href="#q52">Q52</a>
+      <a class="chip" href="#q53">Q53</a>
+      <a class="chip" href="#q54">Q54</a>
+      <a class="chip" href="#q55">Q55</a>
+      <a class="chip" href="#q56">Q56</a>
+      <a class="chip" href="#q57">Q57</a>
+      <a class="chip" href="#q58">Q58</a>
+      <a class="chip" href="#q59">Q59</a>
+      <a class="chip" href="#q60">Q60</a>
+      <a class="chip" href="#q61">Q61</a>
+      <a class="chip" href="#q62">Q62</a>
+      <a class="chip" href="#q63">Q63</a>
+      <a class="chip" href="#q64">Q64</a>
+      <a class="chip" href="#q65">Q65</a>
+      <a class="chip" href="#q66">Q66</a>
+      <a class="chip" href="#q67">Q67</a>
+      <a class="chip" href="#q68">Q68</a>
+      <a class="chip" href="#q69">Q69</a>
+      <a class="chip" href="#q70">Q70</a>
+      <a class="chip" href="#q71">Q71</a>
+      <a class="chip" href="#q72">Q72</a>
+      <a class="chip" href="#q73">Q73</a>
+      <a class="chip" href="#q74">Q74</a>
+      <a class="chip" href="#q75">Q75</a>
+      <a class="chip" href="#q76">Q76</a>
+      <a class="chip" href="#q77">Q77</a>
+      <a class="chip" href="#q78">Q78</a>
+      <a class="chip" href="#q79">Q79</a>
+      <a class="chip" href="#q80">Q80</a>
+      <a class="chip" href="#q81">Q81</a>
+      <a class="chip" href="#q82">Q82</a>
+      <a class="chip" href="#q83">Q83</a>
+      <a class="chip" href="#q84">Q84</a>
+      <a class="chip" href="#q85">Q85</a>
+      <a class="chip" href="#q86">Q86</a>
+      <a class="chip" href="#q87">Q87</a>
+      <a class="chip" href="#q88">Q88</a>
+      <a class="chip" href="#q89">Q89</a>
+  </div>
+  <div class="q-card" id="q1">
+    <div class="q-head"><span class="q-num">Q1</span><div class="q-text">DBMS ka matlab hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Database Management Security</li>
+        <li><span class="opt-mark">B.</span>Database Management System</li>
+        <li><span class="opt-mark">C.</span>Database Manager Security</li>
+        <li><span class="opt-mark">D.</span>Database Manipulation System</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — DBMS software hai jo databases ko create, manage aur access karta hai.</div></div>
+  </div>
+<div class="q-card" id="q2">
+    <div class="q-head"><span class="q-num">Q2</span><div class="q-text">Database storage ki sabse badi advantage kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Data accurate aur consistent form mein available ho</li>
+        <li><span class="opt-mark">B.</span>Sab data ek jagah par ho, khone ke chance zyada</li>
+        <li><span class="opt-mark">C.</span>Bureaucratic procedures access rokte hain</li>
+        <li><span class="opt-mark">D.</span>Data retrieval optimize nahi ho sakta</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — DBMS integrity constraints, controlled access aur centralized management se data ki accuracy, consistency aur integrity bachati hai.</div></div>
+  </div>
+<div class="q-card" id="q3">
+    <div class="q-head"><span class="q-num">Q3</span><div class="q-text">Jo database sirf ek table mein data rakhta hai, usko kya kahate hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Relational</li>
+        <li><span class="opt-mark">B.</span>Large</li>
+        <li><span class="opt-mark">C.</span>Flat-File</li>
+        <li><span class="opt-mark">D.</span>DBMS</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Flat-file database ek single table/file mein data rakhta hai (jaise CSV).</div></div>
+  </div>
+<div class="q-card" id="q4">
+    <div class="q-head"><span class="q-num">Q4</span><div class="q-text">Kaunsa database design software aur hardware dono se independent hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Logical</li>
+        <li><span class="opt-mark">B.</span>Conceptual</li>
+        <li><span class="opt-mark">C.</span>Physical</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Conceptual level par overall structure pe focus hota hai — kisi specific DBMS ya hardware se independent.</div></div>
+  </div>
+<div class="q-card" id="q5">
+    <div class="q-head"><span class="q-num">Q5</span><div class="q-text">Data abstraction ka level jisme bataaya jaata hai ki kaunsa data store hai aur relations kya hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Physical Level</li>
+        <li><span class="opt-mark">B.</span>View Level</li>
+        <li><span class="opt-mark">C.</span>Conceptual Level</li>
+        <li><span class="opt-mark">D.</span>Storage Level</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Conceptual level (logical level) database ki overall logical structure dikhata hai.</div></div>
+  </div>
+<div class="q-card" id="q6">
+    <div class="q-head"><span class="q-num">Q6</span><div class="q-text">Har attribute ke liye permitted values ka set kya kahate hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Attribute set</li>
+        <li><span class="opt-mark">B.</span>Attribute range</li>
+        <li><span class="opt-mark">C.</span>Domain</li>
+        <li><span class="opt-mark">D.</span>Group</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Domain attribute ke allowed values define karta hai.</div></div>
+  </div>
+<div class="q-card" id="q7">
+    <div class="q-head"><span class="q-num">Q7</span><div class="q-text">Database ka kaunsa element nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Frontend</li>
+        <li><span class="opt-mark">B.</span>Schema</li>
+        <li><span class="opt-mark">C.</span>Constraints</li>
+        <li><span class="opt-mark">D.</span>Relationship</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Schema, constraints, relationships database elements hain; frontend user interface hai.</div></div>
+  </div>
+<div class="q-card" id="q8">
+    <div class="q-head"><span class="q-num">Q8</span><div class="q-text">Kaunsa valid category of DBMS nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Hierarchical</li>
+        <li><span class="opt-mark">B.</span>Sequential</li>
+        <li><span class="opt-mark">C.</span>Object-Oriented</li>
+        <li><span class="opt-mark">D.</span>Relational</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Sequential ek file organization hai, DBMS category nahi.</div></div>
+  </div>
+<div class="q-card" id="q9">
+    <div class="q-head"><span class="q-num">Q9</span><div class="q-text">Common data elements ko smallest se largest tak achhe order mein?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Field, Record, Character, Database</li>
+        <li><span class="opt-mark">B.</span>Character, Record, Field, Database</li>
+        <li><span class="opt-mark">C.</span>Character, Field, Record, Database</li>
+        <li><span class="opt-mark">D.</span>Bit, Byte, Character, Record, Field, Database</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Character → Field → Record → Database.</div></div>
+  </div>
+<div class="q-card" id="q10">
+    <div class="q-head"><span class="q-num">Q10</span><div class="q-text">Database abstraction levels highest se lowest tak sahi order?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Physical, View, Logical</li>
+        <li><span class="opt-mark">B.</span>View, Logical, Physical</li>
+        <li><span class="opt-mark">C.</span>Physical, Logical, View</li>
+        <li><span class="opt-mark">D.</span>Logical, Physical, View</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — View Level (highest) → Logical/Conceptual Level → Physical Level (lowest).</div></div>
+  </div>
+<div class="q-card" id="q11">
+    <div class="q-head"><span class="q-num">Q11</span><div class="q-text">Two-phase locking (2PL) protocol mein kaunsi problems aati hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Deadlock ke chances</li>
+        <li><span class="opt-mark">B.</span>Cascading rollback</li>
+        <li><span class="opt-mark">C.</span>Neither</li>
+        <li><span class="opt-mark">D.</span>Both (a) and (b)</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — 2PL mein deadlock aur cascading rollback dono aate hain.</div></div>
+  </div>
+<div class="q-card" id="q12">
+    <div class="q-head"><span class="q-num">Q12</span><div class="q-text">R(A,B,C,D) mein FDs: A→B, B→C, C→D; A primary key hai. BCNF ke baare mein kya sahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>BCNF mein hai kyunki sabhi determinants super keys hain</li>
+        <li><span class="opt-mark">B.</span>3NF hai lekin BCNF nahi</li>
+        <li><span class="opt-mark">C.</span>BCNF mein nahi hai</li>
+        <li><span class="opt-mark">D.</span>3NF hone se BCNF hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — B→C aur C→D mein B, C super keys nahi hain — isliye BCNF violate karta hai.</div></div>
+  </div>
+<div class="q-card" id="q13">
+    <div class="q-head"><span class="q-num">Q13</span><div class="q-text">Kaunsa normal form relational database design ke liye adequate hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>2NF</li>
+        <li><span class="opt-mark">B.</span>3NF</li>
+        <li><span class="opt-mark">C.</span>4NF</li>
+        <li><span class="opt-mark">D.</span>BCNF</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — 3NF partial dependency aur transitive dependency dono remove karta hai — adequate design.</div></div>
+  </div>
+<div class="q-card" id="q14">
+    <div class="q-head"><span class="q-num">Q14</span><div class="q-text">3NF tak normalization ke teeno main steps?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Primary key, secondary keys, relationships define karna</li>
+        <li><span class="opt-mark">B.</span>Repeating groups remove, partial dependencies remove, transitive dependencies remove</li>
+        <li><span class="opt-mark">C.</span>Entities, relationships, attributes define karna</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — 1NF: repeating groups remove → 2NF: partial dependencies remove → 3NF: transitive dependencies remove.</div></div>
+  </div>
+<div class="q-card" id="q15">
+    <div class="q-head"><span class="q-num">Q15</span><div class="q-text">Functional dependencies kaunse dependency ka generalization hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Key Dependencies</li>
+        <li><span class="opt-mark">B.</span>Database Dependencies</li>
+        <li><span class="opt-mark">C.</span>Relational Dependencies</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Key dependency FD ka special case hai jahan key attribute sabhi attributes determine karta hai.</div></div>
+  </div>
+<div class="q-card" id="q16">
+    <div class="q-head"><span class="q-num">Q16</span><div class="q-text">R = (A,B,C,D,E,P,G), FDs: AB→CD, DE→P, C→E, P→C, B→G. R kya NF mein hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>BCNF</li>
+        <li><span class="opt-mark">B.</span>3NF lekin BCNF nahi</li>
+        <li><span class="opt-mark">C.</span>2NF lekin 3NF nahi</li>
+        <li><span class="opt-mark">D.</span>2NF mein bhi nahi hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — AB candidate key hai. B→G partial dependency hai (B ek part of composite key hai) — isliye 2NF violate karta hai.</div></div>
+  </div>
+<div class="q-card" id="q17">
+    <div class="q-head"><span class="q-num">Q17</span><div class="q-text">Kaunsa concurrency protocol dono conflict serializability aur freedom from deadlock ensure karta hai? (I) 2PL (II) Timestamp ordering (III) Multiple granularity</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>I only</li>
+        <li><span class="opt-mark">B.</span>II only</li>
+        <li><span class="opt-mark">C.</span>III only</li>
+        <li><span class="opt-mark">D.</span>Both I and II</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Timestamp ordering dono ensure karta hai.</div></div>
+  </div>
+<div class="q-card" id="q18">
+    <div class="q-head"><span class="q-num">Q18</span><div class="q-text">Kaunsa operation tuples nikaalne mein use hota hai jo ek relation mein hain lekin doosre mein nahi?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Cartesian Product</li>
+        <li><span class="opt-mark">B.</span>Union</li>
+        <li><span class="opt-mark">C.</span>Set-Difference</li>
+        <li><span class="opt-mark">D.</span>Set Intersection</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — R−S wahi tuples de deta hai jo R mein hain aur S mein nahi.</div></div>
+  </div>
+<div class="q-card" id="q19">
+    <div class="q-head"><span class="q-num">Q19</span><div class="q-text">X (4 tuples) aur Y (3 tuples) ke beech Cartesian product total tuples?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>12</li>
+        <li><span class="opt-mark">B.</span>7</li>
+        <li><span class="opt-mark">C.</span>4</li>
+        <li><span class="opt-mark">D.</span>3</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Total = 4 × 3 = 12.</div></div>
+  </div>
+<div class="q-card" id="q20">
+    <div class="q-head"><span class="q-num">Q20</span><div class="q-text">Indices jinka search key file ke sequential order se alag order specify karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Primary Indices</li>
+        <li><span class="opt-mark">B.</span>Random Indices</li>
+        <li><span class="opt-mark">C.</span>Sequential Indices</li>
+        <li><span class="opt-mark">D.</span>Secondary Indices</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Secondary index ka key order file order se alag hota hai.</div></div>
+  </div>
+<div class="q-card" id="q21">
+    <div class="q-head"><span class="q-num">Q21</span><div class="q-text">Malicious hackers dwara data churane ki technique?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>SQL injection</li>
+        <li><span class="opt-mark">B.</span>SQL assertion</li>
+        <li><span class="opt-mark">C.</span>SQL trigger</li>
+        <li><span class="opt-mark">D.</span>SQL procedure</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — SQL injection mein attacker crafted input dekar SQL queries manipulate karta hai.</div></div>
+  </div>
+<div class="q-card" id="q22">
+    <div class="q-head"><span class="q-num">Q22</span><div class="q-text">SQL mein GROUP BY clause kya kaam karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Table ko ek hi naam ke groups mein</li>
+        <li><span class="opt-mark">B.</span>Ek specific column mein same values wali rows ko groups mein arrange karta hai</li>
+        <li><span class="opt-mark">C.</span>Do tables se data combine karta hai</li>
+        <li><span class="opt-mark">D.</span>Columns ko groups mein arrange karta hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — GROUP BY rows ko same values wale columns ke aadhar par group karta hai — aggregate functions ke saath use hota hai.</div></div>
+  </div>
+<div class="q-card" id="q23">
+    <div class="q-head"><span class="q-num">Q23</span><div class="q-text">Kaunsa language user ke liye task specify karta hai, bina task ko kaise pura kare bataye?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Programming Language</li>
+        <li><span class="opt-mark">B.</span>Database Language</li>
+        <li><span class="opt-mark">C.</span>Query Language</li>
+        <li><span class="opt-mark">D.</span>User Oriented Language</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Query language non-procedural hai — &quot;what&quot; specify karta hai, &quot;how&quot; nahi.</div></div>
+  </div>
+<div class="q-card" id="q24">
+    <div class="q-head"><span class="q-num">Q24</span><div class="q-text">SQL mein user se privilege lene ka command?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>GRANT</li>
+        <li><span class="opt-mark">B.</span>REVOKE</li>
+        <li><span class="opt-mark">C.</span>DELETE</li>
+        <li><span class="opt-mark">D.</span>MODIFY</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — REVOKE se privileges remove hote hain; GRANT se diye jaate hain.</div></div>
+  </div>
+<div class="q-card" id="q25">
+    <div class="q-head"><span class="q-num">Q25</span><div class="q-text">DELETE FROM table; mein WHERE clause nahi hai — kya hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Table ke sabhi rows delete hote hain</li>
+        <li><span class="opt-mark">B.</span>Error aata hai</li>
+        <li><span class="opt-mark">C.</span>Kuch rows delete nahi hote</li>
+        <li><span class="opt-mark">D.</span>Sirf ek row delete hota hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — WHERE nahi hone par condition restrict nahi hoti — sabhi rows delete hote hain, table structure intact rehta hai.</div></div>
+  </div>
+<div class="q-card" id="q26">
+    <div class="q-head"><span class="q-num">Q26</span><div class="q-text">SQL trigger ka action part kaunse tareeqon se execute ho sakta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Sirf ek baar sab affected tuples ke liye</li>
+        <li><span class="opt-mark">B.</span>Sirf ek baar per transaction</li>
+        <li><span class="opt-mark">C.</span>Har modified tuple ke liye ek baar ya sab changed tuples ke liye ek baar</li>
+        <li><span class="opt-mark">D.</span>Sirf update operation se pehle</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Row-level trigger (har row ke liye) aur statement-level trigger (ek baar).</div></div>
+  </div>
+<div class="q-card" id="q27">
+    <div class="q-head"><span class="q-num">Q27</span><div class="q-text">SQL statement mein error kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Select * from emp where empid = 10003;</li>
+        <li><span class="opt-mark">B.</span>Select empid from emp where empid = 1006;</li>
+        <li><span class="opt-mark">C.</span>Select empid from emp;</li>
+        <li><span class="opt-mark">D.</span>Select empid where empid = 10009 and last name = &#x27;GELIER&#x27;;</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — FROM clause missing hai. SELECT query mein FROM zaroori hai.</div></div>
+  </div>
+<div class="q-card" id="q28">
+    <div class="q-head"><span class="q-num">Q28</span><div class="q-text">Read-write conflict ko kya bhi kahate hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Dirty Read</li>
+        <li><span class="opt-mark">B.</span>Lost Update Problem</li>
+        <li><span class="opt-mark">C.</span>Unrepeatable Read</li>
+        <li><span class="opt-mark">D.</span>Uncommitted Dependency</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Read-write conflict = Unrepeatable Read — ek transaction do baar same row read karta hai lekin doosre transaction ne update kar diya.</div></div>
+  </div>
+<div class="q-card" id="q29">
+    <div class="q-head"><span class="q-num">Q29</span><div class="q-text">____ ek field ya field ka combination hai jo table se records retrieve/access karne ke liye use hota hai (unique identify nahi karta).</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Foreign Key</li>
+        <li><span class="opt-mark">B.</span>Secondary Key</li>
+        <li><span class="opt-mark">C.</span>ERD</li>
+        <li><span class="opt-mark">D.</span>Command Key</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Secondary key records retrieve/search ke liye use hota hai lekin uniquely identify nahi karta.</div></div>
+  </div>
+<div class="q-card" id="q30">
+    <div class="q-head"><span class="q-num">Q30</span><div class="q-text">DBMS mein: (I) attribute ki value NULL ho sakti hai. (II) Primary key se sabhi doosre attributes nikaalne mein madad milti hai.</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Only I sahi</li>
+        <li><span class="opt-mark">B.</span>Only II sahi</li>
+        <li><span class="opt-mark">C.</span>Dono sahi</li>
+        <li><span class="opt-mark">D.</span>Dono galat</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Attribute ki value NULL ho sakti hai; primary key uniquely identify karta hai — sabhi attributes retrieve ho sakte hain.</div></div>
+  </div>
+<div class="q-card" id="q31">
+    <div class="q-head"><span class="q-num">Q31</span><div class="q-text">Relational database mein galat statement kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Super key hamesha candidate key nahi hota</li>
+        <li><span class="opt-mark">B.</span>Minimal super key candidate key kahlata hai</li>
+        <li><span class="opt-mark">C.</span>Candidate keys mein se ek primary key banaya jata hai</li>
+        <li><span class="opt-mark">D.</span>Primary key candidate key ka proper subset hota hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Primary key ek candidate key hai — doosre candidate key ka proper subset nahi ho sakta.</div></div>
+  </div>
+<div class="q-card" id="q32">
+    <div class="q-head"><span class="q-num">Q32</span><div class="q-text">R(A,B,C,D) mein candidate keys AB aur C hain. Prime attributes kaunse hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>A, B aur C sirf</li>
+        <li><span class="opt-mark">B.</span>A aur B sirf</li>
+        <li><span class="opt-mark">C.</span>A aur C sirf</li>
+        <li><span class="opt-mark">D.</span>B aur C sirf</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Prime attribute wo attribute hai jo kisi candidate key ka hissa hai.</div></div>
+  </div>
+<div class="q-card" id="q33">
+    <div class="q-head"><span class="q-num">Q33</span><div class="q-text">Tables ke beech relationship represent karne wala key?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Primary Key</li>
+        <li><span class="opt-mark">B.</span>Secondary Key</li>
+        <li><span class="opt-mark">C.</span>Foreign Key</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Foreign key ek table mein doosre table ka primary key refer karta hai.</div></div>
+  </div>
+<div class="q-card" id="q34">
+    <div class="q-head"><span class="q-num">Q34</span><div class="q-text">ER model mein quaternary relationship mein kitne entities shamil hote hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>2</li>
+        <li><span class="opt-mark">B.</span>3</li>
+        <li><span class="opt-mark">C.</span>4</li>
+        <li><span class="opt-mark">D.</span>5</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Quaternary relationship mein 4 entities participate karte hain.</div></div>
+  </div>
+<div class="q-card" id="q35">
+    <div class="q-head"><span class="q-num">Q35</span><div class="q-text">A aur B do entities hain. R1 (1:N) aur R2 (M:N) relationships hain. Relational mode mein minimum tables?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>4</li>
+        <li><span class="opt-mark">B.</span>2</li>
+        <li><span class="opt-mark">C.</span>6</li>
+        <li><span class="opt-mark">D.</span>3</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — A aur B ke liye 2 tables; R1 (1:N) ko B mein foreign key add karke; R2 (M:N) ke liye ek separate table — total 3.</div></div>
+  </div>
+<div class="q-card" id="q36">
+    <div class="q-head"><span class="q-num">Q36</span><div class="q-text">INDIA mein ek vyakti ke Aadhaar Card ka relationship?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>One to one</li>
+        <li><span class="opt-mark">B.</span>One to many</li>
+        <li><span class="opt-mark">C.</span>Many to many</li>
+        <li><span class="opt-mark">D.</span>Many to one</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Ek vyakti ke paas ek hi Aadhaar Card, aur ek Aadhaar ek vyakti se — 1:1.</div></div>
+  </div>
+<div class="q-card" id="q37">
+    <div class="q-head"><span class="q-num">Q37</span><div class="q-text">&quot;authors&quot; aur &quot;books&quot; mein 1:N relationship hai. Foreign key kahan rakhna optimal hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>&quot;books&quot; table mein</li>
+        <li><span class="opt-mark">B.</span>&quot;authors&quot; table mein</li>
+        <li><span class="opt-mark">C.</span>Dono tables mein</li>
+        <li><span class="opt-mark">D.</span>Ek separate linking table mein</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — 1:N relationship mein foreign key child table (books) mein rakhte hain.</div></div>
+  </div>
+<div class="q-card" id="q38">
+    <div class="q-head"><span class="q-num">Q38</span><div class="q-text">Derived attribute ka udaah?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Age</li>
+        <li><span class="opt-mark">B.</span>Year of service</li>
+        <li><span class="opt-mark">C.</span>Dono (a) aur (b)</li>
+        <li><span class="opt-mark">D.</span>Kuch nahi</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Derived attribute value doosre stored attributes se calculate hoti hai — Age = DOB se, Year of service = Date of Joining se.</div></div>
+  </div>
+<div class="q-card" id="q39">
+    <div class="q-head"><span class="q-num">Q39</span><div class="q-text">Composite attribute ka udaah?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Address</li>
+        <li><span class="opt-mark">B.</span>Age</li>
+        <li><span class="opt-mark">C.</span>City</li>
+        <li><span class="opt-mark">D.</span>State</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Composite attribute sub-attributes mein divide ho sakta hai — Address = House No, Street, City, State, PIN.</div></div>
+  </div>
+<div class="q-card" id="q40">
+    <div class="q-head"><span class="q-num">Q40</span><div class="q-text">Bottom-up approach kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Specialization</li>
+        <li><span class="opt-mark">B.</span>Generalization</li>
+        <li><span class="opt-mark">C.</span>Categorization</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Generalization multiple lower-level entities ko ek higher-level entity mein combine karta hai — bottom-up.</div></div>
+  </div>
+<div class="q-card" id="q41">
+    <div class="q-head"><span class="q-num">Q41</span><div class="q-text">ACID properties of database transaction mein shamil hain:</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Atomicity</li>
+        <li><span class="opt-mark">B.</span>Durability</li>
+        <li><span class="opt-mark">C.</span>Consistency aur Isolation</li>
+        <li><span class="opt-mark">D.</span>Sabhi upar vale</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — ACID = Atomicity, Consistency, Isolation, Durability.</div></div>
+  </div>
+<div class="q-card" id="q42">
+    <div class="q-head"><span class="q-num">Q42</span><div class="q-text">ACID properties mein nahi shamil:</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Applicability</li>
+        <li><span class="opt-mark">B.</span>Consistency</li>
+        <li><span class="opt-mark">C.</span>Isolation</li>
+        <li><span class="opt-mark">D.</span>Durability</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — ACID = Atomicity, Consistency, Isolation, Durability. Applicability ACID ka part nahi hai.</div></div>
+  </div>
+<div class="q-card" id="q43">
+    <div class="q-head"><span class="q-num">Q43</span><div class="q-text">Sequence of operations ko ek single indivisible unit ke roop mein execute karne ka concept?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Single Step</li>
+        <li><span class="opt-mark">B.</span>Monotonicity</li>
+        <li><span class="opt-mark">C.</span>Atomicity</li>
+        <li><span class="opt-mark">D.</span>Periodicity</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Atomicity mein transaction ka sabhi operations ek unit mein hote hain — ya sab complete, ya kuch nahi.</div></div>
+  </div>
+<div class="q-card" id="q44">
+    <div class="q-head"><span class="q-num">Q44</span><div class="q-text">INSERT operation sabse tezi se kahan hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Hash File Organisation</li>
+        <li><span class="opt-mark">B.</span>Heap File Organisation</li>
+        <li><span class="opt-mark">C.</span>B+ Tree File Organisation</li>
+        <li><span class="opt-mark">D.</span>Clustered File Organisation</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Heap file mein records kisi order mein nahi hote — new record pehle available space mein daal diya jata hai — insert sabse fast.</div></div>
+  </div>
+<div class="q-card" id="q45">
+    <div class="q-head"><span class="q-num">Q45</span><div class="q-text">ISAM ka full form?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Indirect Sequential Access Method</li>
+        <li><span class="opt-mark">B.</span>Indexed Sequential Access Method</li>
+        <li><span class="opt-mark">C.</span>Indirect Serial Access Method</li>
+        <li><span class="opt-mark">D.</span>Index Serial Access Method</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — ISAM = Indexed Sequential Access Method — sequential + indexed direct access.</div></div>
+  </div>
+<div class="q-card" id="q46">
+    <div class="q-head"><span class="q-num">Q46</span><div class="q-text">B+ tree statements: I. Self-balancing. II. Data pointers sirf leaf nodes mein. III. Leaf aur internal nodes ka structure same.</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Sab false</li>
+        <li><span class="opt-mark">B.</span>Sirf II false</li>
+        <li><span class="opt-mark">C.</span>II aur III false</li>
+        <li><span class="opt-mark">D.</span>Sirf III false</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — I aur II sahi hain. III galat hai — leaf aur internal nodes ka structure alag hota hai.</div></div>
+  </div>
+<div class="q-card" id="q47">
+    <div class="q-head"><span class="q-num">Q47</span><div class="q-text">DASD ka full form?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Direct Access Storage Device</li>
+        <li><span class="opt-mark">B.</span>Dynamic Access Storage Device</li>
+        <li><span class="opt-mark">C.</span>Digital Access Storage Device</li>
+        <li><span class="opt-mark">D.</span>Disk Access Storage Device</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — DASD = Direct Access Storage Device — data directly access kiya ja sakta hai.</div></div>
+  </div>
+<div class="q-card" id="q48">
+    <div class="q-head"><span class="q-num">Q48</span><div class="q-text">Composite attribute X mein components A1 (domain 5), A2 (domain 3, multi-valued, NULL allowed), A3 (domain 4). X ka domain size?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>60</li>
+        <li><span class="opt-mark">B.</span>12</li>
+        <li><span class="opt-mark">C.</span>120</li>
+        <li><span class="opt-mark">D.</span>160</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — A2 multi-valued hai → subsets = 2³ = 8. Total = 5 × 8 × 4 = 160.</div></div>
+  </div>
+<div class="q-card" id="q49">
+    <div class="q-head"><span class="q-num">Q49</span><div class="q-text">Match the formal relational term: (i) Relation, (ii) Tuple, (iii) Attribute, (iv) Domain → A. Row, B. Value, C. Table, D. Column</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>(i)—C, (ii)—D, (iii)—A, (iv)—B</li>
+        <li><span class="opt-mark">B.</span>(i)—C, (ii)—A, (iii)—D, (iv)—B</li>
+        <li><span class="opt-mark">C.</span>(i)—A, (ii)—C, (iii)—B, (iv)—D</li>
+        <li><span class="opt-mark">D.</span>(i)—D, (ii)—C, (iii)—B, (iv)—A</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Relation=Table, Tuple=Row, Attribute=Column, Domain=Value.</div></div>
+  </div>
+<div class="q-card" id="q50">
+    <div class="q-head"><span class="q-num">Q50</span><div class="q-text">X1,X2,...,XN domains hain to relation (table) inka subset hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>X1 × X2 × X3 ×…× XN</li>
+        <li><span class="opt-mark">B.</span>X1 + X2 + ...</li>
+        <li><span class="opt-mark">C.</span>X1 ∪ X2 ∪ ...</li>
+        <li><span class="opt-mark">D.</span>X1 ∩ X2 ∩ ...</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Relation domains ka Cartesian product ka subset hai — valid combinations store karta hai.</div></div>
+  </div>
+<div class="q-card" id="q51">
+    <div class="q-head"><span class="q-num">Q51</span><div class="q-text">Database ki complete logical definition (tables, fields, relationships) ka term?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Schema</li>
+        <li><span class="opt-mark">B.</span>Data Repository</li>
+        <li><span class="opt-mark">C.</span>Data manipulation language</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Schema database ki overall logical structure hai — blueprint.</div></div>
+  </div>
+<div class="q-card" id="q52">
+    <div class="q-head"><span class="q-num">Q52</span><div class="q-text">Attribute values database mein kisi particular ____ ko describe karte hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Entity</li>
+        <li><span class="opt-mark">B.</span>Tuple</li>
+        <li><span class="opt-mark">C.</span>Field</li>
+        <li><span class="opt-mark">D.</span>View</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Attribute values kisi particular entity ko describe karte hain (jaise student entity ke rollno, name, age).</div></div>
+  </div>
+<div class="q-card" id="q53">
+    <div class="q-head"><span class="q-num">Q53</span><div class="q-text">Database failure kab aa sakta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Transaction failure</li>
+        <li><span class="opt-mark">B.</span>System crash</li>
+        <li><span class="opt-mark">C.</span>Disk failure</li>
+        <li><span class="opt-mark">D.</span>Sabhi upar vale</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Transaction failure, system crash (power/hardware), disk failure — sabhi database failure ke kaaran hain.</div></div>
+  </div>
+<div class="q-card" id="q54">
+    <div class="q-head"><span class="q-num">Q54</span><div class="q-text">Kaunsa database recovery technique nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Log Based</li>
+        <li><span class="opt-mark">B.</span>Shadow Paging</li>
+        <li><span class="opt-mark">C.</span>Check- Points</li>
+        <li><span class="opt-mark">D.</span>Hashing</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Hashing fast searching ka technique hai, recovery technique nahi. Log-based, shadow paging, checkpointing recovery techniques hain.</div></div>
+  </div>
+<div class="q-card" id="q55">
+    <div class="q-head"><span class="q-num">Q55</span><div class="q-text">ARIES recovery algorithm mein 3 passes ka sahi order?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Undo, Analysis, Redo</li>
+        <li><span class="opt-mark">B.</span>Analysis, Redo, Undo</li>
+        <li><span class="opt-mark">C.</span>Undo, Redo, Analysis</li>
+        <li><span class="opt-mark">D.</span>Analysis, Undo, Redo</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — ARIES: Analysis (crash time state determine) → Redo (durability, reapply updates) → Undo (uncommitted transactions rollback).</div></div>
+  </div>
+<div class="q-card" id="q56">
+    <div class="q-head"><span class="q-num">Q56</span><div class="q-text">Database security ke liye kaunsa control measure nahi corresponding hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Access control</li>
+        <li><span class="opt-mark">B.</span>Interface control</li>
+        <li><span class="opt-mark">C.</span>Flow control</li>
+        <li><span class="opt-mark">D.</span>Data encryption</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Access control, flow control, data encryption, authentication, authorization, audit trails — database security measures hain. &quot;Interface control&quot; ek standard security measure nahi hai.</div></div>
+  </div>
+<div class="q-card" id="q57">
+    <div class="q-head"><span class="q-num">Q57</span><div class="q-text">ORDBMS kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>OODBMS ka extension</li>
+        <li><span class="opt-mark">B.</span>RDBMS ka extension</li>
+        <li><span class="opt-mark">C.</span>Kuch nahi</li>
+        <li><span class="opt-mark">D.</span>Sabhi</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — ORDBMS (Object-Relational DBMS) RDBMS ka extension hai — relational features + object-oriented features.</div></div>
+  </div>
+<div class="q-card" id="q58">
+    <div class="q-head"><span class="q-num">Q58</span><div class="q-text">Distributed database ki advantages?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Data sharing</li>
+        <li><span class="opt-mark">B.</span>Autonomy</li>
+        <li><span class="opt-mark">C.</span>Availability</li>
+        <li><span class="opt-mark">D.</span>Sabhi upar vale</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Distributed DB: data sharing, autonomy (sites independent), availability (ek site fail to doosre se access).</div></div>
+  </div>
+<div class="q-card" id="q59">
+    <div class="q-head"><span class="q-num">Q59</span><div class="q-text">RDBMS mein OOP objects se interact karne ka programming technique?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>ODM (Object Document Mapping)</li>
+        <li><span class="opt-mark">B.</span>ORM (Object Relational Mapping)</li>
+        <li><span class="opt-mark">C.</span>DAO</li>
+        <li><span class="opt-mark">D.</span>COM</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — ORM (Object Relational Mapping) class→table, object→row, attributes→columns map karta hai — SQL bina objects se interact kare.</div></div>
+  </div>
+<div class="q-card" id="q60">
+    <div class="q-head"><span class="q-num">Q60</span><div class="q-text">Kaunsa NoSQL nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>CouchDB</li>
+        <li><span class="opt-mark">B.</span>MongoDB</li>
+        <li><span class="opt-mark">C.</span>HBase</li>
+        <li><span class="opt-mark">D.</span>QBase</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — MongoDB, CouchDB (document), HBase (column-family), Redis (key-value), Cassandra (column-family), Neo4j (graph) — NoSQL hain. QBase NoSQL nahi hai.</div></div>
+  </div>
+<div class="q-card" id="q61">
+    <div class="q-head"><span class="q-num">Q61</span><div class="q-text">NoSQL databases ki characteristic?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Strict schema enforce karte hain</li>
+        <li><span class="opt-mark">B.</span>Sirf relational data model support karte hain</li>
+        <li><span class="opt-mark">C.</span>SQL se query hote hain</li>
+        <li><span class="opt-mark">D.</span>Flexible schema support karte hain</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — NoSQL databases flexible/dynamic schema support karte hain — fixed table schema nahi.</div></div>
+  </div>
+<div class="q-card" id="q62">
+    <div class="q-head"><span class="q-num">Q62</span><div class="q-text">Information different sites par distribute kis DBMS mein hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>OODBMS</li>
+        <li><span class="opt-mark">B.</span>RDBMS</li>
+        <li><span class="opt-mark">C.</span>DDBMS</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — DDBMS (Distributed DBMS) data multiple sites par store aur manage karta hai, ek single logical database lage.</div></div>
+  </div>
+<div class="q-card" id="q63">
+    <div class="q-head"><span class="q-num">Q63</span><div class="q-text">Distributed database mein relation store karne ke do approaches?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Replication aur Fragmentation</li>
+        <li><span class="opt-mark">B.</span>Biasing aur Quorum</li>
+        <li><span class="opt-mark">C.</span>Indexing aur Partitioning</li>
+        <li><span class="opt-mark">D.</span>Propagation aur Bullying</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Replication: multiple sites par copies store (availability badhta hai). Fragmentation: relation ko fragments mein baant kar sites par store — horizontal (rows) ya vertical (columns).</div></div>
+  </div>
+<div class="q-card" id="q64">
+    <div class="q-head"><span class="q-num">Q64</span><div class="q-text">____ computing ek model hai jisme software system ke components multiple computers mein share hote hain.</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Distributed</li>
+        <li><span class="opt-mark">B.</span>Abstraction</li>
+        <li><span class="opt-mark">C.</span>Private</li>
+        <li><span class="opt-mark">D.</span>Simulation</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Distributed computing mein components multiple computers par share hote hain, network se jude, tasks cooperatively pura karte hain.</div></div>
+  </div>
+<div class="q-card" id="q65">
+    <div class="q-head"><span class="q-num">Q65</span><div class="q-text">Kaunsa data classification technique nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Bayesian belief networks</li>
+        <li><span class="opt-mark">B.</span>Support Vector Machine</li>
+        <li><span class="opt-mark">C.</span>KNN</li>
+        <li><span class="opt-mark">D.</span>Principal component analysis</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — PCA (Principal Component Analysis) classification technique nahi hai — dimensionality reduction technique hai. Bayesian networks, SVM, KNN, decision trees classification techniques hain.</div></div>
+  </div>
+<div class="q-card" id="q66">
+    <div class="q-head"><span class="q-num">Q66</span><div class="q-text">100-item frequent itemset ka non-empty subsets total?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>100</li>
+        <li><span class="opt-mark">B.</span>2100</li>
+        <li><span class="opt-mark">C.</span>2^100 – 1</li>
+        <li><span class="opt-mark">D.</span>100!</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — n items ke subsets = 2^n; non-empty subsets = 2^n − 1 = 2^100 − 1.</div></div>
+  </div>
+<div class="q-card" id="q67">
+    <div class="q-head"><span class="q-num">Q67</span><div class="q-text">Kaunsa data mining technique nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Link Analysis</li>
+        <li><span class="opt-mark">B.</span>Database Segmentation</li>
+        <li><span class="opt-mark">C.</span>Predictive Modeling</li>
+        <li><span class="opt-mark">D.</span>Evaluation</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Link analysis, database segmentation, predictive modeling data mining techniques hain. Evaluation model/system ki performance assess karne ka process hai — technique nahi.</div></div>
+  </div>
+<div class="q-card" id="q68">
+    <div class="q-head"><span class="q-num">Q68</span><div class="q-text">OLTP/OLAP ke baare mein galat statement kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>OLTP ER model adopt karta hai</li>
+        <li><span class="opt-mark">B.</span>OLAP star ya snowflake model adopt karta hai</li>
+        <li><span class="opt-mark">C.</span>OLTP read-only operations mein consist karta hai</li>
+        <li><span class="opt-mark">D.</span>OLTP short, atomic transactions consists karta hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — OLTP transactions mein insert/update/delete hote hain — read-only nahi. OLAP mostly read-only operations (slicing, dicing, aggregation) karta hai.</div></div>
+  </div>
+<div class="q-card" id="q69">
+    <div class="q-head"><span class="q-num">Q69</span><div class="q-text">Kaunsa data mining language nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>R Language</li>
+        <li><span class="opt-mark">B.</span>Weka</li>
+        <li><span class="opt-mark">C.</span>Python</li>
+        <li><span class="opt-mark">D.</span>BASIC</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — R, Weka, Python data mining languages/tools hain. BASIC general-purpose language hai — data mining language nahi.</div></div>
+  </div>
+<div class="q-card" id="q70">
+    <div class="q-head"><span class="q-num">Q70</span><div class="q-text">Data warehousing mein semantic heterogeneity aur data structure ki challenges kisme aate hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Data reduction</li>
+        <li><span class="opt-mark">B.</span>Data integration</li>
+        <li><span class="opt-mark">C.</span>Data cleaning</li>
+        <li><span class="opt-mark">D.</span>Data transformation</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Data integration multiple heterogeneous sources (databases, formats, structures) ko ek consistent view mein combine karta hai — semantic heterogeneity challenges isme aate hain.</div></div>
+  </div>
+<div class="q-card" id="q71">
+    <div class="q-head"><span class="q-num">Q71</span><div class="q-text">RAID ka full form?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Redundant Array of Independent Disks</li>
+        <li><span class="opt-mark">B.</span>Redundant Array of Independent Database</li>
+        <li><span class="opt-mark">C.</span>Relational Array of Independent Disks</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — RAID multiple physical disks ko ek single logical unit mein combine karta hai — data striping aur parity/mirroring se performance aur reliability badhte hain.</div></div>
+  </div>
+<div class="q-card" id="q72">
+    <div class="q-head"><span class="q-num">Q72</span><div class="q-text">Information system dwara single task ke liye create kiya gaya temporary file?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Transaction file</li>
+        <li><span class="opt-mark">B.</span>Work file</li>
+        <li><span class="opt-mark">C.</span>History File</li>
+        <li><span class="opt-mark">D.</span>Security file</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Work file temporary file hai — intermediate data hold karta hai, task khatam hone par discard hota hai.</div></div>
+  </div>
+<div class="q-card" id="q73">
+    <div class="q-head"><span class="q-num">Q73</span><div class="q-text">Kaunsa RAID type data protection ke liye parity nahi use karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>RAID 1</li>
+        <li><span class="opt-mark">B.</span>RAID 4</li>
+        <li><span class="opt-mark">C.</span>RAID 6</li>
+        <li><span class="opt-mark">D.</span>RAID 5</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — RAID 1 mirroring use karta hai (data duplicate dono disks par). RAID 4/5/6 parity use karte hain. RAID 0 striping only hai.</div></div>
+  </div>
+<div class="q-card" id="q74">
+    <div class="q-head"><span class="q-num">Q74</span><div class="q-text">Domain variables par constraints express karne ke liye condition box feature kis language mein hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>QBE (Query By Example)</li>
+        <li><span class="opt-mark">B.</span>QUEL</li>
+        <li><span class="opt-mark">C.</span>SQL</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — QBE graphical query language hai — condition box constraints/conditions define karta hai. SQL mein WHERE clause use hota hai.</div></div>
+  </div>
+<div class="q-card" id="q75">
+    <div class="q-head"><span class="q-num">Q75</span><div class="q-text">Oracle SQL mein DUAL table ka owner?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>SYS</li>
+        <li><span class="opt-mark">B.</span>SUPERUSER</li>
+        <li><span class="opt-mark">C.</span>SCOTT</li>
+        <li><span class="opt-mark">D.</span>MANAGER</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — DUAL Oracle ka ek special 1-row, 1-column table hai — expressions evaluate, functions call karne ke liye. Owner = SYS (default system schema).</div></div>
+  </div>
+<div class="q-card" id="q76">
+    <div class="q-head"><span class="q-num">Q76</span><div class="q-text">Bell-LaPadula security model mein subject S object O par write kare ke liye condition?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>class(S) ≥ class(O)</li>
+        <li><span class="opt-mark">B.</span>class(S) &gt; class(O)</li>
+        <li><span class="opt-mark">C.</span>class(S) ≤ class(O)</li>
+        <li><span class="opt-mark">D.</span>class(S) &lt; class(O)</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Bell-LaPadula &quot;No Write Down&quot; (*) property: subject write kare ke liye class(S) ≤ class(O) hona zaroori hai — high-level information lower-level object par nahi likha ja sakta.</div></div>
+  </div>
+<div class="q-card" id="q77">
+    <div class="q-head"><span class="q-num">Q77</span><div class="q-text">Crash ke baad restart par commit transactions uncommitted transactions se ~5× hain. Recovery manager kam transactions attend kare — kaunsa logging mechanism?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>REDO</li>
+        <li><span class="opt-mark">B.</span>UNDO</li>
+        <li><span class="opt-mark">C.</span>UNDO-REDO</li>
+        <li><span class="opt-mark">D.</span>Sabhi mein equal</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — UNDO recovery manager ko kam transactions attend kare ke pare — uncommitted transactions hi UNDO ho. Committed transactions REDO mein attend hote hain — zyada.</div></div>
+  </div>
+<div class="q-card" id="q78">
+    <div class="q-head"><span class="q-num">Q78</span><div class="q-text">Precedence graph: T1 write(Q) → T2 read(Q) → T3 write(Q) → T4 write(Q). Kya schedule conflict serializable hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>conflict serializable</li>
+        <li><span class="opt-mark">B.</span>Cycle hai</li>
+        <li><span class="opt-mark">C.</span>Not serializable</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Directed edges T1→T2, T2→T3, T3→T4 — graph acyclic hai → conflict serializable (equivalent serial order T1→T2→T3→T4).</div></div>
+  </div>
+<div class="q-card" id="q79">
+    <div class="q-head"><span class="q-num">Q79</span><div class="q-text">Kaunsa conflict phantom read se related hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Ek row do baar read par different values</li>
+        <li><span class="opt-mark">B.</span>Ek query do baar execute par different rows set</li>
+        <li><span class="opt-mark">C.</span>Uncommitted data read karna</li>
+        <li><span class="opt-mark">D.</span>Ek update doosre update overwrite karna</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Phantom read mein same query do baar execute par alag rows milte hain — doosre transaction ne rows insert/delete kiye. Read-Write (RW) conflict ka type hai.</div></div>
+  </div>
+<div class="q-card" id="q80">
+    <div class="q-head"><span class="q-num">Q80</span><div class="q-text">B+ tree statements: (I) non-leaf node mein [n/2] aur n children. (II) clustering index ka search key hamesha primary key hai. (III) secondary indices dense hote hain. (IV) dense index mein sirf kuch search-key values ke entries hain.</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>I aur IV</li>
+        <li><span class="opt-mark">B.</span>II aur III</li>
+        <li><span class="opt-mark">C.</span>I aur III</li>
+        <li><span class="opt-mark">D.</span>I aur II</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — I sahi (B+ tree node children limit). II galat — clustering index ka search key physical order ka base hai, primary key nahi hona zaroori. III sahi — secondary indices dense hain. IV galat — dense index mein har search-key value ke entries hote hain.</div></div>
+  </div>
+<div class="q-card" id="q81">
+    <div class="q-head"><span class="q-num">Q81</span><div class="q-text">X relation mein 4 tuples, Y mein 3 tuples. X × Y Cartesian product total tuples?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>12</li>
+        <li><span class="opt-mark">B.</span>7</li>
+        <li><span class="opt-mark">C.</span>4</li>
+        <li><span class="opt-mark">D.</span>3</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Cartesian product: Total tuples = 4 × 3 = 12 (har X row har Y row se pair hoga).</div></div>
+  </div>
+<div class="q-card" id="q82">
+    <div class="q-head"><span class="q-num">Q82</span><div class="q-text">R1 aur R2 relations different attributes hain. R1 ∪ R2 ka output?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Combined schema ka relation</li>
+        <li><span class="opt-mark">B.</span>Mismatched attributes ke liye syntax error</li>
+        <li><span class="opt-mark">C.</span>Cartesian product</li>
+        <li><span class="opt-mark">D.</span>Do relations se sab tuples</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Union operation ke liye relations union-compatible hone pare — same number of attributes, same data types, same order. Different attributes hone par union invalid — syntax error.</div></div>
+  </div>
+<div class="q-card" id="q83">
+    <div class="q-head"><span class="q-num">Q83</span><div class="q-text">Match: (I) Relational Algebra, (II) Relational Calculus, (III) Generalization, (IV) Specialization</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>I—Q, II—P, III—R, IV—S</li>
+        <li><span class="opt-mark">B.</span>I—Q, II—P, III—S, IV—R</li>
+        <li><span class="opt-mark">C.</span>I—P, II—Q, III—S, IV—R</li>
+        <li><span class="opt-mark">D.</span>I—P, II—Q, III—R, IV—S</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Relational Algebra = procedural (how specify karta hai), Relational Calculus = non-procedural (what specify karta hai). Generalization = bottom-up (lower-level combine), Specialization = top-down (higher divide).</div></div>
+  </div>
+<div class="q-card" id="q84">
+    <div class="q-head"><span class="q-num">Q84</span><div class="q-text">SET concept kis data model mein use hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Network Model</li>
+        <li><span class="opt-mark">B.</span>Hierarchical Model</li>
+        <li><span class="opt-mark">C.</span>Relational Model</li>
+        <li><span class="opt-mark">D.</span>Object Oriented Model</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Network model mein SET (owner-member) concept use hota hai — ek set 1-to-many relationship represent karta hai (owner → multiple members).</div></div>
+  </div>
+<div class="q-card" id="q85">
+    <div class="q-head"><span class="q-num">Q85</span><div class="q-text">Hierarchical database system kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>DBMS</li>
+        <li><span class="opt-mark">B.</span>IMS</li>
+        <li><span class="opt-mark">C.</span>MNS</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — IMS (Information Management System, IBM) hierarchical database system hai — tree-like structure, parent-child relationships.</div></div>
+  </div>
+<div class="q-card" id="q86">
+    <div class="q-head"><span class="q-num">Q86</span><div class="q-text">Kaunsa database model nahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Network Model</li>
+        <li><span class="opt-mark">B.</span>Relational Model</li>
+        <li><span class="opt-mark">C.</span>Object-Oriented Model</li>
+        <li><span class="opt-mark">D.</span>Inheritance Model</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Database models: hierarchical, network, relational, object-oriented, object-relational, E-R. Inheritance OOP concept hai, database model nahi.</div></div>
+  </div>
+<div class="q-card" id="q87">
+    <div class="q-head"><span class="q-num">Q87</span><div class="q-text">Deductive model of DBMS ka alternative name?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Object-Oriented Model</li>
+        <li><span class="opt-mark">B.</span>Inference Model</li>
+        <li><span class="opt-mark">C.</span>Interactive Model</li>
+        <li><span class="opt-mark">D.</span>Differential Model</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Deductive DBMS = Inference Model — logical rules aur facts use karke stored data se new information derive karta hai.</div></div>
+  </div>
+<div class="q-card" id="q88">
+    <div class="q-head"><span class="q-num">Q88</span><div class="q-text">Network database model mein kaunsa relationship type hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Parent-child</li>
+        <li><span class="opt-mark">B.</span>Owner-member type</li>
+        <li><span class="opt-mark">C.</span>Member-member</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Network model mein owner-member relationship (set construct) — ek record multiple parents rakh sakta hai — many-to-many relationships support karta hai.</div></div>
+  </div>
+<div class="q-card" id="q89">
+    <div class="q-head"><span class="q-num">Q89</span><div class="q-text">Kaunsa database model tree data structure use karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Relational model</li>
+        <li><span class="opt-mark">B.</span>Hierarchical model</li>
+        <li><span class="opt-mark">C.</span>Network model</li>
+        <li><span class="opt-mark">D.</span>Object-Oriented model</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Hierarchical model tree-like structure use karta hai — parent-child, 1-to-many. Network model graph use karta hai.</div></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="ft-links">
+    <a href="index.html">Home</a>
+    <a href="syllabus.html">Syllabus</a>
+    <a href="bank.html">Question Bank</a>
+    <a href="reports.html">PYQ Reports</a>
+    <a href="about.html">About</a>
+  </div>
+  <p>CITS — Computer Software Applications · 2027 Exam-Ready · Built for RPSC Programmer & Computer Instructor aspirants</p>
+</footer>
+
+<script>
+function toggleTheme(){
+  const html = document.documentElement;
+  const cur = html.getAttribute('data-theme');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-theme', next);
+  localStorage.setItem('theme', next);
+  document.querySelector('.theme-btn').textContent = next === 'dark' ? '☀️' : '🌙';
+}
+const saved = localStorage.getItem('theme');
+if (saved) { document.documentElement.setAttribute('data-theme', saved);
+  document.querySelector('.theme-btn').textContent = saved === 'dark' ? '☀️' : '🌙'; }
+</script>
+</body>
+</html>

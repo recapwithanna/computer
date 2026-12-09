@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programming / Java · Paper-II · 56 Questions — CITS CSA 2027</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo">🎓</span>CITS CSA 2027</a>
+    <button class="menu-toggle" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="syllabus.html">Syllabus</a></li>
+      <li><a class="active" href="bank.html">Question Bank</a></li>
+      <li><a href="reports.html">PYQ Reports</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><button class="theme-btn" onclick="toggleTheme()" title="Theme toggle">🌙</button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-header">
+  <h1>☕ Programming / Java · Paper-II · 56 Questions</h1>
+  <p>Data Types, Arrays, Strings, Control Statements, OOP, Inheritance, Polymorphism, Exceptions, Multithreading, Collections, JDBC, Servlets/JSP — solved with Hindi/Bilingual explanations.</p>
+</header>
+
+<section class="container">
+  <div class="chip-row">
+      <a class="chip" href="#q1">Q1</a>
+      <a class="chip" href="#q2">Q2</a>
+      <a class="chip" href="#q3">Q3</a>
+      <a class="chip" href="#q4">Q4</a>
+      <a class="chip" href="#q5">Q5</a>
+      <a class="chip" href="#q6">Q6</a>
+      <a class="chip" href="#q7">Q7</a>
+      <a class="chip" href="#q8">Q8</a>
+      <a class="chip" href="#q9">Q9</a>
+      <a class="chip" href="#q10">Q10</a>
+      <a class="chip" href="#q11">Q11</a>
+      <a class="chip" href="#q12">Q12</a>
+      <a class="chip" href="#q13">Q13</a>
+      <a class="chip" href="#q14">Q14</a>
+      <a class="chip" href="#q15">Q15</a>
+      <a class="chip" href="#q16">Q16</a>
+      <a class="chip" href="#q17">Q17</a>
+      <a class="chip" href="#q18">Q18</a>
+      <a class="chip" href="#q19">Q19</a>
+      <a class="chip" href="#q20">Q20</a>
+      <a class="chip" href="#q21">Q21</a>
+      <a class="chip" href="#q22">Q22</a>
+      <a class="chip" href="#q23">Q23</a>
+      <a class="chip" href="#q24">Q24</a>
+      <a class="chip" href="#q25">Q25</a>
+      <a class="chip" href="#q26">Q26</a>
+      <a class="chip" href="#q27">Q27</a>
+      <a class="chip" href="#q28">Q28</a>
+      <a class="chip" href="#q29">Q29</a>
+      <a class="chip" href="#q30">Q30</a>
+      <a class="chip" href="#q31">Q31</a>
+      <a class="chip" href="#q32">Q32</a>
+      <a class="chip" href="#q33">Q33</a>
+      <a class="chip" href="#q34">Q34</a>
+      <a class="chip" href="#q35">Q35</a>
+      <a class="chip" href="#q36">Q36</a>
+      <a class="chip" href="#q37">Q37</a>
+      <a class="chip" href="#q38">Q38</a>
+      <a class="chip" href="#q39">Q39</a>
+      <a class="chip" href="#q40">Q40</a>
+      <a class="chip" href="#q41">Q41</a>
+      <a class="chip" href="#q42">Q42</a>
+      <a class="chip" href="#q43">Q43</a>
+      <a class="chip" href="#q44">Q44</a>
+      <a class="chip" href="#q45">Q45</a>
+      <a class="chip" href="#q46">Q46</a>
+      <a class="chip" href="#q47">Q47</a>
+      <a class="chip" href="#q48">Q48</a>
+      <a class="chip" href="#q49">Q49</a>
+      <a class="chip" href="#q50">Q50</a>
+      <a class="chip" href="#q51">Q51</a>
+      <a class="chip" href="#q52">Q52</a>
+      <a class="chip" href="#q53">Q53</a>
+      <a class="chip" href="#q54">Q54</a>
+      <a class="chip" href="#q55">Q55</a>
+      <a class="chip" href="#q56">Q56</a>
+  </div>
+  <div class="q-card" id="q1">
+    <div class="q-head"><span class="q-num">Q1</span><div class="q-text">Java programming language kaunse develop kiya?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>James Gosling</li>
+        <li><span class="opt-mark">B.</span>Charles Semoni</li>
+        <li><span class="opt-mark">C.</span>Paul Allen</li>
+        <li><span class="opt-mark">D.</span>Jaap Hartsen</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Java Sun Microsystems mein James Gosling ke netraawan develop hua.</div></div>
+  </div>
+<div class="q-card" id="q2">
+    <div class="q-head"><span class="q-num">Q2</span><div class="q-text">JRE ka matlab?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Java Real Environment</li>
+        <li><span class="opt-mark">B.</span>Java Real Enrollment</li>
+        <li><span class="opt-mark">C.</span>Java Rare Environment</li>
+        <li><span class="opt-mark">D.</span>Java Runtime Environment</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — JRE = Java Runtime Environment — JVM aur class libraries provide karta hai.</div></div>
+  </div>
+<div class="q-card" id="q3">
+    <div class="q-head"><span class="q-num">Q3</span><div class="q-text">Java internet applications ke liye sabse important feature?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Faster execution</li>
+        <li><span class="opt-mark">B.</span>Object oriented and robust</li>
+        <li><span class="opt-mark">C.</span>Portable and Distributed</li>
+        <li><span class="opt-mark">D.</span>Simple and secure</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Java ka portability aur distributed nature internet ke liye sabse important hai.</div></div>
+  </div>
+<div class="q-card" id="q4">
+    <div class="q-head"><span class="q-num">Q4</span><div class="q-text">Java mein 016 octal hai — decimal value?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>14</li>
+        <li><span class="opt-mark">B.</span>016</li>
+        <li><span class="opt-mark">C.</span>Compilation Error</li>
+        <li><span class="opt-mark">D.</span>16</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — 0 se start hone par octal; octal 16 = 1×8 + 6 = 14.</div></div>
+  </div>
+<div class="q-card" id="q5">
+    <div class="q-head"><span class="q-num">Q5</span><div class="q-text">Method Overloading kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Ek hi naam ke methods alag packages mein</li>
+        <li><span class="opt-mark">B.</span>Ek hi naam aur same parameters</li>
+        <li><span class="opt-mark">C.</span>Ek hi naam lekin alag parameters</li>
+        <li><span class="opt-mark">D.</span>Ek hi naam alag classes mein</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Overloading compile-time polymorphism hai; same name, different parameters.</div></div>
+  </div>
+<div class="q-card" id="q6">
+    <div class="q-head"><span class="q-num">Q6</span><div class="q-text">JSP pages kya karti hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Runtime interpret kiye jaate hain</li>
+        <li><span class="opt-mark">B.</span>Servlets mein compile kiye jaate hain</li>
+        <li><span class="opt-mark">C.</span>Interactive web pages nahi banati</li>
+        <li><span class="opt-mark">D.</span>Java code use nahi kar sakti</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — JSP pages pehle Java servlets mein translate aur compile hoti hain.</div></div>
+  </div>
+<div class="q-card" id="q7">
+    <div class="q-head"><span class="q-num">Q7</span><div class="q-text">Ye code kya kar raha hai? public Example(int var){ this.var = var; }</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Class ka new instance banata hai</li>
+        <li><span class="opt-mark">B.</span>&#x27;this&#x27; use nahi ho sakta</li>
+        <li><span class="opt-mark">C.</span>Parameter var ko instance variable var se assign karta hai</li>
+        <li><span class="opt-mark">D.</span>Compilation Error</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Constructor mein this.var = var parameter ko instance variable se assign karta hai.</div></div>
+  </div>
+<div class="q-card" id="q8">
+    <div class="q-head"><span class="q-num">Q8</span><div class="q-text">OOP mein ek class doosri class ki properties acquire kare — ye kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Class</li>
+        <li><span class="opt-mark">B.</span>Encapsulation</li>
+        <li><span class="opt-mark">C.</span>Inheritance</li>
+        <li><span class="opt-mark">D.</span>Polymorphism</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Inheritance mein derived class base class ki properties acquire karti hai — code reusability.</div></div>
+  </div>
+<div class="q-card" id="q9">
+    <div class="q-head"><span class="q-num">Q9</span><div class="q-text">Logical view of data ko uske implementation se alag karne ki process?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Control Structure</li>
+        <li><span class="opt-mark">B.</span>Data Abstraction</li>
+        <li><span class="opt-mark">C.</span>Testing</li>
+        <li><span class="opt-mark">D.</span>Initialization</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Data abstraction logical view ko implementation details se alag karta hai.</div></div>
+  </div>
+<div class="q-card" id="q10">
+    <div class="q-head"><span class="q-num">Q10</span><div class="q-text">Properties aur behaviors ko ek entity ke liye combine karne ki action?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Encapsulation</li>
+        <li><span class="opt-mark">B.</span>Abstraction</li>
+        <li><span class="opt-mark">C.</span>Polymorphism</li>
+        <li><span class="opt-mark">D.</span>Delegation</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Encapsulation data aur functions ko ek single unit (class) mein bind/wrap karta hai.</div></div>
+  </div>
+<div class="q-card" id="q11">
+    <div class="q-head"><span class="q-num">Q11</span><div class="q-text">OOP mein objects ek doosre se kaise interact karte hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Ringing se</li>
+        <li><span class="opt-mark">B.</span>Text se</li>
+        <li><span class="opt-mark">C.</span>Sending Message se</li>
+        <li><span class="opt-mark">D.</span>Transmitting Signal se</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — OOP mein objects message sending se interact karte hain.</div></div>
+  </div>
+<div class="q-card" id="q12">
+    <div class="q-head"><span class="q-num">Q12</span><div class="q-text">Java mein Encapsulation kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Ek class doosri class ki properties inherit karna</li>
+        <li><span class="opt-mark">B.</span>Object ka many forms lena</li>
+        <li><span class="opt-mark">C.</span>Data (variables) aur code (methods) ko ek single unit mein integrate karna</li>
+        <li><span class="opt-mark">D.</span>Methods ko overload karna</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — Encapsulation data aur methods ko ek unit (class) mein combine karta hai aur internal details hidden rakhta hai.</div></div>
+  </div>
+<div class="q-card" id="q13">
+    <div class="q-head"><span class="q-num">Q13</span><div class="q-text">Kaunsa statement FALSE hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>final method ko overridden kiya ja sakta hai</li>
+        <li><span class="opt-mark">B.</span>&quot;static public void main(String...abcd){}&quot; valid hai</li>
+        <li><span class="opt-mark">C.</span>Abstract classes instantiate nahi kiye ja sakte</li>
+        <li><span class="opt-mark">D.</span>Interface mein default method allow hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — final method ko overridden nahi kiya ja sakta.</div></div>
+  </div>
+<div class="q-card" id="q14">
+    <div class="q-head"><span class="q-num">Q14</span><div class="q-text">Kaunsi mechanism superclass reference ko subclass object se refer karne degi?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Encapsulation</li>
+        <li><span class="opt-mark">B.</span>Dynamic Binding</li>
+        <li><span class="opt-mark">C.</span>Constructor Chaining</li>
+        <li><span class="opt-mark">D.</span>Static Initialization</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Dynamic binding runtime par overridden method choose karta hai.</div></div>
+  </div>
+<div class="q-card" id="q15">
+    <div class="q-head"><span class="q-num">Q15</span><div class="q-text">Kaunsa inheritance Java mein directly implement nahi kiya ja sakta?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Single Inheritance</li>
+        <li><span class="opt-mark">B.</span>Multiple Inheritance</li>
+        <li><span class="opt-mark">C.</span>Multi-Level Inheritance</li>
+        <li><span class="opt-mark">D.</span>Hierarchical Inheritance</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Java mein multiple inheritance (2+ classes se) directly support nahi hai — ambiguity ka khatra.</div></div>
+  </div>
+<div class="q-card" id="q16">
+    <div class="q-head"><span class="q-num">Q16</span><div class="q-text">Kaunsa statement incorrect hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>final method overridden nahi ho sakta</li>
+        <li><span class="opt-mark">B.</span>finalize() garbage collector se object hatane se pehle call hota hai</li>
+        <li><span class="opt-mark">C.</span>final class inherit nahi kiya ja sakta</li>
+        <li><span class="opt-mark">D.</span>final variable ki value final method mein modify ho sakti hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — final variable ki value kabhi modify nahi ho sakti.</div></div>
+  </div>
+<div class="q-card" id="q17">
+    <div class="q-head"><span class="q-num">Q17</span><div class="q-text">Java mein subclass apne superclass se nahi inherit kar sakti?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Fields</li>
+        <li><span class="opt-mark">B.</span>Nested Classes</li>
+        <li><span class="opt-mark">C.</span>Methods</li>
+        <li><span class="opt-mark">D.</span>Constructors</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Constructors inherited nahi hote.</div></div>
+  </div>
+<div class="q-card" id="q18">
+    <div class="q-head"><span class="q-num">Q18</span><div class="q-text">Java mein Polymorphism kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Ek single method ka different tasks perform karne ki ability</li>
+        <li><span class="opt-mark">B.</span>Alag methods ka alag tasks</li>
+        <li><span class="opt-mark">C.</span>Class ka doosri class ki properties inherit karna</li>
+        <li><span class="opt-mark">D.</span>Ek variable ka multiple values hold karna</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Polymorphism = &quot;Many Forms&quot; — objects/methods multiple forms le sakte hain. Compile-time (overloading) aur runtime (overriding) dono types hain.</div></div>
+  </div>
+<div class="q-card" id="q19">
+    <div class="q-head"><span class="q-num">Q19</span><div class="q-text">Java mein Method Hiding kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Private method ko overriding karna</li>
+        <li><span class="opt-mark">B.</span>Subclass mein static method define karna superclass static method ke same signature ke saath</li>
+        <li><span class="opt-mark">C.</span>Constructor ko overload karna</li>
+        <li><span class="opt-mark">D.</span>Local variable ko hide karna</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Method hiding subclass static method ko superclass static method se same signature par define karna hai — static methods class se related hain, overridden nahi hote.</div></div>
+  </div>
+<div class="q-card" id="q20">
+    <div class="q-head"><span class="q-num">Q20</span><div class="q-text">Java mein classes ke naming aur visibility control ka mechanism kaunsa hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Packages</li>
+        <li><span class="opt-mark">B.</span>Interfaces</li>
+        <li><span class="opt-mark">C.</span>Object</li>
+        <li><span class="opt-mark">D.</span>None</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Package classes ko namespace provide karta hai aur visibility/access control karta hai.</div></div>
+  </div>
+<div class="q-card" id="q21">
+    <div class="q-head"><span class="q-num">Q21</span><div class="q-text">Interfaces ke baare mein kaunsa statement sahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Interface directly instantiate kiya ja sakta hai</li>
+        <li><span class="opt-mark">B.</span>Ek class multiple interfaces implement kar sakti hai</li>
+        <li><span class="opt-mark">C.</span>Interface class ko extend kar sakti hai</li>
+        <li><span class="opt-mark">D.</span>Interfaces mein methods nahi ho sakte</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Ek class multiple interfaces implement kar sakti hai — Java ko multiple inheritance of type allow karta hai.</div></div>
+  </div>
+<div class="q-card" id="q22">
+    <div class="q-head"><span class="q-num">Q22</span><div class="q-text">Java mein public aur private members ke baare mein kauna sahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Private members kisi doosre class se access ho sakte hain</li>
+        <li><span class="opt-mark">B.</span>Private members subclasses se access ho sakte hain</li>
+        <li><span class="opt-mark">C.</span>Public members sirf same class mein access ho sakte hain</li>
+        <li><span class="opt-mark">D.</span>Public members kisi bhi doosre class se access ho sakte hain</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Public members kisi bhi class se access ho sakte hain; private sirf same class mein.</div></div>
+  </div>
+<div class="q-card" id="q23">
+    <div class="q-head"><span class="q-num">Q23</span><div class="q-text">finally block mein return ho to kya hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Return ignore ho jata hai</li>
+        <li><span class="opt-mark">B.</span>Pehle return hamesha win karta hai</li>
+        <li><span class="opt-mark">C.</span>finally ka return pending return ya exception ko override kar sakta hai</li>
+        <li><span class="opt-mark">D.</span>Compilation fail ho jata hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — finally block mein return statement pending return ya exception ko suppress kar sakta hai (output 20 dega, 10 nahi). isliye generally recommended nahi.</div></div>
+  </div>
+<div class="q-card" id="q24">
+    <div class="q-head"><span class="q-num">Q24</span><div class="q-text">Java exception ek condition hai jo kisi ____ se cause hoti hai.</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>program ka run-time error</li>
+        <li><span class="opt-mark">B.</span>Compile-time error</li>
+        <li><span class="opt-mark">C.</span>Syntax error</li>
+        <li><span class="opt-mark">D.</span>(b) aur (c) dono</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Exception program execution ke dauran (run-time) aane wali abnormal condition hai — 10/0, invalid array index, null access.</div></div>
+  </div>
+<div class="q-card" id="q25">
+    <div class="q-head"><span class="q-num">Q25</span><div class="q-text">Ye Java code kya output dega?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>A</li>
+        <li><span class="opt-mark">B.</span>B</li>
+        <li><span class="opt-mark">C.</span>C</li>
+        <li><span class="opt-mark">D.</span>BC</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — 10/0 ArithmeticException throw karta hai → catch block chalta hai (B print), phir finally (C print) — output BC.</div></div>
+  </div>
+<div class="q-card" id="q26">
+    <div class="q-head"><span class="q-num">Q26</span><div class="q-text">Kaunsa exception checked hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>NullPointerException</li>
+        <li><span class="opt-mark">B.</span>ArithmeticException</li>
+        <li><span class="opt-mark">C.</span>IOException</li>
+        <li><span class="opt-mark">D.</span>ArrayIndexOutOfBoundsException</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — IOException checked exception hai — compiler zaroori samajhta hai ki try-catch ya throws declare kiya jaaye. Runtime exceptions (NPE, AIOOBE) unchecked hain.</div></div>
+  </div>
+<div class="q-card" id="q27">
+    <div class="q-head"><span class="q-num">Q27</span><div class="q-text">Kaunsa collection natural ordering ya comparator ke according sorted order maintain karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>HashSet</li>
+        <li><span class="opt-mark">B.</span>TreeSet</li>
+        <li><span class="opt-mark">C.</span>LinkedHashSet</li>
+        <li><span class="opt-mark">D.</span>ArrayList</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — TreeSet sorted order maintain karta hai — natural ordering (Comparable) ya supplied Comparator se. HashSet kisi order guarantee nahi karta.</div></div>
+  </div>
+<div class="q-card" id="q28">
+    <div class="q-head"><span class="q-num">Q28</span><div class="q-text">Kaunsa collection insertion order maintain karta hai aur duplicate elements permit karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>HashSet</li>
+        <li><span class="opt-mark">B.</span>TreeSet</li>
+        <li><span class="opt-mark">C.</span>ArrayList</li>
+        <li><span class="opt-mark">D.</span>Hashtable</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — ArrayList insertion order maintain karta hai aur duplicate elements allow karta hai. Sets duplicate allow nahi karte.</div></div>
+  </div>
+<div class="q-card" id="q29">
+    <div class="q-head"><span class="q-num">Q29</span><div class="q-text">Java mein thread ko actually start karne wala method?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>run()</li>
+        <li><span class="opt-mark">B.</span>start()</li>
+        <li><span class="opt-mark">C.</span>execute()</li>
+        <li><span class="opt-mark">D.</span>begin()</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — start() method actually new thread start karta hai aur run() us new thread par invoke karta hai. run() direct call to new thread create nahi karta.</div></div>
+  </div>
+<div class="q-card" id="q30">
+    <div class="q-head"><span class="q-num">Q30</span><div class="q-text">Java mein thread banane ke liye kaunsa interface use hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Processor</li>
+        <li><span class="opt-mark">B.</span>Runnable</li>
+        <li><span class="opt-mark">C.</span>Executor</li>
+        <li><span class="opt-mark">D.</span>Threadable</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Runnable interface (java.lang) mein run() method define hota hai — class implement karke Thread object mein pass karke thread banate hain.</div></div>
+  </div>
+<div class="q-card" id="q31">
+    <div class="q-head"><span class="q-num">Q31</span><div class="q-text">run() ko direct Thread object par call karne par kya hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>New thread create hota hai</li>
+        <li><span class="opt-mark">B.</span>Method current thread mein execute hoti hai</li>
+        <li><span class="opt-mark">C.</span>Compilation error aata hai</li>
+        <li><span class="opt-mark">D.</span>JVM do threads create karta hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — run() direct call se new thread create nahi hota — ordinary method call ki tarah current thread mein execute hota hai. start() se hi new thread chalta hai.</div></div>
+  </div>
+<div class="q-card" id="q32">
+    <div class="q-head"><span class="q-num">Q32</span><div class="q-text">Kaunsa method thread ko directly stop executing nahi kar sakta?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>SetPriority()</li>
+        <li><span class="opt-mark">B.</span>wait()</li>
+        <li><span class="opt-mark">C.</span>InputStream.read()</li>
+        <li><span class="opt-mark">D.</span>notify()</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — wait() thread ko halt karta hai (monitor release karke wait). notify() waiting thread ko wake kar deta hai — calling thread stop nahi hota.</div></div>
+  </div>
+<div class="q-card" id="q33">
+    <div class="q-head"><span class="q-num">Q33</span><div class="q-text">sleep() ke baare mein kaunsa statement sahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Sab monitor locks release karta hai</li>
+        <li><span class="opt-mark">B.</span>Intrinsic monitor locks release nahi karta</li>
+        <li><span class="opt-mark">C.</span>Thread permanently terminate karta hai</li>
+        <li><span class="opt-mark">D.</span>Sirf main() se call ho sakta hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — sleep() thread ko ek specified time ke liye pause karta hai — lekin intrinsic monitor locks release nahi karta. locks tutne se concurrent access ke chance badhte hain.</div></div>
+  </div>
+<div class="q-card" id="q34">
+    <div class="q-head"><span class="q-num">Q34</span><div class="q-text">Servlet container servlet ko initialize kare ke liye kaunsa lifecycle method call karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>start()</li>
+        <li><span class="opt-mark">B.</span>init()</li>
+        <li><span class="opt-mark">C.</span>initialize()</li>
+        <li><span class="opt-mark">D.</span>create()</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Servlet lifecycle: init() (initialization — once), service() (request handling — each request), destroy() (resources release — servlet remove hone par).</div></div>
+  </div>
+<div class="q-card" id="q35">
+    <div class="q-head"><span class="q-num">Q35</span><div class="q-text">HttpServlet mein HTTP GET request handle kaunsa method karta hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>doGet()</li>
+        <li><span class="opt-mark">B.</span>getRequest()</li>
+        <li><span class="opt-mark">C.</span>serviceGet()</li>
+        <li><span class="opt-mark">D.</span>processGet()</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — HttpServlet HTTP methods dispatch karta hai: GET→doGet(), POST→doPost(), PUT→doPut(), DELETE→doDelete(), HEAD→doHead(), OPTIONS→doOptions(), TRACE→doTrace().</div></div>
+  </div>
+<div class="q-card" id="q36">
+    <div class="q-head"><span class="q-num">Q36</span><div class="q-text">JDBC mein parameterized SQL query execute kare ke liye kaunsa object use hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Statement</li>
+        <li><span class="opt-mark">B.</span>PreparedStatement</li>
+        <li><span class="opt-mark">C.</span>ResultSet</li>
+        <li><span class="opt-mark">D.</span>DriverManager</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — PreparedStatement parameterized query (? placeholders) ke liye use hota hai — values runtime par set hoti hain (setInt(), setString()). SQL injection bhi prevent karta hai. Statement simple SQL statements ke liye, CallableStatement stored procedures ke liye.</div></div>
+  </div>
+<div class="q-card" id="q37">
+    <div class="q-head"><span class="q-num">Q37</span><div class="q-text">JDBC mein SELECT query execute kare ke liye kaunsa method?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>executeUpdate()</li>
+        <li><span class="opt-mark">B.</span>executeInsert()</li>
+        <li><span class="opt-mark">C.</span>executeSelect()</li>
+        <li><span class="opt-mark">D.</span>executeQuery()</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — executeQuery() SELECT statement execute karta hai — ResultSet return karta hai. executeUpdate() INSERT/UPDATE/DELETE ke liye (int return karta hai).</div></div>
+  </div>
+<div class="q-card" id="q38">
+    <div class="q-head"><span class="q-num">Q38</span><div class="q-text">JDBC mein INSERT, UPDATE, DELETE execute kare ke liye kaunsa method?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>executeQuery()</li>
+        <li><span class="opt-mark">B.</span>executeUpdate()</li>
+        <li><span class="opt-mark">C.</span>executeRead()</li>
+        <li><span class="opt-mark">D.</span>executeSelect()</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — executeUpdate() INSERT, UPDATE, DELETE statements execute karta hai — int value return karta hai (affected rows count).</div></div>
+  </div>
+<div class="q-card" id="q39">
+    <div class="q-head"><span class="q-num">Q39</span><div class="q-text">Java default object serialization ke liye class kaunsa interface implement karna zaroori hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Serializable</li>
+        <li><span class="opt-mark">B.</span>ExternalizableOnly</li>
+        <li><span class="opt-mark">C.</span>Persistable</li>
+        <li><span class="opt-mark">D.</span>Cloneable</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Serializable (java.io) marker interface hai — no methods implement karna pare. ObjectOutputStream serialization karta hai, ObjectInputStream deserialization karta hai.</div></div>
+  </div>
+<div class="q-card" id="q40">
+    <div class="q-head"><span class="q-num">Q40</span><div class="q-text">default serialization mein transient instance field ka kya hota hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Hamesha serialize hota hai</li>
+        <li><span class="opt-mark">B.</span>Compilation failure kara deta hai</li>
+        <li><span class="opt-mark">C.</span>Static ban jata hai</li>
+        <li><span class="opt-mark">D.</span>Serialization mein ignore ho jata hai, deserialize par default value aata hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — transient keyword field ko default serialization se exclude karta hai — deserialize par field default value (null/0) lega. Field memory mein normal rehta hai.</div></div>
+  </div>
+<div class="q-card" id="q41">
+    <div class="q-head"><span class="q-num">Q41</span><div class="q-text">Serialized objects likhne aur read karne ke liye primarily kaune classes use hote hain?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>FileReader aur FileWriter</li>
+        <li><span class="opt-mark">B.</span>ObjectOutputStream aur ObjectInputStream</li>
+        <li><span class="opt-mark">C.</span>BufferedReader aur BufferedWriter</li>
+        <li><span class="opt-mark">D.</span>PrintWriter aur Scanner</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — ObjectOutputStream object ko byte stream mein convert karta hai (serialization), ObjectInputStream byte stream ko object mein convert karta hai (deserialization). FileReader/FileWriter character streams hain.</div></div>
+  </div>
+<div class="q-card" id="q42">
+    <div class="q-head"><span class="q-num">Q42</span><div class="q-text">Java mein byte ka range?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>−128 to 127</li>
+        <li><span class="opt-mark">B.</span>−27 to 27</li>
+        <li><span class="opt-mark">C.</span>−255 to 256</li>
+        <li><span class="opt-mark">D.</span>JVM implementation par depend</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — byte 8 bits signed integer hai — range −128 to 127. short=16 bits, int=32 bits, long=64 bits.</div></div>
+  </div>
+<div class="q-card" id="q43">
+    <div class="q-head"><span class="q-num">Q43</span><div class="q-text">Java mein float aur double ka size?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>32 aur 64 bits</li>
+        <li><span class="opt-mark">B.</span>32 aur 32</li>
+        <li><span class="opt-mark">C.</span>64 aur 64</li>
+        <li><span class="opt-mark">D.</span>64 aur 32</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — float = 32 bits (4 bytes), double = 64 bits (8 bytes). double double precision deta hai.</div></div>
+  </div>
+<div class="q-card" id="q44">
+    <div class="q-head"><span class="q-num">Q44</span><div class="q-text">Ye code kya output dega?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Error: variable i initialize nahi hua</li>
+        <li><span class="opt-mark">B.</span>null</li>
+        <li><span class="opt-mark">C.</span>1</li>
+        <li><span class="opt-mark">D.</span>0</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Java class members (fields) default values receive karte hain — int ka default value = 0. static variable i automatically initialize ho jata hai 0.</div></div>
+  </div>
+<div class="q-card" id="q45">
+    <div class="q-head"><span class="q-num">Q45</span><div class="q-text">Ye code kya karega? final int x; x = 20; System.out.println(x);</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Compilation error: final variable declaration par initialize karna parega</li>
+        <li><span class="opt-mark">B.</span>Compilation succeed karta hai</li>
+        <li><span class="opt-mark">C.</span>Runtime error</li>
+        <li><span class="opt-mark">D.</span>x automatic 0 ho jata hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — final variable value ek baar assign ho sakti hai — declaration par initialize karna zaroori nahi. Ye blank final variable hai — valid hai. (x=30 aur assign karne par compilation error.)</div></div>
+  </div>
+<div class="q-card" id="q46">
+    <div class="q-head"><span class="q-num">Q46</span><div class="q-text">Ye code kya output dega?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>120 200 14</li>
+        <li><span class="opt-mark">B.</span>120 200 016</li>
+        <li><span class="opt-mark">C.</span>Compilation Error</li>
+        <li><span class="opt-mark">D.</span>120 200 16</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — Java mein number 0 se start hota hai to octal hai — octal 16 = decimal 14. Output: 120 200 14.</div></div>
+  </div>
+<div class="q-card" id="q47">
+    <div class="q-head"><span class="q-num">Q47</span><div class="q-text">Java multidimensional arrays ke baare mein kaunsa statement sahi hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Hamesha rectangular hona parega</li>
+        <li><span class="opt-mark">B.</span>Arrays of arrays hai</li>
+        <li><span class="opt-mark">C.</span>Har row same length hona parega</li>
+        <li><span class="opt-mark">D.</span>Sirf primitive values contain kar sakta hai</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — Java multidimensional array = array of arrays — rows different lengths (jagged arrays) rakh sakte hain.</div></div>
+  </div>
+<div class="q-card" id="q48">
+    <div class="q-head"><span class="q-num">Q48</span><div class="q-text">Ye code kya karega?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Compilation Error</li>
+        <li><span class="opt-mark">B.</span>Runtime Error</li>
+        <li><span class="opt-mark">C.</span>3×4 rectangular array</li>
+        <li><span class="opt-mark">D.</span>Valid jagged array declaration</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Ye valid jagged array hai — rows different lengths (2, 4, 1). Java multidimensional arrays = array of arrays.</div></div>
+  </div>
+<div class="q-card" id="q49">
+    <div class="q-head"><span class="q-num">Q49</span><div class="q-text">Ye code kya output dega?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Hello</li>
+        <li><span class="opt-mark">B.</span>Hello World</li>
+        <li><span class="opt-mark">C.</span>ello</li>
+        <li><span class="opt-mark">D.</span>World</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — &quot;Hello&quot;+&quot;World&quot; = &quot;HelloWorld&quot; — substring(5,10) index 5 se 9 tak (10 excluded) — &quot;World&quot; extract kar deta hai.</div></div>
+  </div>
+<div class="q-card" id="q50">
+    <div class="q-head"><span class="q-num">Q50</span><div class="q-text">Ye code kya output dega?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>true</li>
+        <li><span class="opt-mark">B.</span>Compilation Error</li>
+        <li><span class="opt-mark">C.</span>Runtime Error</li>
+        <li><span class="opt-mark">D.</span>false</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — String literals String Constant Pool (SCP) mein store hote hain — do same literals same object point karte hain — reference comparison true hota hai. (new String() se do objects create hote hain — == false.)</div></div>
+  </div>
+<div class="q-card" id="q51">
+    <div class="q-head"><span class="q-num">Q51</span><div class="q-text">Ye code kya output dega?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>true</li>
+        <li><span class="opt-mark">B.</span>false</li>
+        <li><span class="opt-mark">C.</span>Compilation Time Error</li>
+        <li><span class="opt-mark">D.</span>Runtime Error</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — == reference comparison karta hai — new String() se do alag objects create hote hain — references different hain → false. Content comparison ke liye equals() use hota hai (true dega).</div></div>
+  </div>
+<div class="q-card" id="q52">
+    <div class="q-head"><span class="q-num">Q52</span><div class="q-text">Kaunsa statement output &quot;111&quot; dega?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>String str=&quot;P&quot;; System.out.print(str.length()+80);</li>
+        <li><span class="opt-mark">B.</span>String str=&quot;CS180&quot;; System.out.print(str.substring(2,4));</li>
+        <li><span class="opt-mark">C.</span>String str=&quot;P&quot;; System.out.print(str.length()+&quot;11&quot;);</li>
+        <li><span class="opt-mark">D.</span>String str=&quot;CS180&quot;; System.out.print(str.substring(3,5));</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>C</strong> — str.length() = 1. 1 + &quot;11&quot; → string concatenation (ek operand string hai) → &quot;111&quot;. (A: 1+80 = 81, B: &quot;18&quot;, D: &quot;80&quot;)</div></div>
+  </div>
+<div class="q-card" id="q53">
+    <div class="q-head"><span class="q-num">Q53</span><div class="q-text">Do strings ki contents compare karne ke liye kaunsa method?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>==</li>
+        <li><span class="opt-mark">B.</span>compare()</li>
+        <li><span class="opt-mark">C.</span>same()</li>
+        <li><span class="opt-mark">D.</span>equals()</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — equals() two String objects ki contents compare karta hai — same sequence of characters check karta hai. == reference compare karta hai.</div></div>
+  </div>
+<div class="q-card" id="q54">
+    <div class="q-head"><span class="q-num">Q54</span><div class="q-text">Traditional Java switch statement mein kaunsa type switch expression nahi ho sakta?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>int</li>
+        <li><span class="opt-mark">B.</span>char</li>
+        <li><span class="opt-mark">C.</span>String</li>
+        <li><span class="opt-mark">D.</span>double</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>D</strong> — Switch support karta hai: byte, short, char, int (aur wrapper types), String, enum. double supported nahi hai — compile-time error.</div></div>
+  </div>
+<div class="q-card" id="q55">
+    <div class="q-head"><span class="q-num">Q55</span><div class="q-text">Ye code kya output dega?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>B</li>
+        <li><span class="opt-mark">B.</span>BC</li>
+        <li><span class="opt-mark">C.</span>ABC</li>
+        <li><span class="opt-mark">D.</span>Compile Time Error</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>B</strong> — a=2 case 2 match karta hai → B print. Break nahi hai to fall-through continue karta hai → case 3 bhi chala → C. Output = BC.</div></div>
+  </div>
+<div class="q-card" id="q56">
+    <div class="q-head"><span class="q-num">Q56</span><div class="q-text">Java mein break statement ka use kya hai?</div></div>
+    <ul class="q-options">
+        <li><span class="opt-mark">A.</span>Loop ya switch se exit</li>
+        <li><span class="opt-mark">B.</span>Program exit aur execution stop</li>
+        <li><span class="opt-mark">C.</span>Current iteration skip karna</li>
+        <li><span class="opt-mark">D.</span>Sabhi upar vale</li>
+    </ul>
+      <div class="ans-box"><span class="ans-label">ANSWER</span><div class="ans-text"><strong>A</strong> — break nearest loop ya switch statement ko terminate karta hai — program loop ke baad wale statements continue karta hai. continue current iteration skip karta hai, return method se exit karta hai.</div></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="ft-links">
+    <a href="index.html">Home</a>
+    <a href="syllabus.html">Syllabus</a>
+    <a href="bank.html">Question Bank</a>
+    <a href="reports.html">PYQ Reports</a>
+    <a href="about.html">About</a>
+  </div>
+  <p>CITS — Computer Software Applications · 2027 Exam-Ready · Built for RPSC Programmer & Computer Instructor aspirants</p>
+</footer>
+
+<script>
+function toggleTheme(){
+  const html = document.documentElement;
+  const cur = html.getAttribute('data-theme');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-theme', next);
+  localStorage.setItem('theme', next);
+  document.querySelector('.theme-btn').textContent = next === 'dark' ? '☀️' : '🌙';
+}
+const saved = localStorage.getItem('theme');
+if (saved) { document.documentElement.setAttribute('data-theme', saved);
+  document.querySelector('.theme-btn').textContent = saved === 'dark' ? '☀️' : '🌙'; }
+</script>
+</body>
+</html>

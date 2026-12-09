@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PYQ Matching Reports — CITS CSA 2027</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo">🎓</span>CITS CSA 2027</a>
+    <button class="menu-toggle" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="syllabus.html">Syllabus</a></li>
+      <li><a href="bank.html">Question Bank</a></li>
+      <li><a class="active" href="reports.html">PYQ Reports</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><button class="theme-btn" onclick="toggleTheme()" title="Theme toggle">🌙</button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-header">
+  <h1>📄 Official PYQ Matching Reports</h1>
+  <p>Five solved exam papers matched question-by-question against the own question bank — topic-wise mapping, module statistics and conclusions.</p>
+</header>
+
+<section class="container">
+  <h2 class="section-title">Reports Index</h2>
+  <p class="section-sub">Each report compares the official solved paper with the CITS own question bank</p>
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon">📄</div>
+      <span class="tag tag-a">2023</span>
+      <h3>IA 2023 Matching Report</h3>
+      <p>In-service Assistantship exam — question-by-question mapping against own bank with module statistics and 5-paper comparison.</p>
+      <p class="card-link">View full report →</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📄</div>
+      <span class="tag tag-a">V125</span>
+      <h3>ICTSM V125 Matching Report</h3>
+      <p>Junior Instructor ICTS — solved paper matched per topic, module coverage table and gap analysis.</p>
+      <p class="card-link">View full report →</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📄</div>
+      <span class="tag tag-a">2022</span>
+      <h3>CI 2022 P-II Matching Report</h3>
+      <p>Computer Instructor Paper-II — breadth topics matched against own bank with topic-level conclusions.</p>
+      <p class="card-link">View full report →</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📄</div>
+      <span class="tag tag-a">Programmer + ACP</span>
+      <h3>RPSC Programmer + ACP Report</h3>
+      <p>Both Programmer and ACP papers — two-paper question-by-question comparison, module stats, graduation-level depth conclusion (M6 Java strongest).</p>
+      <p class="card-link">View full report →</p>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Key Conclusions</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Exam</th><th>Standard</th><th>Strongest Module</th><th>Takeaway</th></tr></thead>
+      <tbody>
+        <tr><td>IA 2023</td><td>Breadth + teaching</td><td>All modules covered</td><td>Own bank maps well on broad topics</td></tr>
+        <tr><td>ICTSM V125</td><td>Breadth</td><td>Covered across topics</td><td>Practical orientation important</td></tr>
+        <tr><td>CI 2022 P-II</td><td>Breadth</td><td>MS-Office + Fundamentals</td><td>Breadth topics high-weight</td></tr>
+        <tr><td>RPSC Programmer + ACP</td><td><strong>Graduation / GATE-level</strong></td><td><strong>M6 — Java</strong></td><td>Deep depth required — bank Part A built to GATE standard</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout" style="margin-top:1.5rem;">
+    <strong>📌 Note:</strong> Full reports are Markdown files delivered earlier — <code>ia_2023_matching_report.md</code>, <code>ji_ictsm_2024_matching_report.md</code>, <code>ci_2022_matching_report.md</code>, <code>rpsc_programmer_acp_matching_report.md</code> — included in the repository alongside this website.
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="ft-links">
+    <a href="index.html">Home</a>
+    <a href="syllabus.html">Syllabus</a>
+    <a href="bank.html">Question Bank</a>
+    <a href="reports.html">PYQ Reports</a>
+    <a href="about.html">About</a>
+  </div>
+  <p>CITS — Computer Software Applications · 2027 Exam-Ready · Built for RPSC Programmer & Computer Instructor aspirants</p>
+</footer>
+
+<script>
+function toggleTheme(){
+  const html = document.documentElement;
+  const cur = html.getAttribute('data-theme');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-theme', next);
+  localStorage.setItem('theme', next);
+  document.querySelector('.theme-btn').textContent = next === 'dark' ? '☀️' : '🌙';
+}
+const saved = localStorage.getItem('theme');
+if (saved) { document.documentElement.setAttribute('data-theme', saved);
+  document.querySelector('.theme-btn').textContent = saved === 'dark' ? '☀️' : '🌙'; }
+</script>
+</body>
+</html>

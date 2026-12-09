@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Question Bank — CITS CSA 2027 | 313+ Solved PYQs</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo">🎓</span>CITS CSA 2027</a>
+    <button class="menu-toggle" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="syllabus.html">Syllabus</a></li>
+      <li><a class="active" href="bank.html">Question Bank</a></li>
+      <li><a href="reports.html">PYQ Reports</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><button class="theme-btn" onclick="toggleTheme()" title="Theme toggle">🌙</button></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-header">
+  <h1>📘 Question Bank — 313+ Solved PYQs</h1>
+  <p>Every question carries the real answer plus a Hindi/Bilingual explanation. Pick a subject and start practising.</p>
+</header>
+
+<section class="container">
+  <h2 class="section-title">Part A — RPSC Programmer 2027 (GATE-level depth)</h2>
+  <p class="section-sub">Paper-I: DBMS + Computer Networks · Paper-II: SAD + Java/OOP</p>
+  <div class="grid">
+    <div class="card"><div class="card-icon">🗄️</div><span class="tag tag-a">Paper-I · 89 Q</span><h3>DBMS</h3><p>Keys, ER, Normalization, SQL, Transactions, Concurrency, Recovery, Indexing, NoSQL, Distributed DBs, Data Warehousing.</p><a class="card-link" href="qb-dbms.html">Open →</a></div>
+    <div class="card"><div class="card-icon">🌐</div><span class="tag tag-a">Paper-I · 76 Q</span><h3>Computer Networks</h3><p>Topologies, OSI, TCP/IP, Error Detection, IP Addressing, MAC, Routing, Security & Crypto.</p><a class="card-link" href="qb-networks.html">Open →</a></div>
+    <div class="card"><div class="card-icon">🛠️</div><span class="tag tag-a">Paper-II · 56 Q</span><h3>SAD & Software Engineering</h3><p>SDLC, Feasibility, Requirements, Design, Testing, CASE/UML, Project Management, Agile/DevOps.</p><a class="card-link" href="qb-sad.html">Open →</a></div>
+    <div class="card"><div class="card-icon">☕</div><span class="tag tag-a">Paper-II · 56 Q</span><h3>Java / Programming</h3><p>Data Types, Arrays, Strings, Control, OOP, Inheritance, Polymorphism, Exceptions, Threads, Collections, JDBC, Servlets.</p><a class="card-link" href="qb-java.html">Open →</a></div>
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Part B — Computer Instructor 2027 (breadth + teaching)</h2>
+  <p class="section-sub">Paper-II Computer Knowledge — all sections on one page</p>
+  <div class="grid">
+    <div class="card"><div class="card-icon">💻</div><span class="tag tag-b">6 Q</span><h3>Computer Fundamentals</h3><p>History, generations, architecture, devices, memory.</p><a class="card-link" href="qb-ci.html#fund">Open →</a></div>
+    <div class="card"><div class="card-icon">📊</div><span class="tag tag-b">10 Q</span><h3>MS-Office</h3><p>Word, Excel, PowerPoint, Access — shortcuts & functions.</p><a class="card-link" href="qb-ci.html#office">Open →</a></div>
+    <div class="card"><div class="card-icon">🖥️</div><span class="tag tag-b">7 Q</span><h3>Operating System</h3><p>Processes, kernel, virtual memory, bootstrap, TLB.</p><a class="card-link" href="qb-ci.html#os">Open →</a></div>
+    <div class="card"><div class="card-icon">🧩</div><span class="tag tag-b">9 Q</span><h3>DSA</h3><p>Data structures, Big-O, arrays, stacks, recursion.</p><a class="card-link" href="qb-ci.html#dsa">Open →</a></div>
+    <div class="card"><div class="card-icon">🐍</div><span class="tag tag-b">4 Q</span><h3>Python</h3><p>Features, syntax, variables, declarations.</p><a class="card-link" href="qb-ci.html#python">Open →</a></div>
+    <div class="card"><div class="card-icon">🔗</div><span class="tag tag-b">Links</span><h3>Other Subject Banks</h3><p>C/C++, Web, Cloud, AI/ML, Big Data, Compiler, COA, Digital Electronics solved links.</p><a class="card-link" href="qb-ci.html#links">Open →</a></div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="callout">
+    <strong>💡 Tip:</strong> Question numbers match the bank file <code>gap_coverage_question_bank.md</code>. Every section ends with 10–37 more solved sub-topic links for extra practice — the full 30k+ expansion plan is inside the bank.
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="ft-links">
+    <a href="index.html">Home</a>
+    <a href="syllabus.html">Syllabus</a>
+    <a href="bank.html">Question Bank</a>
+    <a href="reports.html">PYQ Reports</a>
+    <a href="about.html">About</a>
+  </div>
+  <p>CITS — Computer Software Applications · 2027 Exam-Ready · Built for RPSC Programmer & Computer Instructor aspirants</p>
+</footer>
+
+<script>
+function toggleTheme(){
+  const html = document.documentElement;
+  const cur = html.getAttribute('data-theme');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-theme', next);
+  localStorage.setItem('theme', next);
+  document.querySelector('.theme-btn').textContent = next === 'dark' ? '☀️' : '🌙';
+}
+const saved = localStorage.getItem('theme');
+if (saved) { document.documentElement.setAttribute('data-theme', saved);
+  document.querySelector('.theme-btn').textContent = saved === 'dark' ? '☀️' : '🌙'; }
+</script>
+</body>
+</html>
