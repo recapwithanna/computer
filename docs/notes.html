@@ -1,0 +1,1262 @@
+<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>notes — 7 modules का विस्तृत हिंदी · CITS Computer Software Applications</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --primary:#4f6ef7;--primary2:#7b5cf0;--accent:#9b4de8;
+  --ink:#23212f;--muted:#6b6b80;--bg:#f6f6fe;--card:#ffffff;
+  --green:#0e9f6e;--orange:#d97706;--red:#e11d48;--teal:#0891b2;--pink:#db2777;
+}
+body{font-family:'Noto Sans Devanagari','FreeSans',system-ui,sans-serif;color:var(--ink);
+  background:var(--bg);line-height:1.7;font-size:16px}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* Nav */
+nav{position:sticky;top:0;z-index:50;background:linear-gradient(90deg,#4f6ef7,#7b5cf0,#9b4de8);
+  box-shadow:0 4px 14px rgba(79,110,247,.3)}
+nav .wrap{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:10px 18px;flex-wrap:wrap}
+nav .brand{color:#fff;font-weight:800;font-size:17px;white-space:nowrap;margin-right:12px}
+nav a.link{color:#fff;padding:7px 13px;border-radius:999px;font-size:14.5px;font-weight:600;transition:.2s}
+nav a.link:hover{background:rgba(255,255,255,.22);text-decoration:none}
+nav a.link.active{background:rgba(255,255,255,.95);color:var(--primary)}
+
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#4f6ef7 0%,#7b5cf0 55%,#9b4de8 100%);color:#fff;
+  padding:64px 24px 72px;text-align:center;border-radius:0 0 26px 26px}
+.hero h1{font-size:34px;margin-bottom:14px;line-height:1.3}
+.hero p{font-size:18px;opacity:.95;max-width:760px;margin:0 auto 22px}
+.hero .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+.hero .badge{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);
+  padding:7px 16px;border-radius:999px;font-size:14px;font-weight:600}
+
+/* Sections & headings */
+.section{padding:42px 0}
+h2.page-title{font-size:27px;color:var(--primary);margin-bottom:6px}
+.page-sub{color:var(--muted);margin-bottom:26px;font-size:15.5px}
+h2{font-size:21px;color:#fff;background:linear-gradient(90deg,var(--primary),var(--primary2));
+  border-radius:10px;padding:11px 18px;margin:34px 0 14px;page-break-after:avoid}
+h3{font-size:18px;color:var(--primary2);margin:24px 0 8px;border-left:5px solid var(--primary2);padding-left:12px}
+h4{font-size:16px;color:var(--accent);margin:18px 0 6px}
+p{margin:10px 0}
+ul,ol{margin:10px 0 14px 24px}
+li{margin:5px 0}
+strong,b{color:var(--primary)}
+
+code{font-family:'DejaVu Sans Mono',monospace;font-size:14px;background:#eef0fe;color:#4338ca;
+  padding:2px 7px;border-radius:5px}
+pre{background:#1e1b33;color:#d7d4ff;border-radius:12px;padding:16px 20px;
+  font-family:'DejaVu Sans Mono',monospace;font-size:13.5px;line-height:1.6;
+  overflow-x:auto;border-left:5px solid var(--primary2);margin:14px 0}
+pre code{background:none;color:inherit;padding:0}
+
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14.5px;background:#fff;border-radius:10px;overflow:hidden}
+th{background:linear-gradient(180deg,#5b7cfa,#7b5cf0);color:#fff;padding:10px 13px;text-align:left}
+td{border:1px solid #e3e1f7;padding:9px 13px;vertical-align:top}
+tr:nth-child(even) td{background:#f7f6fe}
+
+.box{border-radius:12px;padding:14px 18px;margin:14px 0}
+.tip{background:#e7f7ee;border:1.5px solid #2fbf71}.tip .t{color:#16794a;font-weight:700}
+.key{background:#fff4e0;border:1.5px solid #f0a83c}.key .t{color:#b96a00;font-weight:700}
+.warn{background:#fdeaea;border:1.5px solid #e05a5a}.warn .t{color:#c0392b;font-weight:700}
+.note{background:#eef0fe;border:1.5px solid #6b7bf5}.note .t{color:#4f46e5;font-weight:700}
+hr{border:none;border-top:2px dashed #d9d7f5;margin:26px 0}
+
+/* Cards grid (home) */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;margin-top:28px}
+.card{background:var(--card);border-radius:16px;padding:24px;box-shadow:0 6px 18px rgba(79,110,247,.1);
+  border-top:5px solid var(--primary);transition:.2s}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(79,110,247,.2)}
+.card .ic{font-size:30px;margin-bottom:10px}
+.card h3{border:none;padding:0;margin:0 0 8px;color:var(--ink)}
+.card p{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+.card .go{display:inline-block;font-weight:700;color:var(--primary)}
+.c-blue{border-top-color:#2f6bff}.c-green{border-top-color:#0e9f6e}.c-purple{border-top-color:#7c3aed}
+.c-orange{border-top-color:#d97706}.c-red{border-top-color:#e11d48}.c-teal{border-top-color:#0891b2}.c-pink{border-top-color:#db2777}
+
+/* Module list (home) */
+.mod-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:24px}
+.mod{background:#fff;border-radius:14px;padding:18px 20px;border-left:6px solid var(--primary);box-shadow:0 4px 12px rgba(0,0,0,.05)}
+.mod .n{font-size:13px;font-weight:700;color:#fff;background:var(--primary);border-radius:6px;padding:2px 10px;display:inline-block;margin-bottom:8px}
+.mod h4{margin:0 0 4px;color:var(--ink);font-size:16px}
+.mod p{margin:0;color:var(--muted);font-size:14px}
+
+/* Footer */
+footer{background:#1e1b33;color:#c9c6e8;padding:34px 24px;margin-top:50px;text-align:center;font-size:14.5px}
+footer b{color:#fff}
+
+@media(max-width:640px){.hero h1{font-size:26px}.hero p{font-size:15px}nav .brand{display:none}}
+</style></head><body>
+<nav><div class="wrap"><span class="brand">🎓 CITS · Computer Software</span><a class="link " href="index.html">Home</a><a class="link " href="syllabus.html">syllabus</a><a class="link active" href="notes.html">notes</a><a class="link " href="questions.html">questions</a><a class="link " href="mock-tests.html">mock test</a><a class="link " href="teaching.html">teaching</a><a class="link " href="revision.html">revision</a><a class="link " href="glossary.html">glossary</a></div></nav>
+<div class="wrap">
+<div class="section">
+<h2 class="page-title">notes — 7 modules का विस्तृत हिंदी</h2>
+<p class="page-sub"> आधिकारिक पाठ्यपुस्तक का हिंदी व्याख्यान: concepts, उदाहरण, code, अनिवार्य बिंदु</p>
+<h1>MODUL 1 — Network Architecture (नेटवर्क आर्कीटेक्चर) — विस्तृत notes (हिंदी)</h1>
+<p>&gt; आधिकारिक पाठ्यपुस्तक (Trade Theory) के lessons 1-17 का हिंदी में विस्तार से व्याख्यान।</p>
+<p>&gt; सीखने के उद्देश्य: LAN setup और नेटवर्क उपकरणों का configuration, नेटवर्क एप्लिकेशनों का प्रबंधन, नेटवर्क सुरक्षा।</p>
+<hr>
+<h2>1.1 Layering (परत-करण) क्या है?</h2>
+<p><strong>Layering (परत-करण)</strong> का अर्थ है जटिल नेटवर्क संचार सिस्टम को <strong>कई परतों (layers)</strong> में व्यवस्थित करना, जहाँ हरपरत की अपनी एक विशिष्ट कार्य और जिम्मेदारी होती है। यह अवधारणा modular design और interoperability (विभिन्न डिवाइसआपस में संवाद क्षमता) के लिए आवश्यक है।</p>
+<p>सबसे प्रचलित परत-आधारित मॉडल <strong>OSI मॉडल (Open Systems Interconnection)</strong> है, जिसमें <strong>सातपरत</strong> हैं।</p>
+<h3>OSI सात-परत मॉडल (नीचे से ऊपर तक)</h3>
+<table><thead><tr><th>परत संख्या</th><th>परत का नाम (अंग्रेज़ी)</th><th>मुख्य कार्य</th></tr></thead><tbody><tr><td>7</td><td>Application Layer</td><td>अनुप्रयोग — उपयोगकर्ताओं के अनुप्रयोगों के लिए नेटवर्क सेवाओं का प्रबंध (HTTP, FTP, SMTP आदि)</td></tr><tr><td>6</td><td>Presentation Layer</td><td>डेटा format परिवर्तन, encoding, encryption/decryption</td></tr><tr><td>5</td><td>Session Layer</td><td>session का निर्माण, प्रबंधन और समाप्ति</td></tr><tr><td>4</td><td>Transport Layer</td><td>end-to-end कनेक्शन, विश्वसनीय डेटा ट्रांसफर (TCP), flow control</td></tr><tr><td>3</td><td>Network Layer</td><td>logical addressing, routing (IP protocol यह पर है)</td></tr><tr><td>2</td><td>Data Link Layer</td><td>physical addressing (MAC), frame ट्रांसफर और verification</td></tr><tr><td>1</td><td>Physical Layer</td><td>physical media (wire, signal, bit stream)</td></tr></tbody></table>
+<p><strong>याद रखने का सूत्र (नीचे से ऊपर):</strong> physical → data link → network → transport → session → presentation → application</p>
+<h3>TCP/IP मॉडल (4)</h3>
+<p>वास्तविक इंटरनेट मुख्य रूप से TCP/IP मॉडल का उपयोग करता है, जो चारों में है:</p>
+<li>1. <strong>Network Access Layer</strong> — OSI के physical और data link के समकक्ष</li>
+<li>2. <strong>Internet Layer</strong> — OSI के network के समकक्ष (IP protocol)</li>
+<li>3. <strong>Transport Layer</strong> — TCP, UDP</li>
+<li>4. <strong>Application Layer</strong> — HTTP, FTP आदि (OSI के session, presentation, applicationतीन परतों को एक साथ समेटता है)</li>
+<hr>
+<h2>1.2 Protocols (प्रोटोकॉल)</h2>
+<p><strong>Protocol (प्रोटोकॉल)</strong>एक समूह rules और conventions का संग्रह है, जो तय करता है कि डिवाइस या सिस्टमआपस में डेटा कैसे साझा और संचार करता है। प्रोटोकॉल एक मानक तरीका प्रदान करते हैं जिससे विभिन्न सिस्टमआपस में समझ और इंटरैक्शन कर सकें।</p>
+<p><strong>प्रोटोकॉल की विशेषताएँ:</strong></p>
+<li>प्रोटोकॉल नेटवर्क stack के एक विशिष्टपरत पर चलते हैं</li>
+<li>प्रत्येकपरत की कार्य-प्रणाली स्पष्ट रूप से निर्धारित होती है और ऊपर-नीचे कीों से स्वतंत्र रूप से काम कर सकती है</li>
+<h3>प्रचलित प्रोटोकॉलों की व्याख्या</h3>
+<h4>इंटरनेट प्रोटोकॉल</h4>
+<li><strong>HTTP (Hypertext Transfer Protocol)</strong>: वेब पेज और अन्य संसाधनों को World Wide Web पर ट्रांसफर करने के लिए उपयोग किया जाता है। यह <strong>encrypted नहीं</strong> है, plain text protocol है।</li>
+<li><strong>HTTPS (HTTP Secure)</strong>: HTTP का encrypted संस्करण, जो online banking, e-commerce जैसी गतिविधियों के लिए सुरक्षित संचार सुनिश्चित करता है।</li>
+<li><strong>TCP/IP (Transmission Control Protocol / Internet Protocol)</strong>: इंटरनेट और अधिकांश नेटवर्क का backbone। TCP <strong>विश्वसनीय, connection-oriented</strong> डेटा ट्रांसफर प्रदान करता है; IP <strong>routing और addressing</strong> के लिए जिम्मेदार है।</li>
+<h4>नेटवर्क प्रोटोकॉल</h4>
+<li><strong>Ethernet (एथेरनेट)</strong>: यह प्रोटोकॉल तय करता है कि डेटा physical नेटवर्क medium (जैसे wired connection) पर कैसे रखा जाए।</li>
+<li><strong>IPv4 and IPv6</strong>: Internet Protocol के दो संस्करण, जो नेटवर्क पर डेटा packets को route करने के लिए उपयोग होते हैं। IPv4 32-bit address (जैसे 192.168.1.1) का उपयोग करता है, IPv6 128-bit address का उपयोग करता है, जिसमें addresses की संख्या अधिक अधिक है।</li>
+<h4>अन्य प्रचलित प्रोटोकॉल</h4>
+<li><strong>FTP</strong>: फ़ाइल ट्रांसफर प्रोटोकॉल</li>
+<li><strong>SMTP</strong>: साधारण मेल ट्रांसफर प्रोटोकॉल (ईमेल भेजने के लिए)</li>
+<li><strong>POP3 / IMAP</strong>: ईमेल प्राप्त करने के प्रोटोकॉल</li>
+<li><strong>DNS</strong>: Domain Name System, domain name को IP address में परिवर्तित करता है</li>
+<li><strong>DHCP</strong>: Dynamic Host Configuration Protocol, स्वचालित रूप से IP addressव्यवस्थित करना करता है</li>
+<hr>
+<h2>1.3 नेटवर्क उपकरण (Network Devices)</h2>
+<table><thead><tr><th>उपकरण</th><th>हिंदी</th><th>कार्य</th></tr></thead><tbody><tr><td>Router (राउटर)</td><td>राउटर</td><td>विभिन्न नेटवर्कों को जोड़ता है, network पर data packets को forward करता है, IP address के आधार पर path चुनता है</td></tr><tr><td>Switch (स्विच)</td><td>स्विच</td><td>LAN के अंदर कई उपकरणों को जोड़ता है, MAC address के आधार पर डेटा forward करता है</td></tr><tr><td>Hub (हब)</td><td>हब</td><td>साधारण multi-port repeater, signal को सभी ports पर broadcast करता है (कम प्रभावी)</td></tr><tr><td>Bridge (ब्रिज)</td><td>ब्रिज</td><td>दो network segments को जोड़ता है, MAC address के आधार पर filter और forward करता है</td></tr><tr><td>Gateway (गेटल)</td><td>गेटवे</td><td>दो अलग-अलग protocol वाले नेटवर्कों को जोड़ता है, translator के रूप में कार्य करता है</td></tr><tr><td>Modem (मॉडम)</td><td>मॉडम</td><td>digital signals और analog signals कोआपस में रूपांतरित करता है, broadband access के लिए उपयोग</td></tr></tbody></table>
+<h3>Router vs Switch (अनिवार्य तुलना)</h3>
+<li><strong>Router</strong>: <strong>Network (परत 3)</strong> पर कार्य करता है, IP address का उपयोग करता है, विभिन्न नेटवर्कों को जोड़ सकता है, इंटरनेट से सीधे जुड़ सकता है।</li>
+<li><strong>Switch</strong>: <strong>Data Link (परत 2)</strong> पर कार्य करता है, LAN के अंदर उपकरणों को जोड़ता है, MAC address का उपयोग करता है, इंटरनेट से सीधे नहीं जुड़ सकता।</li>
+<hr>
+<h2>1.4 LAN का setup और configuration</h2>
+<p><strong>LAN (Local Area Network, लोकल एरिया नेटवर्क)</strong> एक छोटे क्षेत्र (office, home, lab) में कंप्यूटरों को जोड़ने वाला नेटवर्क है।</p>
+<h3>LAN निर्माण के चरण:</h3>
+<li>1. <strong>कार्य योजना (planning)</strong>: जुड़ने वाले उपकरणों की संख्या, वायरिंग की स्थानता तय करें</li>
+<li>2. <strong>उपकरण चयन</strong>: switch (या router), नेटवर्क वायर (Cat5/Cat6), network card</li>
+<li>3. <strong>physical connection</strong>: नेटवर्क वायर से प्रत्येक कंप्यूटर को switch से जोड़ें</li>
+<li>4. <strong>IP address configuration</strong>:</li>
+<li>मैन्युअल configuration: प्रत्येक कंप्यूटर के लिए static IP (जैसे 192.168.1.10, 192.168.1.11), subnet mask (255.255.255.0), default gateway, DNS setting</li>
+<li>स्वचालित configuration: DHCP server से स्वचालित allocation</li>
+<li>5. <strong>connection test</strong>: ping command का उपयोग करके उपकरणों के बीच connectivity test करें</li>
+<li>6. <strong>sharing setup</strong>: फ़ाइल sharing, printer sharing set up करें</li>
+<hr>
+<h2>1.5 नेटवर्क एप्लिकेशनों का प्रबंधन</h2>
+<li>नेटवर्क <strong>सेवाओं</strong> की installation और configuration: जैसे फ़ाइल sharing service, printing service, web service (Apache/IIS)</li>
+<li>नेटवर्क <strong>applications</strong>: नेटवर्क आधारित अनुप्रयोगों का deployment और प्रबंधन</li>
+<li><strong>users और permissions management</strong>: विभिन्न उपयोगकर्ताओं के लिए नेटवर्क संसाधनों के access rightsव्यवस्थित करना करें</li>
+<li><strong>network monitoring</strong>: नेटवर्क traffic, उपकरणों की स्थिति की निगरानी करें, समस्याओं का समय पर detection करें</li>
+<hr>
+<h2>1.6 नेटवर्क सुरक्षा (Network Security)</h2>
+<p><strong>नेटवर्क सुरक्षा</strong> का अर्थ है नेटवर्क और उसके डेटा को attack, damage या unauthorized access से बचाना।</p>
+<h3>प्रमुख सुरक्षा उपाय:</h3>
+<li>1. <strong>Firewall (फायरवॉल)</strong>: नेटवर्क के अंदर और बाहर आने-जाने वाले traffic की निगरानी और नियंत्रण करता है, rules के अनुसार data packets को allow या block करता है। hardware firewall और software firewall होते हैं।</li>
+<li>2. <strong>Data Protection (डेटा सुरक्षा)</strong>: डेटा का backup लें, sensitive डेटा को encrypt करें, डेटा हानि और disclosure से बचें।</li>
+<li>3. <strong>Malware Prevention</strong>: antivirus software, anti-malware software का उपयोग, virus, Trojan, ransomware से बचाव।</li>
+<li>4. <strong>Access Control</strong>: strong passwords, user authentication, permission management का उपयोग करें।</li>
+<li>5. <strong>Network Monitoring</strong>: abnormal गतिविधि और संभावित attack का detection करें।</li>
+<h3>प्रचलित नेटवर्क सुरक्षा threats:</h3>
+<li><strong>Virus / Worm</strong>: हानिकारक programmes जो damage पहुंचाते हैं या फैलते हैं</li>
+<li><strong>Trojan (ट्रोजन)</strong>: सामान्य programme के रूप में hide होकर रहने वाला malware</li>
+<li><strong>Phishing (फिशिंग)</strong>: विश्वसनीय संस्था के रूप मेंछलाव देकर करके उपयोगकर्ता की जानकारी निकालना</li>
+<li><strong>DDoS attack</strong>: बड़ी मात्रा में traffic के माध्यम से server को अक्षम करना</li>
+<li><strong>Man-in-the-Middle (MITM) attack</strong>: दो संवादक के बीच डेटा intercept करना</li>
+<hr>
+<h2>📌 इस module के अनिवार्य बिंदु (परीक्षा में बार-बार आते हैं)</h2>
+<li>1. OSI मॉडल में <strong>7</strong> हैं; TCP/IP मॉडल में <strong>4</strong> हैं।</li>
+<li>2. HTTP plain text है, HTTPS <strong>encrypted</strong> है।</li>
+<li>3. TCP <strong>विश्वसनीय</strong>, connection-oriented डेटा ट्रांसफर प्रदान करता है; IP <strong>routing</strong> के लिए जिम्मेदार है।</li>
+<li>4. IPv4 32-bit है, IPv6 128-bit है।</li>
+<li>5. Router <strong>network</strong> पर कार्य करता है, Switch <strong>data link</strong> पर कार्य करता है।</li>
+<li>6. Protocol डिवाइसों के बीच संचार की <strong>rules का समूह</strong> है।</li>
+<li>7. Firewall नेटवर्क traffic की <strong>मॉनिटरिंग और नियंत्रण</strong> करता है।</li>
+<hr>
+<h2>🎯 इस module का अभ्यास (03_question_practice/module1_questions.md में देखें)</h2>
+<p>पढ़ने के तुरंत बाद प्रश्न-समाधान करके स्मृति को मजबूत करें।</p>
+<hr>
+<h1>MODUL 2 — Database Concepts (डेटाबेस अवधारणाएँ) — विस्तृत notes (हिंदी)</h1>
+<p>&gt; आधिकारिक पाठ्यपुस्तक (Trade Theory) के lessons 18-36 का हिंदी में विस्तार से व्याख्यान।</p>
+<p>&gt; सीखने के उद्देश्य: डेटाबेस सिस्टम की मूल अवधारणाओं को समझना, MySQL से डेटाबेस फ़ाइलें बनाना और प्रबंधित करना, डेटा को संभालना, संग्रहीत करना और organised करना।</p>
+<hr>
+<h2>2.1 डेटाबेस क्या है? (What is a Database?)</h2>
+<p><strong>डेटाबेस (Database)</strong> एक <strong>आपस में जुड़े हुए डेटा का संग्रह</strong> है, जिससे डेटा की efficient operations (पुनर्प्राप्ति, इन्सर्ट, deletion) सम्भव होती हैं। यह जानकारी को व्यवस्थित रूप से व्यवस्थित करने का एक साधन है, जो अक्सर <strong>टेबल (tables), schemas, वी्यू (views) और रिपोर्ट (reports)</strong> के रूप में होता है।</p>
+<h3>डेटाबेस की मूल भाग:</h3>
+<li><strong>डेटा (Data)</strong>: मूल तथ्य और संख्याएँ</li>
+<li><strong>टेबल (Table)</strong>: पंक्तियों और कॉलमों से बना डेटा संग्रह</li>
+<li><strong>रिकार्ड (Record) / पंक्ति (Row)</strong>: टेबल की एक पंक्ति, जो एक entity को दर्शाती है</li>
+<li><strong>फ़ील्ड (Field) / कॉलम (Column)</strong>: टेबल की एक कॉलम, जो entity का एक गुण दर्शाती है</li>
+<p><strong>उदाहरण</strong>: विद्यार्थी टेबल</p>
+<table><thead><tr><th>Roll No (वारणांक)</th><th>Name (नाम)</th><th>Marks (मार्क्स)</th></tr></thead><tbody><tr><td>101</td><td>Ram</td><td>85</td></tr><tr><td>102</td><td>Sita</td><td>92</td></tr></tbody></table>
+<hr>
+<h2>2.2 DBMS (Data Base Management System)</h2>
+<p><strong>DBMS</strong> वह सॉफ्टवेयर है जिसका उपयोग <strong>डेटाबेस को बनाना, प्रबंधित करना, बनाए रखना और access करने</strong> के लिए किया जाता है। उदाहरण: MySQL, Oracle, MS SQL Server, PostgreSQL, SQLite।</p>
+<h3>DBMS की कार्य-प्रणाली:</h3>
+<li>1. <strong>डेटा परिभाषा (DDL)</strong>: डेटाबेस संरचना को परिभाषित करना (टेबल बनाना आदि)</li>
+<li>2. <strong>डेटा संचालन (DML)</strong>: डेटा में इन्सर्ट, सर्च, अपडेट, डिलीट करना</li>
+<li>3. <strong>डेटा नियंत्रण (DCL)</strong>: अधिकार प्रबंधन (अधिकार देना या वापस लेना)</li>
+<li>4. <strong>डेटा प्रबंधन</strong>: backup, recovery, transaction management</li>
+<li>5. <strong>डेटा सुरक्षा</strong>: user authentication, access control</li>
+<h3>DBMS के लाभ:</h3>
+<li>डेटा redundancy को कम करना (पुनर्सेवा से बचाव)</li>
+<li>डेटा consistency सुनिश्चित करना</li>
+<li>डेटा साझा करने की सुविधा</li>
+<li>डेटा सुरक्षा</li>
+<li>डेटा integrity</li>
+<li>कुशल querying</li>
+<hr>
+<h2>2.3 RDBMS (Relational DBMS)</h2>
+<p><strong>RDBMS</strong> सबसे लोकप्रिय डेटाबेस प्रकार है, जिसमें डेटा <strong>टेबल</strong> के रूप में संग्रहीत होता है और टेबल-तःेलब्लू के बीच <strong>relationships</strong> के माध्यम से जुड़े होते हैं।</p>
+<h3>रिलेशनल मॉडल की मूल अवधारणाएँ:</h3>
+<li><strong>टेबल (Table)</strong>: दो-आयामी संरचना, पंक्ति + कॉलम</li>
+<li><strong>primary key (मूल कुंजी)</strong>: टेबल के प्रत्येक रिकॉर्ड को समान रूप से पहचानने वाला फ़ील्ड, दोहर नहीं सकता और खाली नहीं रह सकता</li>
+<li><strong>foreign key (बाहरी कुंजी)</strong>: एक टेबल का ऐसा फ़ील्ड जो दूसरे टेबल के primary key को refere करता है, टेबलों के बीच संबंध बनाने के लिए</li>
+<li><strong>candidate key ( उम्मीदवार कुंजी)</strong>: रिकॉर्ड को समान रूप से पहचानने वाला न्यूनतम फ़ील्ड सेट</li>
+<li><strong>रिलेशन (Relationship)</strong>: टेबलों के बीच संबंध</li>
+<h3>टेबलों के बीच संबंध के प्रकार:</h3>
+<li>1. <strong>एक-से-एक (One-to-One)</strong>: A टेबल का एक रिकॉर्ड B टेबल के एक रिकॉर्ड के अनुरूप</li>
+<li>2. <strong>एक-से-कई (One-to-Many)</strong>: A टेबल का एक रिकॉर्ड B टेबल के कई रिकॉर्ड के अनुरूप</li>
+<li>3. <strong>कई-से-कई (Many-to-Many)</strong>: इस लिए middle table (संबंध टेबल) की आवश्यकता होती है</li>
+<hr>
+<h2>2.4 SQL (Structured Query Language)</h2>
+<p><strong>SQL</strong> डेटाबेस के साथ इंटरैक्शन करने की मानक भाषा है। SQL को कार्य के आधार पर beberapa वर्गों में बँटा गया है:</p>
+<h3>SQL statement वर्गीकरण:</h3>
+<table><thead><tr><th>वर्ग</th><th>पूरा नाम</th><th>कार्य</th><th>प्रचलित commands</th></tr></thead><tbody><tr><td><strong>DDL</strong></td><td>Data Definition Language</td><td>डेटाबेस संरचना को परिभाषित/संशोधित करना</td><td>CREATE, ALTER, DROP, TRUNCATE</td></tr><tr><td><strong>DML</strong></td><td>Data Manipulation Language</td><td>टेबल में डेटा को संचालित करना</td><td>INSERT, UPDATE, DELETE, SELECT</td></tr><tr><td><strong>DCL</strong></td><td>Data Control Language</td><td>अधिकार प्रबंधन</td><td>GRANT, REVOKE</td></tr><tr><td><strong>TCL</strong></td><td>Transaction Control Language</td><td>transaction प्रबंधन</td><td>COMMIT, ROLLBACK, SAVEPOINT</td></tr></tbody></table>
+<h3>प्रचलित SQL commands का विस्तार (अनिवार्य):</h3>
+<p><strong>1. CREATE TABLE (टेबल बनाना)</strong></p>
+<pre>
+CREATE TABLE Students (
+    RollNo INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Marks INT
+);
+</pre>
+<p><strong>2. INSERT (डेटा इन्सर्ट करना)</strong></p>
+<pre>
+INSERT INTO Students (RollNo, Name, Marks) VALUES (101, &#x27;Ram&#x27;, 85);
+</pre>
+<p><strong>3. SELECT (डेटाखोज करना)</strong></p>
+<pre>
+SELECT Name, Marks FROM Students WHERE Marks &gt; 80;
+SELECT * FROM Students;
+</pre>
+<p><strong>4. UPDATE (डेटा अपडेट करना)</strong></p>
+<pre>
+UPDATE Students SET Marks = 90 WHERE RollNo = 101;
+</pre>
+<p><strong>5. DELETE (डेटा हटाना)</strong></p>
+<pre>
+DELETE FROM Students WHERE RollNo = 101;
+</pre>
+<p><strong>6. ALTER TABLE (टेबल संरचना संशोधित करना)</strong></p>
+<pre>
+ALTER TABLE Students ADD Age INT;
+</pre>
+<p><strong>7. DROP TABLE (टेबल हटाना)</strong></p>
+<pre>
+DROP TABLE Students;
+</pre>
+<hr>
+<h2>2.5 MySQL practical (महत्वपूर्ण)</h2>
+<p><strong>MySQL</strong> सबसे लोकप्रिय open-source relational डेटाबेस है,जो इस module में अनिवार्य practical tool है।</p>
+<h3>उपयोग कीचरण:</h3>
+<li>1. <strong>installation</strong>: MySQL Server install करें, या XAMPP में समेट चुके MySQL का उपयोग करें</li>
+<li>2. <strong>service start</strong>: MySQL service started करें</li>
+<li>3. <strong>login</strong>: root user और password के माध्यम से login करें (command line या phpMyAdmin)</li>
+<li>4. <strong>डेटाबेस बनाना</strong>:</li>
+<pre>
+CREATE DATABASE mydb;
+USE mydb;
+</pre>
+<li>5. <strong>टेबल बनाना, डेटा इन्सर्ट करना, डेटा सर्च करना</strong> (ऊपरोक्त SQL उदाहरणों में देखें)</li>
+<h3>practical मुख्य बिंदु:</h3>
+<li>डेटाबेस बनाने के बाद <code>USE</code> से database select करें</li>
+<li>प्रत्येक statement का अंत semicolon <code>;</code> से करें</li>
+<li>string values को single quotes <code>&#x27; &#x27;</code> में लें</li>
+<li>SQL keyword case-insensitive हैं, परंतु स्पष्टता के लिए uppercase का उपयोग करें</li>
+<hr>
+<h2>2.6 डेटा का संचालन, संग्रहण और organisation</h2>
+<li><strong>डेटा संग्रहण</strong>: डेटा टेबल के रूप में disk पर संग्रहीत होता है, indexing द्वारा retrieval को तेज किया जाता है</li>
+<li><strong>डेटा organisation</strong>: primary key, foreign key, index द्वारा डेटा को व्यवस्थित किया जाता है, जिससे संरचना स्पष्ट होती है</li>
+<li><strong>डेटा access और विश्लेषण</strong>: query, view, report के माध्यम से डेटा को access और विश्लेषण किया जाता है, decision-making में सहायता मिलती है</li>
+<hr>
+<h2>📌 इस module के अनिवार्य बिंदु (परीक्षा में बार-बार आते हैं)</h2>
+<li>1. डेटाबेस एक <strong>आपस में जुड़े डेटा का संग्रह</strong> है, जिसे टेबल, वी्यू, रिपोर्ट के रूप में व्यवस्थित किया जाता है।</li>
+<li>2. <strong>DBMS</strong> डेटाबेस को प्रबंधित करने वाला सॉफ्टवेयर है; <strong>RDBMS</strong> ऐसा DBMS है जिसमें डेटा टेबल के रूप मेंसंग्रहण होता है और टेबलों के बीच संबंध होते हैं।</li>
+<li>3. SQL के चार वर्ग: <strong>DDL, DML, DCL, TCL</strong>।</li>
+<li>4. <strong>primary key</strong> रिकॉर्ड को समान रूप से पहचानता है, खाली नहीं रह सकता; <strong>foreign key</strong> दूसरे टेबल के primary key को refere करता है।</li>
+<li>5. टेबलों के बीच तीन संबंध: <strong>एक-से-एक, एक-से-कई, कई-से-कई</strong>।</li>
+<li>6. प्रचलित commands: CREATE, INSERT, SELECT, UPDATE, DELETE, ALTER, DROP।</li>
+<li>7. MySQL एक <strong>open-source</strong> relational डेटाबेस है।</li>
+<hr>
+<h2>🎯 इस module का अभ्यास (03_question_practice/module2_questions.md में देखें)</h2>
+<hr>
+<h1>MODUL 3 — Introduction to JavaScript (JavaScript का परिचय) — विस्तृत notes (हिंदी)</h1>
+<p>&gt; आधिकारिक पाठ्यपुस्तक (Trade Theory) के lessons 37-46 का हिंदी में विस्तार से व्याख्यान।</p>
+<p>&gt; सीखने के उद्देश्य: JS methods का उपयोग करके साफ़, maintainable code लिखना, JS से वेब पेज बनाना, interactive features बनाना।</p>
+<hr>
+<h2>3.1 JavaScript क्या है? (What is JavaScript?)</h2>
+<p><strong>JavaScript (JS)</strong> एक <strong>lightweight, cross-platform, single-threaded, interpreter-based programming language</strong> है, जिसे <strong>वेब पेज की scripting language</strong> कहा जाता है। यह मुख्य रूप से वेब विकास के लिए उपयोग की जाती है और कई non-browser environments में भी इसका उपयोग होता है।</p>
+<h3>JavaScript की प्रमुख विशेषताएँ:</h3>
+<li><strong>weakly/dynamically typed (नरम-प्रकार/सामयिक प्रकार)</strong>: variable का प्रकार execution time पर आअt चला है, पूर्व-परिभाषा की आवश्यकता नहीं</li>
+<li><strong>client-side और server-side विकास दोनों के लिए उपयुक्त</strong> (जैसे Node.js)</li>
+<li><strong>imperative और declarative</strong>, दोनों प्रकार की भाषा है</li>
+<li>built-in standard library objects: <strong>Array, Date, Math</strong> आदि</li>
+<li><strong>single-threaded</strong>: एक समय में केवल एक कार्य</li>
+<p>&gt; 💡 ध्यान दें: Java और JavaScript <strong> दो अलग-अलग भाषाएँ</strong> हैं, केवल नाम ना है।</p>
+<hr>
+<h2>3.2 HTML में JavaScript include करने के तीन तरीके</h2>
+<p><strong>तरीका 1: आंतरिक script (Internal Script)</strong></p>
+<p>HTML फ़ाइल में सीधे <code>&lt;script&gt;</code> tag के अंदर लिखना:</p>
+<pre>
+&lt;script&gt;
+  document.write(&quot;Hello JavaScript&quot;);
+&lt;/script&gt;
+</pre>
+<p><strong>तरीका 2: बाहरी script (External Script)</strong></p>
+<p>JS को अलग <code>.js</code> फ़ाइल में लिखकर <code>src</code> attribute से refer करना (recommended, reuse और maintainable):</p>
+<pre>
+&lt;script src=&quot;myscript.js&quot;&gt;&lt;/script&gt;
+</pre>
+<p><strong>तरीका 3: inline event script (अन्तःकार्य script)</strong></p>
+<p>HTML event attribute में सीधे लिखना:</p>
+<pre>
+&lt;button onclick=&quot;alert(&#x27;Hello&#x27;)&quot;&gt;Click Me&lt;/button&gt;
+</pre>
+<hr>
+<h2>3.3 variables और data types</h2>
+<h3>variable erklarने के तीन तरीके:</h3>
+<li><strong>var</strong>: पुराना तरीका, variable hoisting है, function-level scope है (new code में अनुशंसित नहीं)</li>
+<li><strong>let</strong>: block-level scope, पुनः value assign की जा सकती है (अनुशंसित)</li>
+<li><strong>const</strong>: block-level scope, <strong>constant (स्थिर)</strong>, declaration के बाद पुनः assign नहीं की जा सकती (स्थिर value के लिए अनुशंसित)</li>
+<pre>
+let name = &quot;Ram&quot;;      // variable, संशोधित हो सकता है
+const age = 20;        // constant, संशोधित नहीं हो सकता
+name = &quot;Sita&quot;;         // वैध
+age = 25;              // error! const में पुनः assign नहीं
+</pre>
+<h3>मूल data types:</h3>
+<li><strong>Number (संख्या)</strong>: integers और floating-point, जैसे <code>10</code>, <code>3.14</code></li>
+<li><strong>String (शब्दकोश)</strong>: quotes के अंदर text, जैसे <code>&quot;Hello&quot;</code></li>
+<li><strong>Boolean (boolean)</strong>: <code>true</code> या <code>false</code></li>
+<li><strong>Null (शून्य)</strong>: &quot;no value&quot; दर्शाता है</li>
+<li><strong>Undefined (अपरिभाषित)</strong>: variable declared लेकिन value नहीं</li>
+<li><strong>Object (object)</strong>: जटिल data संरचना</li>
+<hr>
+<h2>3.4 operators और expressions</h2>
+<table><thead><tr><th>प्रकार</th><th>operators</th><th>विवरण</th></tr></thead><tbody><tr><td>गणितीय (arithmetic)</td><td><code>+</code> <code>-</code> <code>*</code> <code>/</code> <code>%</code></td><td>addition, subtraction, multiplication, division, modulus</td></tr><tr><td>तुलना (comparison)</td><td><code>&gt;</code> <code>&lt;</code> <code>&gt;=</code> <code>&lt;=</code> <code>==</code> <code>!=</code> <code>===</code> <code>!==</code></td><td>तुलना; <code>===</code> strict equality (value और प्रकार दोनों समान)</td></tr><tr><td>तार्किक (logical)</td><td><code>&amp;&amp;</code> (और) `\</td><td>\</td><td><code> (या) </code>!` (नहीं)</td><td>logical judgments</td></tr><tr><td>assignment</td><td><code>=</code> <code>+=</code> <code>-=</code> <code>*=</code> <code>/=</code></td><td>assignment</td></tr></tbody></table>
+<pre>
+let x = 10;
+x += 5;   // x = x + 5 के समान, परिणाम 15
+</pre>
+<hr>
+<h2>3.5 conditional statements</h2>
+<h3>if / else if / else</h3>
+<pre>
+let marks = 85;
+if (marks &gt;= 90) {
+  console.log(&quot;उत्कृष्ट&quot;);
+} else if (marks &gt;= 80) {
+  console.log(&quot;उत्तम&quot;);
+} else {
+  console.log(&quot;प्रयास करें&quot;);
+}
+</pre>
+<h3>switch</h3>
+<pre>
+let day = 3;
+switch (day) {
+  case 1: console.log(&quot;सोमवार&quot;); break;
+  case 2: console.log(&quot;मंगलवार&quot;); break;
+  default: console.log(&quot;अन्य&quot;);
+}
+</pre>
+<p>&gt; ध्यान: प्रत्येक case के बाद <code>break</code> जोड़ें, अन्यwise यह अगले case में प्रवेश कर जाएगा (fall-through)।</p>
+<hr>
+<h2>3.6 loop statements</h2>
+<p><strong>for loop:</strong></p>
+<pre>
+for (let i = 1; i &lt;= 5; i++) {
+  console.log(i);
+}
+</pre>
+<p><strong>while loop:</strong></p>
+<pre>
+let i = 1;
+while (i &lt;= 5) {
+  console.log(i);
+  i++;
+}
+</pre>
+<p><strong>do-while loop</strong> (कम से कम एक बार execute होता है):</p>
+<pre>
+let i = 6;
+do {
+  console.log(i);
+} while (i &lt;= 5);
+</pre>
+<p><strong>break और continue:</strong></p>
+<li><code>break</code>: लूप से तुरंत <strong>बाहर निकलना</strong></li>
+<li><code>continue</code>: इस बार को <strong>छोड़कर</strong> अगली बार continued</li>
+<hr>
+<h2>3.7 functions (फंक्शन)</h2>
+<p><strong>function</strong> विशेष कार्य करने वाला code block है, जिसे बार-बार call किया जा सकता है।</p>
+<pre>
+// parameter और return value के साथ
+function add(a, b) {
+  return a + b;
+}
+let result = add(5, 3);   // 8
+
+// arrow function (संक्षिप्त ढंग)
+const square = (x) =&gt; x * x;
+console.log(square(4));   // 16
+</pre>
+<p><strong>function के अवयव</strong>: function का नाम, parameter (input), return value (output), function body</p>
+<hr>
+<h2>3.8 arrays और objects</h2>
+<h3>array (अराय)</h3>
+<pre>
+let colors = [&quot;लाल&quot;, &quot;हरा&quot;, &quot;नीला&quot;];
+colors.length;      // array length 3
+colors[0];          // पहला तत्व &quot;लाल&quot;
+colors.push(&quot;पीला&quot;);  // अंत में जोड़ना
+colors.pop();       // अंत से हटाना
+</pre>
+<h3>object (ऑब्जेक्ट)</h3>
+<pre>
+let student = {
+  name: &quot;Ram&quot;,
+  age: 20,
+  marks: 85
+};
+console.log(student.name);      // &quot;Ram&quot;
+console.log(student[&quot;marks&quot;]);  // 85
+</pre>
+<h3>built-in objects:</h3>
+<li><strong>Array</strong>: array operations</li>
+<li><strong>Date</strong>: date and time</li>
+<li><strong>Math</strong>: math functions and constants (जैसे Math.random(), Math.max(), Math.PI)</li>
+<hr>
+<h2>3.9 DOM operations और events (interactive features का मूल)</h2>
+<p><strong>DOM (Document Object Model)</strong> HTML का programming interface है, JS DOM के माध्यम से वेब पेज के elements कोसंचालन करती है।</p>
+<pre>
+// elements प्राप्त करना
+let btn = document.getElementById(&quot;mybtn&quot;);
+let para = document.getElementById(&quot;msg&quot;);
+
+// content संशोधित करना (interactivity)
+btn.onclick = function () {
+  para.innerHTML = &quot;आपने बटन पर क्लिक किया!&quot;;
+};
+</pre>
+<h3>प्रचलित events:</h3>
+<li><strong>onclick</strong>: mouse click पर trigger</li>
+<li><strong>onload</strong>: page loaded होने पर trigger</li>
+<li><strong>onchange</strong>: content changed होने पर trigger</li>
+<li><strong>onmouseover / onmouseout</strong>: mouse पर आने/जाने पर trigger</li>
+<p><strong>इस प्रकार JS page पर interactivity लाती है</strong>: उपयोगकर्ता बटन पर क्लिक करता है तो page तुरंत respond करता है, पूरी page re-load की आवश्यकता नहीं होती।</p>
+<hr>
+<h2>📌 इस module के अनिवार्य बिंदु</h2>
+<li>1. JS एक <strong>lightweight, weakly-typed, single-threaded</strong> वेब scripting language है।</li>
+<li>2. JS include के <strong>तीन तरीके</strong>: आंतरिक script, बाहरी script, inline event।</li>
+<li>3. <strong>let</strong> पुनः assign हो सकता है, <strong>const</strong> स्थिर है; <strong>var</strong> अनुशंसित नहीं।</li>
+<li>4. <code>===</code> <strong>strict equality</strong> (value और प्रकार दोनों); <code>==</code> केवल value।</li>
+<li>5. switch में <strong>break</strong> जोड़ें।</li>
+<li>6. <code>break</code> लूप से बाहर, <code>continue</code> इस बार को छोड़ता है।</li>
+<li>7. function में parameter और return value होते हैं; arrow function <code>(x) =&gt; x*x</code>।</li>
+<li>8. DOM operations से JS <strong>page interactivity</strong> लाती है; प्रचलित events: onclick, onload।</li>
+<hr>
+<h2>🎯 इस module का अभ्यास (03_question_practice/module3_questions.md में देखें)</h2>
+<hr>
+<h1>MODUL 4 — PHP (Hyper Text Pre Processor) — विस्तृत notes (हिंदी)</h1>
+<p>&gt; आधिकारिक पाठ्यपुस्तक (Trade Theory) के lessons 47-62 का हिंदी में विस्तार से व्याख्यान।</p>
+<p>&gt; सीखने के उद्देश्य: server पर फ़ाइलें बनाना/खोलना/पढ़ना/लिखना/हटाना/बंद करना, server-side scripting विकसित करना, interactive website और web applications बनाना।</p>
+<hr>
+<h2>4.1 PHP क्या है? (What is PHP?)</h2>
+<p><strong>PHP (Hyper Text Pre Processor)</strong> एक व्यापक रूप से उपयोग होने वाली <strong>open-source server-side scripting language</strong> है। यह मूल रूप से वेब विकास के लिए बनाई गई थी, अब यह एक general-purpose programming language भी बन गई है।</p>
+<li><strong>सं संस्थापक</strong>: Rasmus Lerdorf, <strong>1994</strong></li>
+<li><strong>विशेषताएँ</strong>: open-source, free, cross-platform, सरल,कई डेटाबेस का समर्थन</li>
+<li><strong>उपयोग</strong>: server-side scripting, interactive website, web applications का विकास</li>
+<h3>server-side vs client-side script:</h3>
+<li><strong>server-side script (PHPआदि)</strong>: code <strong>server</strong> पर चलता है, HTML generate करके browser को भेजता है। उपयोगकर्ता PHP code नहीं देखता।</li>
+<li><strong>client-side script (JavaScriptआदि)</strong>: code <strong>उपयोगकर्ता के browser</strong> में चलता है।</li>
+<hr>
+<h2>4.2 PHP environment setup</h2>
+<p>PHP को web server और डेटाबेस के साथ काम करना होता है, प्रचलित integrated environment:</p>
+<li><strong>XAMPP</strong> (Windows/Linux/Mac)</li>
+<li><strong>WAMP</strong> (Windows)</li>
+<li><strong>LAMP</strong> (Linux)</li>
+<p>XAMPP में शामिल है: Apache (web server), MySQL (डेटाबेस), PHP, phpMyAdmin।</p>
+<h3>PHP चलाने की प्रक्रिया:</h3>
+<li>1. XAMPP install करें, Apache और MySQL services start करें</li>
+<li>2. PHP फ़ाइलें <code>htdocs</code> डायरेक्टरी में रखें</li>
+<li>3. browser में <code>http://localhost/फ़ाइलनाम.php</code>access करें, परिणाम देख सकते हैं</li>
+<hr>
+<h2>4.3 PHP syntax basics</h2>
+<h3>PHP code को include करने का तरीका</h3>
+<p>PHP code <code>&lt;?php ... ?&gt;</code> tags के बीच लिखा जाता है:</p>
+<pre>
+&lt;?php
+  echo &quot;Hello PHP&quot;;   // echo output देने के लिए
+?&gt;
+</pre>
+<h3>variables</h3>
+<li>PHP variables <strong><code>$</code></strong> से शुरू होते हैं, case-sensitive</li>
+<li>पूर्व-परिभाषा की आवश्यकता नहीं, आस्ते प्रकार निर्धारित होता है</li>
+<pre>
+&lt;?php
+$name = &quot;Ram&quot;;
+$age = 20;
+echo $name . &quot; की उम्र &quot; . $age;   // . string concatenation operator
+?&gt;
+</pre>
+<h3>data types</h3>
+<li><strong>String</strong>: <code>&quot;Hello&quot;</code></li>
+<li><strong>Integer</strong>: <code>10</code></li>
+<li><strong>Float</strong>: <code>3.14</code></li>
+<li><strong>Boolean</strong>: <code>true</code> / <code>false</code></li>
+<li><strong>Array</strong>: array</li>
+<li><strong>NULL</strong>: शून्य</li>
+<h3>operators</h3>
+<pre>
+$x = 10; $y = 3;
+echo $x + $y;   // 13
+echo $x % $y;   // 1 (modulus)
+echo $x &gt; $y;   // true
+</pre>
+<hr>
+<h2>4.4 conditions और loops</h2>
+<h3>conditional statements</h3>
+<pre>
+&lt;?php
+$marks = 85;
+if ($marks &gt;= 90) {
+    echo &quot;उत्कृष्ट&quot;;
+} else if ($marks &gt;= 80) {
+    echo &quot;उत्तम&quot;;
+} else {
+    echo &quot;प्रयास करें&quot;;
+}
+?&gt;
+</pre>
+<h3>switch</h3>
+<pre>
+switch ($day) {
+    case 1: echo &quot;सोमवार&quot;; break;
+    default: echo &quot;अन्य&quot;;
+}
+</pre>
+<h3>loops</h3>
+<pre>
+// for
+for ($i = 1; $i &lt;= 5; $i++) {
+    echo $i . &quot; &quot;;
+}
+
+// while
+$i = 1;
+while ($i &lt;= 5) {
+    echo $i . &quot; &quot;;
+    $i++;
+}
+
+// foreach (array traversal, प्रचलित)
+$colors = array(&quot;लाल&quot;, &quot;हरा&quot;, &quot;नीला&quot;);
+foreach ($colors as $color) {
+    echo $color . &quot; &quot;;
+}
+</pre>
+<hr>
+<h2>4.5 functions</h2>
+<p>PHP में बहुत सारे built-in functions हैं, custom functions भी बना सकते हैं:</p>
+<pre>
+&lt;?php
+function add($a, $b) {
+    return $a + $b;
+}
+echo add(5, 3);   // 8
+
+// built-in functions के उदाहरण
+echo strtoupper(&quot;hello&quot;);   // HELLO (uppercase)
+echo strlen(&quot;hello&quot;);       // 5 (string length)
+?&gt;
+</pre>
+<hr>
+<h2>4.6 arrays</h2>
+<h3>indexed array (संख्या index)</h3>
+<pre>
+$arr = array(&quot;सेब&quot;, &quot; केले&quot;, &quot;अनानास&quot;);
+echo $arr[0];   // सेब
+</pre>
+<h3>associative array (key-value)</h3>
+<pre>
+$student = array(
+    &quot;name&quot; =&gt; &quot;Ram&quot;,
+    &quot;age&quot; =&gt; 20
+);
+echo $student[&quot;name&quot;];   // Ram
+</pre>
+<hr>
+<h2>4.7 form processing (GET और POST)</h2>
+<p>PHP का व्यापक रूप से HTML formसबमिट data को processing करने के लिए उपयोग किया जाता है।</p>
+<h3>GET method</h3>
+<li>data URL के पीछे attach होता है, length limitation है, <strong>unsafe</strong>,थोड़ा non-sensitive data के लिए उपयुक्त</li>
+<li><code>$_GET</code> से प्राप्त करता है</li>
+<pre>
+&lt;?php
+echo $_GET[&quot;username&quot;];
+?&gt;
+</pre>
+<h3>POST method</h3>
+<li>data request body में होता है, <strong>safer</strong>, length limitation नहीं, sensitive data (passwordआदि) के लिए उपयुक्त</li>
+<li><code>$_POST</code> से प्राप्त करता है</li>
+<h3>GET vs POST (अनिवार्य तुलना)</h3>
+<table><thead><tr><th>तुलना</th><th>GET</th><th>POST</th></tr></thead><tbody><tr><td>data स्थान</td><td>URL के पीछे</td><td>request body</td></tr><tr><td>length</td><td>limitation है</td><td>limitation नहीं</td></tr><tr><td>सुरक्षा</td><td>कम (दृश्यमान)</td><td>अधिक</td></tr><tr><td>caching</td><td>cache होता है</td><td>cache नहीं होता</td></tr><tr><td>उपयोग</td><td>data प्राप्त करना</td><td>sensitive dataसबमिट</td></tr></tbody></table>
+<hr>
+<h2>4.8 file operations (महत्वपूर्ण — objective में स्पष्ट रूप सेअपेक्षा है)</h2>
+<p>PHP server पर फ़ाइलों पर <strong>create, open, read, write, delete, close</strong> operations कर सकता है।</p>
+<pre>
+&lt;?php
+// फ़ाइल लिखना (create/write)
+$file = fopen(&quot;data.txt&quot;, &quot;w&quot;);   // w = write, नहीं है तो create
+fwrite($file, &quot;यह लिखा गया content है&quot;);
+fclose($file);                     // फ़ाइल बंद
+
+// फ़ाइल पढ़ना
+$file = fopen(&quot;data.txt&quot;, &quot;r&quot;);   // r = read only
+$content = fread($file, filesize(&quot;data.txt&quot;));
+echo $content;
+fclose($file);
+
+// फ़ाइल हटाना
+unlink(&quot;data.txt&quot;);
+?&gt;
+</pre>
+<h3>file modes:</h3>
+<li><code>r</code>: read only</li>
+<li><code>w</code>: write (overwrite/create)</li>
+<li><code>a</code>: append</li>
+<li><code>r+</code> / <code>w+</code> / <code>a+</code>: read-write combinations</li>
+<hr>
+<h2>4.9 database connection (MySQL)</h2>
+<p>PHP <strong>mysqli</strong> extension द्वारा MySQL डेटाबेस से connect करता है:</p>
+<pre>
+&lt;?php
+$conn = mysqli_connect(&quot;localhost&quot;, &quot;root&quot;, &quot;&quot;, &quot;mydb&quot;);
+if ($conn) {
+    echo &quot;डेटाबेस कनेक्शन सफल&quot;;
+} else {
+    echo &quot;कनेक्शन असफल&quot;;
+}
+
+// data search
+$result = mysqli_query($conn, &quot;SELECT * FROM Students&quot;);
+while ($row = mysqli_fetch_assoc($result)) {
+    echo $row[&quot;Name&quot;] . &quot; &quot;;
+}
+
+mysqli_close($conn);
+?&gt;
+</pre>
+<hr>
+<h2>4.10 Cookie और Session</h2>
+<h3>Cookie</h3>
+<li><strong>client (browser)</strong> पर storage small data, उपयोगकर्ता की जानकारी याद रखने के लिए</li>
+<li>setting: <code>setcookie(&quot;username&quot;, &quot;Ram&quot;, time() + 3600);</code></li>
+<li>reading: <code>$_COOKIE[&quot;username&quot;]</code></li>
+<h3>Session</h3>
+<li><strong>server-side</strong> user session data, अधिक सुरक्षित</li>
+<li>session start: <code>session_start();</code></li>
+<li>storage: <code>$_SESSION[&quot;username&quot;] = &quot;Ram&quot;;</code></li>
+<h3>Cookie vs Session (अनिवार्य तुलना)</h3>
+<table><thead><tr><th>तुलना</th><th>Cookie</th><th>Session</th></tr></thead><tbody><tr><td>स्थान</td><td>client browser</td><td>server</td></tr><tr><td>सुरक्षा</td><td>कम</td><td>अधिक</td></tr><tr><td>kapasidad</td><td>छोटा (लगभग 4KB)</td><td>बड़ा</td></tr><tr><td>lifecycle</td><td>expiry set की जा सकती है</td><td>session के अंत पर समाप्त</td></tr></tbody></table>
+<hr>
+<h2>📌 इस module के अनिवार्य बिंदु</h2>
+<li>1. PHP एक <strong>open-source server-side scripting language</strong> है, Rasmus Lerdorf द्वारा 1994 में बनाई गई।</li>
+<li>2. PHP code <code>&lt;?php ... ?&gt;</code> tags के बीच लिखा जाता है; variables <strong><code>$</code></strong> से शुरू होते हैं।</li>
+<li>3. <strong>echo</strong> output देता है; <strong>.</strong> string concatenation operator है।</li>
+<li>4. <strong>GET</strong> data URL पर, असुरक्षित; <strong>POST</strong> request body में, सुरक्षित। <code>$_GET</code> और <code>$_POST</code> से प्राप्त।</li>
+<li>5. फ़ाइल operations: <strong>fopen, fwrite, fread, fclose, unlink</strong>।</li>
+<li>6. MySQL connection: <strong>mysqli_connect</strong>।</li>
+<li>7. <strong>Cookie client पर, Session server पर</strong>; Session अधिक सुरक्षित।</li>
+<li>8. <code>foreach</code> array traversal के लिए उपयोग होता है।</li>
+<hr>
+<h2>🎯 इस module का अभ्यास (03_question_practice/module4_questions.md में देखें)</h2>
+<hr>
+<h1>MODUL 5 — Advanced Excel (advanced डेटा विश्लेषण) — विस्तृत notes (हिंदी)</h1>
+<p>&gt; आधिकारिक पाठ्यपुस्तक (Trade Theory) के lessons 63-77 का हिंदी में विस्तार से व्याख्यान।</p>
+<p>&gt; सीखने के उद्देश्य: advanced formulas से spreadsheets विकसित करना, advanced charts, tables, graphs को manage करना, साधारण data visualization के लिए Power Query और Power BI विकसित करना।</p>
+<hr>
+<h2>5.1 advanced formulas और functions</h2>
+<p>Excel formula <strong><code>=</code></strong> से शुरू होता है।</p>
+<h3>प्रचलित मूल functions:</h3>
+<table><thead><tr><th>function</th><th>कार्य</th><th>उदाहरण</th></tr></thead><tbody><tr><td>SUM</td><td>total</td><td><code>=SUM(A1:A5)</code></td></tr><tr><td>AVERAGE</td><td>औसत</td><td><code>=AVERAGE(A1:A5)</code></td></tr><tr><td>MAX</td><td>अधिकतम</td><td><code>=MAX(A1:A5)</code></td></tr><tr><td>MIN</td><td>न्यूनतम</td><td><code>=MIN(A1:A5)</code></td></tr><tr><td>COUNT</td><td>संख्या (संख्याओं की)</td><td><code>=COUNT(A1:A5)</code></td></tr><tr><td>COUNTA</td><td>संख्या (खाली नहीं cells की)</td><td><code>=COUNTA(A1:A5)</code></td></tr><tr><td>ROUND</td><td>round off</td><td><code>=ROUND(A1, 2)</code></td></tr></tbody></table>
+<h3>conditional और logical functions:</h3>
+<li><strong>IF</strong>: condition के अनुसार अलग-अलग value return करता है</li>
+<pre>
+=IF(A1&gt;=60, &quot;पास&quot;, &quot;फेल&quot;)
+</pre>
+<li><strong>IFS</strong>: कई conditions (बहु-branch)</li>
+<pre>
+=IFS(A1&gt;=90, &quot;उत्कृष्ट&quot;, A1&gt;=80, &quot;उत्तम&quot;, A1&gt;=60, &quot;पास&quot;, TRUE, &quot;फेल&quot;)
+</pre>
+<li><strong>AND</strong>: सभी conditions true हों तो true return करता है</li>
+<li><strong>OR</strong>: कोई भी condition true हो तो true return करता है</li>
+<li><strong>NOT</strong>: inverse करता है</li>
+<li><strong>IFERROR</strong>: formula error होने पर निर्दिष्ट value return करता है</li>
+<pre>
+=IFERROR(A1/B1, &quot;error&quot;)
+</pre>
+<h3>lookup और reference functions (महत्वपूर्ण):</h3>
+<p><strong>VLOOKUP (Vertical Lookup)</strong></p>
+<pre>
+=VLOOKUP(search_value, range, column_number, FALSE)
+</pre>
+<p>उदाहरण: A कॉलम में नाम, B कॉलम में मार्क्स है, नाम के आधार पर मार्क्स खोजना:</p>
+<pre>
+=VLOOKUP(&quot;Ram&quot;, A1:B10, 2, FALSE)
+</pre>
+<li>पहला parameter: जो value खोजनी है</li>
+<li>दूसरा parameter: search data area</li>
+<li>तीसरा parameter: कौन सी कॉलम से data return करनी है</li>
+<li>चौथा parameter: FALSE = exact match, TRUE = approximate match</li>
+<p><strong>HLOOKUP</strong>: horizontal search (row के अनुसार)</p>
+<p><strong>MATCH</strong>: search value की position return करता है</p>
+<p><strong>INDEX</strong>: position के अनुसार value return करता है</p>
+<h3>nested function:</h3>
+<p>function के अंदर फिर function, जैसे <code>=IF(SUM(A1:A5)&gt;100, &quot;target&quot;, &quot;not target&quot;)</code></p>
+<hr>
+<h2>5.2 data pivot table (Pivot Table) — महत्वपूर्ण</h2>
+<p><strong>Pivot Table</strong> Excel का एक शक्तिशाली data analysis tool है, जिससे <strong>तत्काल total, analysis, exploration</strong> बड़ी मात्रा में डेटा का होता है, formula लिखने की आवश्यकता नहीं।</p>
+<h3>creation की प्रक्रिया:</h3>
+<li>1. data area select करें (heading row enthalten होना चाहिए)</li>
+<li>2. menu <strong>Insert → Pivot Table</strong> पर क्लिक करें</li>
+<li>3. placement स्थान select करें</li>
+<li>4. field list में, fields को <strong>rows, columns, values, filters</strong> areas में drag करें</li>
+<h3>उपयोग:</h3>
+<li>तत्काल sum, count, average</li>
+<li>category के अनुसार grouping analysis</li>
+<li>डेटा में नियमितता और trend का discovery</li>
+<hr>
+<h2>5.3 advanced charts (चार्ट)</h2>
+<p>Excel में अनेक chart typesसमर्थन करता है, data visualization के लिए:</p>
+<li><strong>column/bar chart (हस्थत)</strong>: विभिन्न categories का तुलना</li>
+<li><strong>line chart (रेखा)</strong>: trend परिवर्तन दिखाना</li>
+<li><strong>pie chart (पाइ)</strong>: प्रतिशत share दिखाना</li>
+<li><strong>scatter chart (स्कैटर)</strong>: variables के बीच संबंध</li>
+<h3>creation की प्रक्रिया:</h3>
+<li>1. data area select करें</li>
+<li>2. <strong>Insert → Chart</strong>, type select करें</li>
+<li>3. title, axes, legend को customize करें</li>
+<hr>
+<h2>5.4 data management</h2>
+<li><strong>sort (क्रमबद्ध)</strong>: किसी कॉलम के अनुसार ascending/descending arrangement</li>
+<li><strong>filter (फ़िल्टर)</strong>: conditions के अनुसार आवश्यक पंक्तियाँ दिखाना</li>
+<li><strong>subtotal (खण्ड-जमा)</strong>: category के अनुसार grouping total</li>
+<li><strong>data validation</strong>: cells में entrant content को restrict करना, जैसे केवल date, dropdown list</li>
+<li><strong>conditional formatting</strong>: conditions के अनुसार स्वचालित रूप से cells को color करना, डेटा कोस्पष्ट display करता है</li>
+<hr>
+<h2>5.5 sheet protection (worksheet protection) — पाठ्यक्रम में स्पष्ट रूप से अपेक्षित</h2>
+<p><strong>sheet protection</strong> के माध्यम से अन्य उपयोगकर्ताओं को data, formatting या अन्य content में संशोधन करने से रोका जा सकता है; साथ ही <strong>password set</strong> भी किया जा सकता है, ताकि केवल password-जानने वाले उपयोगकर्ता ही संशोधन कर सकें।</p>
+<h3>setting की प्रक्रिया:</h3>
+<li>1. worksheet protection करने वाले Excel workbook खोलें</li>
+<li>2. <strong>Review → Protect Sheet</strong> पर क्लिक करें</li>
+<li>3. (optional) password set करें</li>
+<li>4. उपयोगकर्ता को अनुमति देने वाले operations select करें</li>
+<li>5. <strong>OK</strong> पर क्लिक करें</li>
+<p>&gt; protection के बाद, अन्य उपयोगकर्ता केवल view ही कर सकते हैं, संशोधन नहीं कर सकते, इससे डेटा सुरक्षा होती है।</p>
+<hr>
+<h2>5.6 VBA और macro (मूल)</h2>
+<p><strong>macro (माकरें)</strong> operations series का automation record है, <strong>VBA (Visual Basic for Applications)</strong> macros लिखने की भाषा है।</p>
+<h3>मूल प्रक्रिया:</h3>
+<li>1. <strong>macro record</strong>: <strong>Developer → Record Macro</strong>, operations perform करें, recording stop करें</li>
+<li>2. <strong>VBE खोलना</strong>: <strong>Alt+F11</strong> press करके Visual Basic editor खोलें</li>
+<li>3. <strong>module insert</strong>: VBE में right-click → Insert → Module</li>
+<li>4. module में VBA code लिखें</li>
+<pre>
+Sub Hello()
+    MsgBox &quot;VBA से Hello&quot;
+End Sub
+</pre>
+<h3>उपयोग:</h3>
+<li>पुनरावृत्ति operations को automation</li>
+<li>डेटा कोbulk processing</li>
+<li>जटिल features की creation</li>
+<hr>
+<h2>5.7 Power Query और Power BI (साधारण data visualization)</h2>
+<h3>Power Query</h3>
+<li>Excel में built-in <strong>डेटा प्राप्त, transformation, cleaning</strong> tool</li>
+<li>अनेक data sources (फ़ाइल, डेटाबेस, webpage) से connect कर सकता है, डेटा को clean और integrate कर सकता है</li>
+<li><strong>Data → Get Data → From...</strong> से खोलें</li>
+<h3>Power BI</h3>
+<li>Microsoft का <strong>business intelligence</strong> tool, <strong>data visualization</strong> और reports के लिए</li>
+<li>Excel डेटा Power BI में import कर सकते हैं, interactive charts और dashboards बना सकते हैं</li>
+<li>data presentation और decision analysis के लिए उपयुक्त</li>
+<p>&gt; सीखने की अपेक्षा: साधारण <strong>Power Query डेटा प्राप्त</strong> और <strong>Power BI visualization</strong> कर सकते हों।</p>
+<hr>
+<h2>📌 इस module के अनिवार्य बिंदु</h2>
+<li>1. Excel formula <strong><code>=</code></strong> से शुरू होता है।</li>
+<li>2. <strong>IF</strong> condition के अनुसार value return करता है; <strong>AND</strong> सभी true हों तो true, <strong>OR</strong> कोई एक true हो तो true।</li>
+<li>3. <strong>VLOOKUP</strong> syntax: <code>=VLOOKUP(search_value, range, column, FALSE)</code>; FALSE exact match।</li>
+<li>4. <strong>Pivot Table</strong> data का तत्काल total/analysis करने के लिए, formula की आवश्यकता नहीं।</li>
+<li>5. प्रचलित charts: column (तुलना), line (trend), pie (percentage)।</li>
+<li>6. <strong>sheet protection</strong>: Review → Protect Sheet, password set करके संशोधन से रोका जा सकता है।</li>
+<li>7. <strong>macro</strong> operations का automation record है, <strong>VBA</strong> macro writing language है, <strong>Alt+F11</strong> से VBE खुलता है।</li>
+<li>8. <strong>Power Query</strong> डेटा प्राप्त/transformation, <strong>Power BI</strong> visualization।</li>
+<hr>
+<h2>🎯 इस module का अभ्यास (03_question_practice/module5_questions.md में देखें)</h2>
+<hr>
+<h1>MODUL 6 — Object Oriented Programming &amp; Java Language (OOP और Java) — विस्तृत notes (हिंदी)</h1>
+<p>&gt; आधिकारिक पाठ्यपुस्तक (Trade Theory) के lessons 78-119 का हिंदी में विस्तार से व्याख्यान।</p>
+<p>&gt; यह module 6 lessons में है: OOP और Java मूल, flow control, class/overloading/inheritance, multithreading और exception, abstract class और interface, AWT।</p>
+<p>&gt; सीखने के उद्देश्य: Java के माध्यम से OOP concepts implement करना, Java components को पहचानना, Java (AWT, Applet) से dynamic web pages designing करना।</p>
+<hr>
+<h2>6.1 object-oriented programming (OOP) मूल (lessons 78-84)</h2>
+<h3>OOP क्या है?</h3>
+<p><strong>Object-Oriented Programming (OOP)</strong> एक programming paradigm है, जिसमें programmed में हर चीज को <strong>object (ऑब्जेक्ट)</strong> के रूप में दर्शाया जाता है। यह <strong>inheritance, data binding, polymorphism</strong> जैसे concepts प्रदान करता है।</p>
+<h3>OOP vs procedural programming:</h3>
+<li><strong>procedural programming</strong>: <strong>function/procedure</strong> के केंद्र में, steps के अनुसार execution</li>
+<li><strong>object-oriented programming</strong>: <strong>object</strong> के केंद्र में, object data और behavior contain करते हैं</li>
+<h3>OOP के लाभ:</h3>
+<li>तेज़ और आसान execution</li>
+<li>programmed की संरचना स्पष्ट</li>
+<li>code <strong>reusable</strong> (inheritance)</li>
+<li>आसानी से maintain और extend</li>
+<li>वास्तविक समस्याओं के प्रति अधिक अनुकूल</li>
+<h3>OOP की चार मूल विशेषताएँ (अनिवार्य):</h3>
+<li>1. <strong>Encapsulation (एकीकृत)</strong>: data और data operations methods को एक साथ bind करना, आंतरिक details को hide करना, आवश्यक interface ही expose करना (private/protected access control)</li>
+<li>2. <strong>Inheritance (उत्तराधिकार)</strong>: एक class (subclass/derived) दूसरा class (superclass/base) से properties और methods प्राप्त कर सकता है, code reuse ( <code>extends</code> )</li>
+<li>3. <strong>Polymorphism (बहु-रूपता)</strong>: एक ही operation को अलग-अलग objects पर लागू करने पर अलग-अलग परिणाम (method overriding, method overloading)</li>
+<li>4. <strong>Abstraction (अमूर्तता)</strong>: आवश्यक विशेषताओं पर ध्यान देना, details को ignor करना (abstract class और interface द्वारा)</li>
+<h3>class और object:</h3>
+<li><strong>class (क्लास)</strong>: object का <strong>blueprint/template</strong>, properties और methods को परिभाषित करता है</li>
+<li><strong>object (ऑब्जेक्ट)</strong>: class का <strong>instance</strong>, वास्तव में मौजूद unit</li>
+<pre>
+class Student {          // class: template
+    int roll;            // property
+    String name;
+    void display() {     // method
+        System.out.println(name + &quot; - &quot; + roll);
+    }
+}
+
+// object creation
+Student s = new Student();   // new keyword object create करता है
+s.name = &quot;Ram&quot;;
+s.roll = 101;
+s.display();
+</pre>
+<h3>Java language components:</h3>
+<li><strong>JDK (Java Development Kit)</strong>: development toolkit, compiler, JRE, development tools contain</li>
+<li><strong>JRE (Java Runtime Environment)</strong>: runtime environment, JVM और core libraries contain</li>
+<li><strong>JVM (Java Virtual Machine)</strong>: Java virtual machine, bytecode को machine code में परिवर्तित करके execution करता है</li>
+<p>&gt; <strong>JDK = JRE + development tools (compilerआदि)</strong>; <strong>JRE = JVM + core libraries</strong></p>
+<hr>
+<h2>6.2 Java program flow control (lessons 85-93)</h2>
+<h3>conditional statements:</h3>
+<pre>
+int marks = 85;
+if (marks &gt;= 90) {
+    System.out.println(&quot;उत्कृष्ट&quot;);
+} else if (marks &gt;= 80) {
+    System.out.println(&quot;उत्तम&quot;);
+} else {
+    System.out.println(&quot;प्रयास करें&quot;);
+}
+</pre>
+<h3>loop statements:</h3>
+<pre>
+// for
+for (int i = 1; i &lt;= 5; i++) {
+    System.out.println(i);
+}
+
+// while
+int i = 1;
+while (i &lt;= 5) {
+    System.out.println(i);
+    i++;
+}
+
+// do-while (एक बार कम से कम execute होता है)
+do {
+    System.out.println(i);
+} while (i &lt;= 5);
+</pre>
+<h3>break और continue:</h3>
+<li><strong>break</strong>: लूप से बाहर निकलना</li>
+<li><strong>continue</strong>: इस बार को छोड़कर अगली बार continued</li>
+<hr>
+<h2>6.3 class, overloading और inheritance (lessons 94-100)</h2>
+<h3>constructor (कंस्रक्टर)</h3>
+<li>class के समान नाम वाला, <strong>कोई return type नहीं</strong> वाला method</li>
+<li>object creation पर <strong>स्वचालित रूप से call</strong> होता है</li>
+<li>parameter भी contain कर सकता है</li>
+<pre>
+class Student {
+    String name;
+    Student(String n) {   // constructor
+        name = n;
+    }
+}
+Student s = new Student(&quot;Ram&quot;);
+</pre>
+<h3>method overloading (ओवरलोडिंग)</h3>
+<p><strong>method overloading</strong>: <strong>एक ही class</strong> में, method name <strong>समान</strong>, परंतु <strong>parameter list अलग</strong> (parameter की संख्या, प्रकार, क्रम अलग)। return type समान या अलग दोनों हो सकता है।</p>
+<pre>
+class Calc {
+    int add(int a, int b) { return a + b; }
+    double add(double a, double b) { return a + b; }   // overloading
+    int add(int a, int b, int c) { return a + b + c; } // overloading
+}
+</pre>
+<p>&gt; overloading में call का decision <strong>compile time</strong> पर होता है (compile-time polymorphism)।</p>
+<h3>inheritance (उत्तराधिकार)</h3>
+<p><strong>inheritance</strong>: एक class (subclass/derived) दूसरे class (superclass/base) से properties और methods प्राप्त करता है, code reuse होता है। <strong><code>extends</code></strong> keyword का उपयोग होता है।</p>
+<pre>
+class Animal {
+    void eat() { System.out.println(&quot;खाना खाता है&quot;); }
+}
+class Dog extends Animal {   // Dog Animal से inherited करता है
+    void bark() { System.out.println(&quot;भौंकता है&quot;); }
+}
+// Dog objectदोनों bark और eat (inherited) कर सकता है
+</pre>
+<h3>super keyword:</h3>
+<li>parent class के constructor और methods तक access करने के लिए</li>
+<li><code>super()</code> parent constructor call करता है</li>
+<h3>method overriding (ओवरराइटिंग)</h3>
+<p>subclass parent class में <strong>equal signature</strong> method को redefine करता है। <strong><code>@Override</code></strong> annotation द्वारा दर्शाया जाता है।</p>
+<p>&gt; <strong>overloading vs overriding</strong>:</p>
+<li>overloading: समान class में, method name समान, parameter अलग; compile-time polymorphism</li>
+<li>overriding: subclass में, method name और parameter दोनों समान, parent method को override; run-time polymorphism</li>
+<hr>
+<h2>6.4 multithreading और exception handling (lessons 101-108)</h2>
+<h3>multithreading (बहु-थ्रेडिंग)</h3>
+<p><strong>multithreading</strong>: एक programmed एक साथ कई threads का execution, programmed efficiency और response speed को बढ़ाता है।</p>
+<li><strong>thread (थ्रेड)</strong>: programmed execution का न्यूनतम unit</li>
+<li>Java <strong>Thread class</strong> या <strong>Runnable interface</strong> द्वारा thread creation करता है</li>
+<pre>
+class MyThread extends Thread {
+    public void run() {
+        System.out.println(&quot;थ्रेड चल रहा है&quot;);
+    }
+}
+MyThread t = new MyThread();
+t.start();   // thread start
+</pre>
+<h3>exception handling (अवरोध प्रबंधन) — महत्वपूर्ण</h3>
+<p><strong>exception (अवरोध)</strong> programmed execution time error condition है (जैसे division zero, फ़ाइल नहीं है)।</p>
+<p><strong>try-catch-finally structure:</strong></p>
+<pre>
+try {
+    int x = 10 / 0;     // exception throw करेगा
+} catch (ArithmeticException e) {
+    System.out.println(&quot;अवरोध कैच हुआ: &quot; + e);
+} finally {
+    System.out.println(&quot;अवरोध की परवाह नहीं यह ज़रूर चलता&quot;);
+}
+</pre>
+<li><strong>try</strong>: error हो सकने वाला code</li>
+<li><strong>catch</strong>: exception को catch और processing</li>
+<li><strong>finally</strong>: अवरोध की परवाह नहीं ज़रूर execute होता है (resources release के लिए प्रचलित)</li>
+<li><strong>throw</strong>: सक्रिय रूप से exception throw करना</li>
+<h3>exception types:</h3>
+<li><strong>checked exception</strong>: compile time checked, processing अनिवार्य (जैसे IOException)</li>
+<li><strong>unchecked exception</strong>: runtime exception, जैसे ArithmeticException, NullPointerException</li>
+<hr>
+<h2>6.5 abstract class और interface (lessons 109-115)</h2>
+<h3>abstract class (अमूर्त class)</h3>
+<li><strong><code>abstract</code></strong> keyword द्वारा declared</li>
+<li><strong>instantiate नहीं किया जा सकता</strong> (सीधा object creation नहीं), केवल parent class मेंकर inherited किया जाता है</li>
+<li>abstract methods (केवल declaration, implementation नहीं) और सामान्य methods दोनो contain कर सकता है</li>
+<pre>
+abstract class Shape {
+    abstract double area();   // abstract method, केवल declaration
+}
+class Circle extends Shape {
+    double r;
+    Circle(double r) { this.r = r; }
+    double area() { return 3.14 * r * r; }   // abstract method implement
+}
+</pre>
+<h3>interface (इंटरफ़ेस)</h3>
+<li><strong><code>interface</code></strong> keyword द्वारा declared</li>
+<li><strong>पूरी तरह अमूर्त</strong> class, methods के group का specification परिभाषित करता है</li>
+<li>interface को implement करने के लिए <strong><code>implements</code></strong> keyword</li>
+<li>interface में methods default abstract होते हैं (Java 8 के बाद default methods भी हो सकते हैं)</li>
+<pre>
+interface Drawable {
+    void draw();   // interface में method
+}
+class Rectangle implements Drawable {
+    public void draw() { System.out.println(&quot;चौक बनाना&quot;); }
+}
+</pre>
+<h3>abstract class vs interface (अनिवार्य):</h3>
+<table><thead><tr><th>तुलना</th><th>abstract class</th><th>interface</th></tr></thead><tbody><tr><td>keyword</td><td>abstract</td><td>interface</td></tr><tr><td>inheritance keyword</td><td>extends (एक उत्तराधिकार)</td><td>implements (कई implementation)</td></tr><tr><td>member variables</td><td>विभिन्न प्रकार के हो सकते हैं</td><td>default public static final (constant)</td></tr><tr><td>methods</td><td>abstract और concrete methods दोनो</td><td>मुख्य रूप से abstract methods (default methods भी)</td></tr><tr><td>instantiate</td><td>नहीं</td><td>नहीं</td></tr><tr><td>multiple inheritance</td><td>support नहीं (single inheritance)</td><td>support (multiple implementation)</td></tr></tbody></table>
+<hr>
+<h2>6.6 Abstract Windowing Toolkit (AWT) (lessons 116-119)</h2>
+<p><strong>AWT (Abstract Windowing Toolkit)</strong> Java का GUI (graphic user interface) toolkit है, window, button, textbox जैसे interface components बनाने के लिए, <strong>dynamic web pages/graphic interfaces</strong> designing के लिए।</p>
+<h3>प्रचलित components:</h3>
+<li><strong>Frame (विंडो)</strong>: top-level window</li>
+<li><strong>Button (बटन)</strong></li>
+<li><strong>Label (लेबल)</strong></li>
+<li><strong>TextField (टेक्स्ट बॉक्स)</strong></li>
+<li><strong>TextArea (टेक्स्ट एरिया)</strong></li>
+<li><strong>Checkbox, Choice</strong> आदि</li>
+<h3>layout managers (लेआउट प्रबंधक):</h3>
+<p>components को container में arrangement controls करते हैं:</p>
+<li><strong>FlowLayout</strong>: flow के अनुसार arrangement (default)</li>
+<li><strong>GridLayout</strong>: grid arrangement</li>
+<li><strong>BorderLayout</strong>: border arrangement</li>
+<h3>Applet:</h3>
+<li>web page में embedded Javaछोटा प्रोग्राम (अब कम उपयोग होता है, परंतु पाठ्यक्रम में अपेक्षित)</li>
+<li>web page में <code>&lt;applet&gt;</code> या <code>&lt;object&gt;</code> tag द्वारा embedded</li>
+<pre>
+import java.awt.*;
+public class MyFrame extends Frame {
+    public MyFrame() {
+        setTitle(&quot;मेरे पहला विंडो&quot;);
+        setSize(300, 200);
+        add(new Button(&quot;क्लिक करें&quot;));
+        setVisible(true);
+    }
+    public static void main(String[] args) {
+        new MyFrame();
+    }
+}
+</pre>
+<hr>
+<h2>📌 इस module के अनिवार्य बिंदु</h2>
+<li>1. OOP की चार विशेषताएँ: <strong>encapsulation, inheritance, polymorphism, abstraction</strong>।</li>
+<li>2. <strong>class</strong> template है, <strong>object</strong> instance है; <code>new</code> द्वारा object creation।</li>
+<li>3. <strong>JDK</strong> = JRE + development tools; <strong>JRE</strong> = JVM + libraries।</li>
+<li>4. <strong>constructor</strong> class के समान नाम वाला, return type नहीं, object creation पर स्वचालित call।</li>
+<li>5. <strong>overloading</strong>: समान class में method name समान, parameter अलग; <strong>overriding</strong>: subclass parent method को override।</li>
+<li>6. उत्तराधिकार के लिए <code>extends</code>, interface implementation के लिए <code>implements</code>।</li>
+<li>7. <strong>try-catch-finally</strong>: catch exception processing, finallyज़रूर execute।</li>
+<li>8. <strong>abstract class</strong> <code>abstract</code>, <strong>interface</strong> <code>interface</code>; interface multiple implementation support करता है।</li>
+<li>9. <strong>AWT</strong> Java का GUI toolkit, components: Frame, Button, Label आदि।</li>
+<hr>
+<h2>🎯 इस module का अभ्यास (03_question_practice/module6_questions.md में देखें)</h2>
+<hr>
+<h1>MODUL 7 — Programming Language (Python) — विस्तृत notes (हिंदी)</h1>
+<p>&gt; आधिकारिक पाठ्यपुस्तक (Trade Theory) के lessons 120-137 का हिंदी में विस्तार से व्याख्यान।</p>
+<p>&gt; सीखने के उद्देश्य: Python से basic programs बनाना, मूल अवधारणाओं को समझना और basic applications विकसित करना, built-in modules से जटिल computing problems समाधानना।</p>
+<hr>
+<h2>7.1 Python का परिचय और इतिहास</h2>
+<p><strong>Python</strong> एक बहुत लोकप्रिय programming language है, जो <strong>Guido van Rossum</strong> द्वारा <strong>1991</strong> में designed की गई। अतः यह दुनिया में सबसे लोकप्रिय और व्यापक उपयोग में आने वाली languages में से एक है।</p>
+<h3>Python की विशेषताएँ:</h3>
+<li><strong>high-level language</strong>: मानवीय भाषा के निकट, abstraction का स्तर cao</li>
+<li><strong>syntax संक्षिप्त</strong>: कम lines में concepts को व्यक्त कर सकता है</li>
+<li><strong>easy to learn</strong>: syntax स्पष्ट, programming newcomers के लिए उपयुक्त</li>
+<li><strong>interpreted language</strong>: line-by-line execution, compilation की आवश्यकता नहीं</li>
+<li><strong>cross-platform</strong>: एक ही code nhiu platforms पर चलता है</li>
+<li><strong>powerful standard library और third-party libraries</strong></li>
+<h3>अनुप्रयोग क्षेत्र:</h3>
+<li>console programs</li>
+<li>GUI (graphic interface) programs</li>
+<li>web programming</li>
+<li>data analysis</li>
+<li>artificial intelligence, machine learning, automation scripts</li>
+<hr>
+<h2>7.2 environment setup</h2>
+<li>1. <strong>download और install</strong>: python.org से संबंधित system के लिए Python install package download करें, install के दौरान Add to PATH select करें</li>
+<li>2. <strong>chalane के तरीके</strong>:</li>
+<li><strong>IDLE</strong>: Python द्वाराअपने साथ integrated development environment</li>
+<li><strong>command line</strong>: सीधे <code>python</code> type करके interactive environment में प्रवेश</li>
+<li><strong>Jupyter Notebook</strong>: data analysis के लिए उपयुक्त</li>
+<li><strong>PyCharm, VS Code</strong>: professional IDE</li>
+<hr>
+<h2>7.3 basic syntax</h2>
+<h3>indentation rules (Python विशेषता, अनिवार्य)</h3>
+<li>Python <strong>indentation (चौक/अवराम)</strong> द्वारा code block को दर्शाता है, <strong>बड़े पाइप <code>{}</code></strong> द्वारा नहीं</li>
+<li>एक code block का indentation बराबर होना चाहिए (usually 4 spaces)</li>
+<pre>
+if True:
+    print(&quot;यह code block के अंदर है&quot;)   # 4 spaces indentation
+print(&quot;यह code block के बाहर है&quot;)
+</pre>
+<h3>variables और data types</h3>
+<p>Python variables में <strong>pre-declaration की आवश्यकता नहीं</strong>, interpreter आस्ते प्रकार निर्धारित करता है:</p>
+<pre>
+name = &quot;Ram&quot;       # string str
+age = 20           # integer int
+price = 3.14       # float
+is_student = True  # boolean bool
+</pre>
+<h3>प्रचलित data types:</h3>
+<li><strong>int (पूर्णांक)</strong>: <code>10</code></li>
+<li><strong>float (आसन्न)</strong>: <code>3.14</code></li>
+<li><strong>str (शब्दकोश)</strong>: <code>&quot;Hello&quot;</code></li>
+<li><strong>bool (boolean)</strong>: <code>True</code> / <code>False</code></li>
+<hr>
+<h2>7.4 operators</h2>
+<table><thead><tr><th>प्रकार</th><th>operators</th><th>विवरण</th></tr></thead><tbody><tr><td>गणितीय (arithmetic)</td><td><code>+</code> <code>-</code> <code>*</code> <code>/</code> <code>%</code> <code>**</code> <code>//</code></td><td>addition, subtraction, multiplication, division, modulus, power, integer division</td></tr><tr><td>तुलना (comparison)</td><td><code>&gt;</code> <code>&lt;</code> <code>&gt;=</code> <code>&lt;=</code> <code>==</code> <code>!=</code></td><td>तुलना</td></tr><tr><td>logic (logical)</td><td><code>and</code> <code>or</code> <code>not</code></td><td>logical operations</td></tr><tr><td>assignment</td><td><code>=</code> <code>+=</code> <code>-=</code> <code>*=</code> <code>/=</code></td><td>assignment</td></tr></tbody></table>
+<pre>
+x = 10
+y = 3
+print(x ** y)   # 1000 (power)
+print(x // y)   # 3 (integer division)
+print(x % y)    # 1 (modulus)
+</pre>
+<hr>
+<h2>7.5 control flow</h2>
+<h3>conditional statements</h3>
+<pre>
+marks = 85
+if marks &gt;= 90:
+    print(&quot;उत्कृष्ट&quot;)
+elif marks &gt;= 80:
+    print(&quot;उत्तम&quot;)
+else:
+    print(&quot;प्रयास करें&quot;)
+</pre>
+<h3>loop statements</h3>
+<pre>
+# for loop
+for i in range(1, 6):     # 1 से 5
+    print(i)
+
+# while loop
+i = 1
+while i &lt;= 5:
+    print(i)
+    i += 1
+</pre>
+<h3>break और continue:</h3>
+<li><strong>break</strong>: लूप से बाहर निकलना</li>
+<li><strong>continue</strong>: इस बार को छोड़कर अगली बार continued</li>
+<hr>
+<h2>7.6 functions (फंक्शन)</h2>
+<pre>
+# def द्वारा function definition
+def add(a, b):
+    return a + b
+
+result = add(5, 3)
+print(result)   # 8
+
+# default parameters के साथ
+def greet(name, msg=&quot;नमस्ते&quot;):
+    print(msg, name)
+
+greet(&quot;Ram&quot;)          # नमस्ते Ram
+greet(&quot;Sita&quot;, &quot;हैलो&quot;)   # हैलो Sita
+</pre>
+<h3>lambda function (anonymous function):</h3>
+<li>walang name वाला संक्षिप्त function, <strong><code>lambda</code></strong> द्वारा defined</li>
+<li>साधारण, एक बार के उपयोग के लिए उपयुक्त</li>
+<pre>
+square = lambda x: x * x
+print(square(4))   # 16
+</pre>
+<hr>
+<h2>7.7 चार मूल data structures (महत्वपूर्ण)</h2>
+<h3>1. list (लीस्ट) — mutable, square brackets <code>[]</code></h3>
+<pre>
+fruits = [&quot;सेब&quot;, &quot;केला&quot;, &quot;अनानास&quot;]
+fruits.append(&quot;पीला&quot;)      # अंत में जोड़ना
+fruits[0]                  # पहला तत्व &quot;सेब&quot;
+len(fruits)                # length 4
+fruits.remove(&quot;केला&quot;)     # हटाना
+</pre>
+<h3>2. tuple (टफल) — immutable, round brackets <code>()</code></h3>
+<pre>
+points = (10, 20)
+points[0]                  # 10
+# points[0] = 15           # error! tuple संशोधित नहीं होता
+</pre>
+<h3>3. dictionary (डिक्शनरी) — key-value, curly brackets <code>{}</code></h3>
+<pre>
+student = {&quot;name&quot;: &quot;Ram&quot;, &quot;age&quot;: 20}
+print(student[&quot;name&quot;])     # Ram
+student[&quot;marks&quot;] = 85      # key-value जोड़ना
+</pre>
+<h3>4. set (सेट) — unordered, no duplicates, curly brackets <code>{}</code></h3>
+<pre>
+nums = {1, 2, 2, 3}
+print(nums)               # {1, 2, 3} (duplicate removed)
+</pre>
+<h3>list vs tuple vs dict (अनिवार्य):</h3>
+<table><thead><tr><th>तुलना</th><th>list</th><th>tuple</th><th>dict</th></tr></thead><tbody><tr><td>symbol</td><td><code>[]</code></td><td><code>()</code></td><td><code>{}</code></td></tr><tr><td>mutability</td><td>mutable</td><td><strong>immutable</strong></td><td>mutable</td></tr><tr><td>elements</td><td>index द्वारा access</td><td>index द्वारा access</td><td>key द्वारा access</td></tr><tr><td>duplicates</td><td>duplicates allowed</td><td>duplicates allowed</td><td>key duplicate नहीं</td></tr></tbody></table>
+<hr>
+<h2>7.8 file operations</h2>
+<pre>
+# फ़ाइल लिखना
+with open(&quot;data.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f:
+    f.write(&quot;यह लिखा गया content है\n&quot;)
+
+# फ़ाइल पढ़ना
+with open(&quot;data.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as f:
+    content = f.read()
+    print(content)
+
+# line-by-line पढ़ना
+with open(&quot;data.txt&quot;, &quot;r&quot;) as f:
+    for line in f:
+        print(line.strip())
+</pre>
+<p><strong>with statement</strong> स्वचालित रूप से फ़ाइल बंद करता है, उपयोग अनुशंसित है।</p>
+<hr>
+<h2>7.9 modules और packages</h2>
+<p><strong>module (मोड्यूल)</strong>: एक <code>.py</code> फ़ाइल एक module है। <strong>package (पैकेज)</strong>: कई modules contain directory।</p>
+<h3>module import करने के तरीके:</h3>
+<pre>
+import math            # पूरा module import
+print(math.sqrt(16))   # 4.0
+
+from math import pi    # module से विशिष्ट सामग्री import
+print(pi)
+
+import math as m       # alias (नाम)
+print(m.sqrt(9))       # 3.0
+</pre>
+<h3>प्रचलित built-in modules:</h3>
+<li><strong>math</strong>: mathematical functions</li>
+<li><strong>random</strong>: random numbers</li>
+<li><strong>datetime</strong>: date and time</li>
+<li><strong>os</strong>: operating system functions</li>
+<li><strong>sys</strong>: Python interpreter related</li>
+<p>&gt; सीखने की अपेक्षा: <strong>built-in modules</strong> का उपयोग करके जटिल computing problems समाधानना।</p>
+<hr>
+<h2>7.10 exception handling</h2>
+<pre>
+try:
+    x = 10 / 0
+except ZeroDivisionError as e:
+    print(&quot;zero division अवरोध कैच गया:&quot;, e)
+finally:
+    print(&quot;अवरोध की परवाह नहीं यह ज़रूर चलता&quot;)
+</pre>
+<li><strong>try</strong>: error हो सकने वाला code</li>
+<li><strong>except</strong>: exception catch और processing</li>
+<li><strong>finally</strong>:ज़रूर execute</li>
+<hr>
+<h2>📌 इस module के अनिवार्य बिंदु</h2>
+<li>1. Python <strong>Guido van Rossum</strong> द्वारा <strong>1991</strong> में design किया गया, high-level, interpreted, cross-platform language है।</li>
+<li>2. Python <strong>indentation</strong> द्वारा code block को दर्शाता है (बड़े पाइप नहीं)।</li>
+<li>3. <strong>lambda</strong> anonymous function है, जैसे <code>square = lambda x: x*x</code>।</li>
+<li>4. <strong>list mutable <code>[]</code>, tuple immutable <code>()</code>, dictionary key-value <code>{}</code>, set duplicates remove <code>{}</code></strong>।</li>
+<li>5. <code>range(1, 6)</code> 1 से 5 generate करता है।</li>
+<li>6. function <strong><code>def</code></strong> द्वारा defined, <code>return</code> द्वारा value return करता है.</li>
+<li>7. फ़ाइल operations में <strong><code>with open(...)</code></strong> अनुशंसित, स्वचालित रूप से फ़ाइल बंद करता है.</li>
+<li>8. module import: <code>import module</code>, <code>from module import content</code>, <code>import module as alias</code>।</li>
+<li>9. exception handling: <strong>try-except-finally</strong>।</li>
+<hr>
+<h2>🎯 इस module का अभ्यास (03_question_practice/module7_questions.md में देखें)</h2>
+</div>
+</div>
+<footer><b>CITS — Computer Software Applications</b> · BharatSkills · हिंदी medium · NSQF Level-5<br>
+सामग्री bazaar skills के आधिकारिक पाठ्यक्रम पर आधारित · 2026</footer>
+</body></html>
